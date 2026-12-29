@@ -76,6 +76,11 @@ def audit():
             assert sha256(b).hexdigest()==p[k]
             row[f'png_{w}']=short(path)
             row[f'sha256_{w}']=p[k]
+            before=here.parent/f'v007/canvas/astra_S4_src_{i}_v005_{w}x{h}.png'
+            prev_sha=hashfile(before)
+            assert prev_sha==json.loads((here.parent/f'v007/tracks/{i}.json').read_bytes())[k] and p[k]!=prev_sha
+            row[f'previous_{w}']=short(before)
+            row[f'previous_sha256_{w}']=prev_sha
             if n==71:
                 assert b!=(root/keys[refkey][f'art_{w}']).read_bytes()
             img=decode(b)
@@ -109,6 +114,7 @@ def audit():
                 flat=composite(img)
                 normal.append(area(flat,256,192))
                 wrist.append(area(flat[594:1106,565:1229],332,256))
+        row['source_sha256']=t['png_sha256']
         sel.append(row)
     for w in [1024,2048]:
         group=[x for x in checks if x['width']==w]
@@ -119,6 +125,10 @@ def audit():
             print(key,'min',data.min(),data.argmin(),'max',data.max(),data.argmax())
         for name in ('R','L','heel_L'):
             print(name,sorted(set((x[name+'_x'],x[name+'_y']) for x in group)))
+    for row in checks:
+        assert row['components8']==1 and row['other_pixels8']==0, row
+        assert row['tip_clearance']>0 and row['tip_a']>0 and row['axis_near_alpha8']==300,row
+        assert max(row['prev_'+k] for k in ('R','L','heel_L'))==0, row
     save('checks.csv',checks)
     save('selection.csv',sel)
     return np.stack(normal),np.stack(wrist),np.stack(left)

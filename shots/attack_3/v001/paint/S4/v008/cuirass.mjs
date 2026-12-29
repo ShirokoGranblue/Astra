@@ -1,5 +1,6 @@
 // Contours in the idle drawing are measured from the collar jewel. Both
 // plates share the middle ridge. Only the projected widths differ on turn.
+import {smooth} from '../../S1/v007/ink.mjs'
 import {setting} from './settings.mjs'
 import {frameOf} from './frame.mjs'
 const pt=(a,x,y)=>[a[0]+x,a[1]+y]
@@ -12,7 +13,11 @@ export function layout(p){
                61*Math.cos(ca)+19*Math.sin(ca)-6.5*side]
  const b=ca-.26*side,cb=Math.cos(b),sb=Math.sin(b)
  const shell=(x,y)=>{
-  const half=(x-19)*(x<19?1-.105*side:1-.735*side),rise=y-61
+  // As the shoulder turns away the outer perimeter is the tangent
+  // of the rounded far plate. The seam itself stays on the ridge.
+  const belly=14.1*(.84*side+.16*Math.sin(Math.PI*side/2))*smooth((x-19)/40)*smooth((y-36)/17)*smooth((98-y)/29)
+  const flange=side*side*Math.max(0,Math.min(14,(y-88)*.68))*(.4+.6*smooth((x+37)/38))
+  const half=(x-19)*(x<19?1-.105*side:1-.735*side)+belly,rise=y-61-flange-.58*belly
   return pt(centre,half*cb-rise*sb,half*sb+rise*cb)
  }
  const site=(x,y)=>q.at(...shell(x,y))
@@ -36,7 +41,7 @@ export function foundation(ink,r){
  const {around:w,shell:P,side,L}=r
  const left=-45-18*side,right=36-14*side
  const ll=w(left,14),rr=w(right,14)
- const ltop=pt(P(-55,77),-46*side,-13*side),rtop=pt(P(60,77),4*side,0)
+ const ltop=pt(P(-55,77),-46*side,-13*side),rtop=pt(P(60,77),-8*side,-9*side)
  const cut=draw('M'+ltop+' Q'+w(left+11-9*side,-16)+' '+ll+' Q'+w(-3,21)+' '+rr+' Q'+w(right-5+9*side,-22)+' '+rtop+' L'+P(18,54)+'Z',
    grad(...ll,...rr,'#61546b','#494056','#3e354b','#53495d'),'#514254',1.18)
  within(cut,()=>{
@@ -89,7 +94,7 @@ export function yoke(ink,p,r){
  const {g,draw,grad,within}=ink
  const {shell:P,project}=r
  const a=project(p.shoulder),left=pt(a,-2,-47)
- const edgeL=pt(P(-50,84),-40*r.side,6*r.side),edgeR=P(62,73)
+ const edgeL=pt(P(-50,84),-40*r.side,6*r.side),edgeR=pt(P(62,73),-5*r.side,-5*r.side)
  const seam=pt(P(-47,91),-51*r.side,-7*r.side),bottom=pt(P(-34,103),-22*r.side,1)
  const armhole=pt(a, -2-31*r.side,19)
  const hem='M'+seam+' Q'+pt(bottom,-6,3)+' '+P(-17,98)
@@ -100,7 +105,7 @@ export function yoke(ink,p,r){
  })
  draw(hem,null,'#ad7d6e',3.7)
  draw(hem,null,'#f6d19e',2.41)
- const pad=draw('M'+edgeL+' Q'+pt(a,6-42*r.side,27)+' '+left+' Q-47 -16 -23 -4 L8 -3 Q'+P(43,-6)+' '+P(60,18)+' L'+edgeR+' L'+P(16,95)+' Q'+P(-16,101)+' '+edgeL+'Z',grad(...left,...edgeR,'#f3e7ee','#e2d7e9','#c0b2d1'),edge,1.13)
+ const pad=draw('M'+edgeL+' Q'+pt(a,6-42*r.side,27)+' '+left+' Q-47 -16 -23 -4 L8 -3 Q'+P(43-37*r.side,-6)+' '+P(60-46*r.side,18)+' L'+edgeR+' L'+P(16,95)+' Q'+P(-16,101)+' '+edgeL+'Z',grad(...left,...edgeR,'#f3e7ee','#e2d7e9','#c0b2d1'),edge,1.13)
  within(pad,()=>{
   draw('M'+left+' L'+edgeL+' L'+P(-17,80)+' Q'+pt(a,38,-6)+' -29 -5Z','#baa9c9')
   draw('M'+left+' Q-45 -13 -40 5 Q-64 17 '+P(-49,55)+'Z','#fff3f5')
@@ -141,7 +146,7 @@ export function plate(ink,p,r){
  const joint=pt(r.project(p.shoulder),9,7)
  const seamSeat=P(-48,37)
  const strapL='M'+joint+' Q'+P(-52,43)+' '+seamSeat+' Q'+P(-30,19)+' 0 0'
- const strapR='M0 0 Q'+P(27,13)+' '+right+' L'+P(56,48)
+ const strapR='M0 0 Q'+P(27,13)+' '+right+' L'+P(56-11*side,46-5*side)
  const lining=draw('M'+seamSeat+' Q'+P(-30,19)+' 0 0'+strapR.slice(4)+' L'+P(21,67)+' L'+P(-52,63)+'Z',
      grad(...left,...right,'#ebad9e','#ffe6d3','#ffead8','#f6c7b5'),'#bf8d91',.89)
  within(lining,()=>{
@@ -181,7 +186,7 @@ export function plate(ink,p,r){
  // slices or opacity keys are used to turn the torso.
  q('M-49 38 L-53 37 L-59 56 L-54 78 L-48 82 L-36 65Z','#b9aac8')
  q('M-51 38 Q-57 49 -61 57 L-54 73 Q-59 56 -48 44Z','#f4eaf1')
- const shell=q('M-50 37 C-37 21 2 34 19 49 Q33 29 51 32 C58 34 71 51 69 70 C68 87 56 94 42 93 Q30 93 19 85 C2 97 -23 97 -40 89 C-56 81 -59 58 -50 37Z',
+ const shell=q('M-50 37 C-37 21 2 34 19 49 Q33 29 51 32 C58 34 74 52 69 70 C66 86 56 94 42 93 Q30 93 19 85 C2 97 -23 97 -40 89 C-56 81 -59 58 -50 37Z',
    grad(...P(-35,31),...P(-26,94),'#f7eef4','#dfd5eb','#c5b9d9'),'#8f7d9f',1.22)
  within(shell,()=>{
   q('M-59 60 C-34 53 3 67 19 82 Q43 60 72 60 L66 100 L-48 100Z',
@@ -194,7 +199,7 @@ export function plate(ink,p,r){
   q('M-49 44 Q-41 38 -33 41 Q-43 42 -46 60 Q-48 54 -49 44 M-39 49 Q-36 44 -33 44 L-39 58Z M40 48 Q55 41 58 46 L61 55 Q53 47 40 48Z','#fff9fcad')
   q('M-36 49 C-20 44 4 54 19 71 C29 56 47 48 55 49',null,'#9381ae',1.03)
   q('M-38 50 C-20 45 4 55 19 72 C29 57 47 49 55 50',null,'#fff6ff91',.86)
-  q('M19 61 Q16 73 19 88',null,'#9483aa',1.1)
+  q('M19 61 Q16 73 19 88',null,'#9584aabb',1.02)
   q('M20 63 Q19 77 20 86',null,'#fffcff7a',.84)
   q('M-39 42 Q-55 58 -42 82 M54 43 Q66 66 56 89',null,'#8f7fab9d',1.03)
   q('M-52 69 Q-41 80 -18 83 Q1 86 16 81 Q0 91 -18 85 Q-42 82 -52 69Z M27 85 Q47 91 62 81 Q49 88 27 85Z','#dcd2ec67')

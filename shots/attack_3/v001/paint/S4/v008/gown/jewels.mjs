@@ -140,14 +140,17 @@ export function sash(ink,s) {
  g.rotate(-Math.atan2(fx,fy))
  const q=(y)=>y*fy
  const d='M-7 6 L7 6 Q16 '+q(.64)+' 18 '+(fy-9)+' L0 '+(fy+13)+' L-18 '+(fy-9)+' Q-11 '+q(.42)+' -7 6Z'
- const base=draw(d,grad(-8,5,12,fy,'#5d5189','#675993','#5f538f'),gold,1.5)
+ const base=draw(d,grad(-8,5,12,fy,'#493e73','#554a90','#504686'),gold,1.5)
  within(base,()=>{
   draw('M-11 84 L16 135 L17 '+(fy-9)+' L2 '+(fy-13)+'Z','#8373aa54')
   draw('M-11 27 Q-6 149 -13 303 M10 27 Q6 149 14 303',null,'#e6bb9955',.82)
   draw('M0 6 L0 '+(fy-19)+' M-10 40 L0 46 L9 40 M-12 131 L0 145 L14 131 M0 106 L5 112 L10 117 L7 120 L8 126 L2 129 L0 135 L-4 129 L-9 126 L-8 119 L-12 116 L-6 112Z',null,gold,1.65)
+  draw('M-6 117 C-15 116 -9 107 -4 110 Q0 110 -1 115 Q3 109 5 110 C12 111 9 119 6 119 M-8 129 Q-5 138 0 138 Q5 138 9 130',null,'#f4bc88',1.52)
+  draw('M-12 128 Q-9 133 0 139 Q-7 132 -8 123 L-10 117Z M5 117 L8 116 L7 121 L4 125Z','#ae86a24c')
   draw('M-13 130 L0 144 L14 130 M-9 117 L0 111 L9 117 M-5 113 L0 119 L5 113 M-8 125 L-5 123 L-5 117 M8 125 L5 123 L5 117',null,'#f5ca9c',1.1)
   draw('M-3 4 L0 -2 L4 5 L0 10Z M-3 41 L0 37 L5 42 L0 46Z M-4 101 L0 95 L4 101 L0 105Z',gold)
  })
+ draw('M-11 '+(fy-18)+' L1 '+(fy+.8)+' L13 '+(fy-18)+' M-9 '+(fy-5)+' L0 '+(fy+6)+' L10 '+(fy-6),null,'#f7c79c',1.14)
  star(0,fy-31,18,14,.06)
  g.translate(0,fy);g.rotate(.0015*slide);g.translate(0,-fy)
  draw('M-8 '+(fy+1)+' l-8 15 l10 9 l8 -14 l10 14 l6 -7 l-8 -16 M-10 '+(fy+4)+' l11 16 l10 -16',null,gold,3.1)

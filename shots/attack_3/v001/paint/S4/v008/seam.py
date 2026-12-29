@@ -21,8 +21,9 @@ def track(v, n):
     assert record['frame'] == record['n'] == n and record['source'] == 'drawn', (v, n)
     parts = record['audit']['parts']
     assert record['audit']['paths'] > 0 and parts, (v, n)
-    # A blink can require another eye crop. Check each sampled rectangle
-    # in its own frame, without imposing the count from frame 0000.
+    # Only the boot contact patch from A remains in this version.
+    if v == 8:
+        assert parts == [[710,1200,390,161,1]], (n, parts)
     for x, y, w, h, opacity in parts:
         assert opacity == 1 and 0 < w <= 390 and 0 < h <= 172, (v, n, x, y, w, h, opacity)
         assert 0 <= x <= 2048-w and 0 <= y <= 1536-h, (v, n, x, y, w, h)
@@ -34,10 +35,19 @@ def motion():
     idle = next(r for r in rows(shot/'pick/attack_3_v011_key_selection.csv') if r['key'] == 'K13')
     for i in range(72):
         b, a = (track(v, i) for v in VERSIONS)
-        fixed = ('swordN', 'phase', 'turn', 'neck', 'head', 'collar', 'shoulder', 'elbow', 'fist', 'buckle', 'chest', 'armor', 'wingPair', 'tail', 'pauldron', 'leftHand')
+        fixed = ('swordN', 'phase', 'turn', 'neck', 'head', 'collar', 'shoulder', 'elbow', 'fist', 'buckle', 'chest', 'wingPair', 'pauldron', 'leftHand')
         changed = [k for k in fixed if a[k] != b[k]]
         assert not changed, (i, changed)
+        fixed_shell = ('C','B','V','D','stone','L','R','outer','R0','leftEdge','axis','depth')
+        assert all(a['armor'][k]==b['armor'][k] for k in fixed_shell), i
+        bulge=dist(a['armor']['rightEdge'],b['armor']['rightEdge'])
+        assert bulge<14.2 and (i<60 or bulge<.002), (i,bulge)
         assert a['blade'] == b['blade'], (i, 'blade', a['blade'], b['blade'])
+        assert a['tail']['mid']==b['tail']['mid'] and a['tail']['tip'][1]==b['tail']['tip'][1]
+        delta_tip=a['tail']['tip'][0]-b['tail']['tip'][0]
+        assert -1.85 <= delta_tip <= 19.01, (i, delta_tip)
+        if i==0 or i>=28:
+            assert a['tail']==b['tail']
         assert set(a['wingPair']) == {'near', 'far'}, i
         if i == 71:
             for s, key in ((1, 'lo'), (2, 'hi')):
@@ -48,7 +58,7 @@ def motion():
         layers = a['audit']['parts']
         row = dict(frame=f'{i:04}', head_anchors_equal=True, blade_track_equal=True,
                    draw_calls=a['audit']['paths'], reference_draws=len(layers),
-                   reference_opacity=layers[0][4], method=a['source'],
+                   reference_opacity=layers[0][4], method=a['source'],tail_tip_delta_2048=round(delta_tip,4),outer_plate_curve_2048=round(bulge,4),
                    neck_length=round(dist(a['neck'], [0, 0])/2, 4))
         # Report designed movement separately from locked controls. All
         # distances in motion.csv are measured on the 1024 layout.

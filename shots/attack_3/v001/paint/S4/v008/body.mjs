@@ -15,3 +15,5 @@ function make(name,view,filters,exportArgs){
 }
 make('body.mp4',viewBox+',scale=960:840:flags=lanczos',',trim=end_frame=72,scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p',['-an','-r','12','-frames:v','72','-c:v','libx264','-crf','12','-preset','fast','-threads','4','-colorspace','bt709','-color_trc','bt709','-color_primaries','bt709','-movflags','+faststart'])
 make('body.png',viewBox,",select='eq(n,18)+eq(n,32)+eq(n,44)+eq(n,60)+eq(n,71)',tile=1x5:margin=4:padding=4:color=0x11192a",['-frames:v','1','-update','1'])
+make('legs.mp4','crop=640:620:592:762'+',scale=832:806:flags=lanczos',',trim=end_frame=72,scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p',['-an','-r','12','-frames:v','72','-c:v','libx264','-crf','12','-preset','fast','-threads','4','-colorspace','bt709','-color_trc','bt709','-color_primaries','bt709','-movflags','+faststart'])
+make('legs.png','crop=640:620:592:762',",select='eq(n,0)+eq(n,13)+eq(n,20)+eq(n,38)+eq(n,71)',tile=1x5:margin=4:padding=4:color=0x11192a",['-frames:v','1','-update','1'])

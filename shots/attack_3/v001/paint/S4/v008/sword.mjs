@@ -1,5 +1,6 @@
 // S4 right arm. All coordinates are in the 2048 master. In sword space +x
 // runs through the index finger towards the point. Angles are clockwise.
+import {grasp} from './grasp.mjs'
 import {curve} from './pose.mjs'
 const rad=a=>a*Math.PI/180, mix=(a,b,t)=>a+(b-a)*t
 const smooth=x=>(x=Math.min(1,Math.max(0,x)),x*x*(3-2*x))
@@ -85,6 +86,8 @@ function pauldron({draw,grad,within},p,rear=false){
  const lid=draw('M'+L+' C'+bl+' '+tl+' '+T+' C'+tr+' '+br+' '+R+' '+lower+'Z',
   grad(x-42,y-38,x+27,y+12,'#f6eef4','#efe5ef','#ebdfeb'),'#b69eb1',1.05)
  within(lid,()=>{
+  draw('M'+rel(T,[-11,6])+' Q'+rel(tl,[5,20])+' '+rel(L,[18,7])+' Q'+rel(tl,[17,25])+' '+rel(T,[-11,6])+'Z','#d8cde2ad')
+  draw('M'+rel(R,[-19,-8])+' C'+rel(b1,[1,-13])+' '+rel(b2,[0,-12])+' '+rel(L,[-5,-9]),null,'#cdb4d0a2',.97)
   draw(lip+' Q'+rel(tl,[10,12])+' '+rel(L,[11,5])+'Z','#fbf6fce6')
   draw(lip+' Q'+rel(tl,[17,2])+' '+rel(L,[25,4])+'Z','#d9cde332')
   draw('M'+T+' Q'+rel(T,[22,14])+' '+rel(R,[-15,4])+' L'+rel(R,[10,7])+' L'+rel(T,[64,-8])+'Z','#d6c9dd75')
@@ -168,7 +171,10 @@ function steel({g,draw,grad,within},q){
   for(const x of [131,148])draw('M'+(x-7)+' 0 l6 -1 l1 -2.5 l1 2.5 l6 1 l-6 1 l-1 2.5 l-1 -2.5Z','#ffcf99','#db9c72',.65)
   draw('M75 -1 L84 -.4 M128 0 L132 -.4 M145 0 L149 -.4',null,'#fffae6',.85)
   draw('M0 9 Q338 6 546 -.1 L402 15 L0 23Z','#c8bedd77')
-  draw('M51 12 Q211 14 411 4',null,'#fdf6ff',.76)
+  draw('M51 12 Q211 14 411 4',null,'#fdf6ff',.96)
+  draw('M165 .14 L539 0 L231 1.1Z M285 1.6 L332 1.36 L291 6.7 L239 9Z','#fffbff97')
+  draw('M175 -1.21 L505 -.26 M214 -5.1 L296 -4.6',null,'#9884af98',.74)
+  draw('M158 -.06 L166 -1 L172 0 L166 .96Z','#fff3cc')
  })
  g.restore()
 }
@@ -221,6 +227,8 @@ function guard({g,draw,grad,within},q){
  draw('M0 -9 L14 -.2 L2 1Z','#2a59d2')
  draw('M1 .5 L13 .4 L0 9Z','#3779ee')
  draw('M-12 -.3 L0 -8 L-3 -4Z','#91e8ff')
+ draw('M-13 .4 L0 1 L-1 8Z M1 0 L12 .6 L0 8Z','#2445cd96')
+ draw('M-8 -4 L-7 -1 L-3 -.5 L-7 .3 L-8 3 L-8.8 .6 L-12 .1 L-8.7 -.9Z','#ffffff')
  draw('M-26 0 L-19 -3 L-19 3Z M0 12 L2 16 L0 18 L-2 16Z','#fff2d9')
  g.restore();g.restore()
 }
@@ -273,7 +281,7 @@ function charm({draw,g,grad},q){
  draw('M-8 55 L-1 51 L1 55Z','#dcfaff')
  g.restore()
 }
-const dark='#52495f',seam='#40384f'
+const seam='#40384f'
 function palm({draw,grad,g},q){
  const {wx:x,wy:y}=q
  g.save();g.rotate(Math.atan2(y,x))
@@ -286,65 +294,15 @@ function palm({draw,grad,g},q){
  draw('M'+(l-5)+' -16 Q'+(l-1)+' 0 '+(l-4)+' 15 L'+l+' 16 Q'+(l+5)+' 0 '+l+' -15Z','#41374d69')
  g.restore()
 }
-function fingers({g,draw,grad},q){
- const {n}=q
- const close=smooth((n-39)/8)
- const skin='#ffdfd2',skinShadow='#eebab0',outline='#c59697'
- // At the roll the four knuckles turn away in sequence. Each exposed
- // fingertip has an individual root and a fixed order along the grip.
- if(close<1){
-  const top=mix(-25,9,close),bottom=mix(19,10,close)
-  const heel=mix(-25,-20,close),side=mix(32,28,close)
-  g.save()
-  g.translate(0,top)
-  g.scale(1,(bottom-top)/44)
-  draw('M'+heel+' 4 Q-16 -3 -8 -3 Q7 -2 24 10 Q'+(side+5)+' 18 '+side+' 32 Q31 44 21 44 L-10 44 Q-16 29 -23 25 Q-28 21 '+heel+' 4Z',
-    grad(0,0,5,43,'#5b5265','#544b61','#50475e'),seam,.70)
-  draw('M-22 4 Q-9 2 7 7 L-8 6 Q3 8 11 15 Q-4 7 -20 11Z M-21 15 Q-14 15 -8 20 L-21 18Z','#786a842f')
-  draw('M-22 1 Q-9 -4 8 3 M-19 4 Q-13 1 -8 2',null,'#372f4654',.94)
-  for(let i=0;i<4;i++){
-   const x=-13+i*11.2
-   const lo=44+(i===1?1:i===2?.4:i===3?-1.4:-.1)
-   draw('M'+(x-.2)+' '+(lo-4)+' q-.5 12.7 11.4 5.8 l-.5 -4.8Z',skin,outline,.84)
-   draw('M'+x+' '+(lo-.4)+' q4 -9 -5 -20 q16 -9 17 3 q2 11 -2 17 q-5 2 -10 0Z',dark)
-   draw('M'+x+' '+lo+' q6 1 10 -1 l0 2 q-5 2 -10 1Z','#e0a29f9e')
-   draw('M'+(x+1)+' '+(lo-19)+' q10 2 8 14 q-2 -9 -8 -14Z','#998ca031')
-   draw('M'+x+' '+(lo-2)+' q6 2 10.4 -.1',null,'#81748b79',.84)
-   draw('M'+x+' '+(lo-.4)+' q5 -10 -6 -21 M'+x+' '+(lo-.4)+' q4 2 10.5 .1',null,'#41394f',.93)
-  }
-  g.restore()
- }
- // Fingertips peek round the far edge before turning towards the camera.
- if(n>43){
-  // Render the knuckles only after they clear the near glove.
-  for(let i=0;i<4;i++){
-   const t=smooth((n-(43+(3-i)*.22))/5.9),x=-13+i*10.3
-   if(!t)continue
-   g.save();g.translate(x,-9.1+2.9*t);g.scale(.83+.17*t,t)
-   draw('M-5 3 Q-6 -5 3 -11 Q8 -14 11 -10 Q14 -7 11 -4 Q8 -5 3 7 Q-3 13 -5 3Z',grad(-4,1,11,2,'#f5c6bb','#ffe4d9','#ffe2d3','#ffd5c4'),outline,.97)
-   draw('M-4 0 Q-6 8 1 7 Q-3 6 -4 0Z',skinShadow)
-   draw('M-3 -4 Q-1 -2 1 -3 M7 -5 Q9 -7 11 -6',null,'#d195937d',.83)
-   draw('M2 -6 Q5 -12 9 -10 L10 -8 Q8 -9 6 -6Z','#ffe8df','#dea9a498',.63)
-   draw('M0 -4 Q1 -8 7 -10',null,'#fff3dd',1.5)
-   g.restore()
-  }
-  const t=smooth((n-43)/4.5)
-  g.save();g.translate(21,10);g.scale(.7+.3*t,t)
-  draw('M-11 9 Q-4 7 -5 -2 L-7 -7 Q-7 -11 -4 -12 Q0 -13 3 -8 L7 1 Q9 4 6 7 Q4 9 -3 12 Q-10 13 -11 9Z',skin,outline,.86)
-  draw('M-6 -6 Q-6 -11 -4 -11 Q-1 -9 0 -6 L-4 -3Z','#ffede4')
-  draw('M-11 9 L-5 4 L-9 11Z',skinShadow)
-  g.restore()
- }
-}
 export function sword(ink,p,art){
  const q=controls({...p,n:p.swordN}),{g}=ink
  g.save()
  sleeve(ink,q)
  const align=()=>{g.translate(...q.fist);g.rotate(rad(q.angle))}
- g.save();align();palm(ink,q);g.restore()
  charm(ink,q)
+ g.save();align();palm(ink,q);g.restore()
  g.save();align()
- steel(ink,q);haft(ink,q);guard(ink,q);fingers(ink,q)
+ steel(ink,q);haft(ink,q);guard(ink,q);grasp(ink,q)
  g.restore();g.restore()
  const {wx,wy,px,py,gx,turn,...record}=q
  return Object.fromEntries(Object.entries(record).map(([k,v])=>[k,Array.isArray(v)?fmt(v):+v.toFixed(6)]))
