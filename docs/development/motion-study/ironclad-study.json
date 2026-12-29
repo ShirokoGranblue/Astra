@@ -1,0 +1,1791 @@
+{
+  "summary": {
+    "name": "ironclad",
+    "version": "4.2.43",
+    "fps": 30,
+    "bones": 86,
+    "slots": 73,
+    "mesh": 31,
+    "weighted": 25,
+    "ik": 6,
+    "transform": 0,
+    "physics": 0,
+    "regions": 83
+  },
+  "results": [
+    {
+      "name": "attack",
+      "seconds": 1.1667,
+      "tracks": 178,
+      "bones": 60,
+      "nk": 889,
+      "distinct": 51,
+      "bezier": 338,
+      "steps": 181,
+      "types": {
+        "Attachment": 30,
+        "RGBA": 5,
+        "Rotate": 48,
+        "TranslateX": 2,
+        "TranslateY": 2,
+        "Scale": 31,
+        "Translate": 41,
+        "Shear": 9,
+        "IkConstraint": 4,
+        "Deform": 4,
+        "DrawOrder": 1,
+        "Event": 1
+      },
+      "events": [
+        [
+          0,
+          "clear_vfx"
+        ],
+        [
+          0.1,
+          "attack_slash_start"
+        ]
+      ],
+      "swaps": [
+        [
+          0.1,
+          "bod",
+          "attack/bod attack"
+        ],
+        [
+          0.7667,
+          "bod",
+          "bod"
+        ],
+        [
+          0.1,
+          "bottom lower arm",
+          null
+        ],
+        [
+          0.7667,
+          "bottom lower arm",
+          "bottom lower arm"
+        ],
+        [
+          0.1,
+          "bottom lower arm attack",
+          "attack/bottom lower arm attack"
+        ],
+        [
+          0.7667,
+          "bottom lower arm attack",
+          null
+        ],
+        [
+          0.1,
+          "bottom upper arm",
+          null
+        ],
+        [
+          0.7667,
+          "bottom upper arm",
+          "bottom upper arm"
+        ],
+        [
+          0.1,
+          "bottom upper arm attack",
+          "attack/bottom upper arm attack"
+        ],
+        [
+          0.7667,
+          "bottom upper arm attack",
+          null
+        ],
+        [
+          0.1,
+          "bottom_hand",
+          null
+        ],
+        [
+          0.7667,
+          "bottom_hand",
+          "bottom_hand"
+        ],
+        [
+          0.1,
+          "bottom_hand_fingers",
+          null
+        ],
+        [
+          0.7667,
+          "bottom_hand_fingers",
+          "bottom_hand_fingers"
+        ],
+        [
+          0.1,
+          "collar_back",
+          "collar_back_attack_position"
+        ],
+        [
+          0.7667,
+          "collar_back",
+          "collar_back"
+        ],
+        [
+          0.1,
+          "front arm attack",
+          "attack/front arm attack"
+        ],
+        [
+          0.7667,
+          "front arm attack",
+          null
+        ],
+        [
+          0.1,
+          "front bracer attack",
+          "attack/front bracer attack"
+        ],
+        [
+          0.7667,
+          "front bracer attack",
+          null
+        ],
+        [
+          0.1,
+          "front hand attack",
+          "attack/front hand attack"
+        ],
+        [
+          0.7667,
+          "front hand attack",
+          null
+        ],
+        [
+          0.1,
+          "l foot",
+          "attack/l foot attack"
+        ],
+        [
+          0.8,
+          "l foot",
+          "l foot"
+        ],
+        [
+          0.1,
+          "l knee",
+          "attack/l knee attack"
+        ],
+        [
+          0.8,
+          "l knee",
+          "l knee"
+        ],
+        [
+          0.1,
+          "l lower leg",
+          "attack/l leg attack"
+        ],
+        [
+          0.8,
+          "l lower leg",
+          "l lower leg"
+        ],
+        [
+          0.1,
+          "l neck armor",
+          "attack/l neck armor attack"
+        ],
+        [
+          0.7667,
+          "l neck armor",
+          "l neck armor"
+        ],
+        [
+          0.1,
+          "l shoulder bottom back attack",
+          "attack/l shoulder bottom back attack"
+        ],
+        [
+          0.7667,
+          "l shoulder bottom back attack",
+          null
+        ],
+        [
+          0.1333,
+          "open hand_death",
+          "attack/bottom hand attack"
+        ],
+        [
+          0.7667,
+          "open hand_death",
+          null
+        ],
+        [
+          0.0667,
+          "r foot",
+          "attack/r foot attack"
+        ],
+        [
+          0.8,
+          "r foot",
+          "r foot"
+        ],
+        [
+          0.0667,
+          "r knee",
+          "attack/r knee attack"
+        ],
+        [
+          0.8,
+          "r knee",
+          "r knee"
+        ],
+        [
+          0.0667,
+          "r lower leg",
+          "attack/r lower leg attack"
+        ],
+        [
+          0.8,
+          "r lower leg",
+          "r lower leg"
+        ],
+        [
+          0.1,
+          "r neck armor",
+          "attack/r neck armor attack"
+        ],
+        [
+          0.7667,
+          "r neck armor",
+          "r neck armor"
+        ],
+        [
+          0.1,
+          "r shoulder armor bottom",
+          null
+        ],
+        [
+          0.7667,
+          "r shoulder armor bottom",
+          "r shoulder armor bottom"
+        ],
+        [
+          0.1,
+          "r shoulder armor top",
+          null
+        ],
+        [
+          0.7667,
+          "r shoulder armor top",
+          "r shoulder armor top"
+        ],
+        [
+          0.1,
+          "r shoulder bottom attack",
+          "attack/r shoulder bottom attack"
+        ],
+        [
+          0.7667,
+          "r shoulder bottom attack",
+          null
+        ],
+        [
+          0.1,
+          "r shoulder top attack",
+          "attack/r shoulder top attack"
+        ],
+        [
+          0.7667,
+          "r shoulder top attack",
+          null
+        ],
+        [
+          0,
+          "shine",
+          "shine"
+        ],
+        [
+          0.1667,
+          "shine",
+          null
+        ],
+        [
+          0.3333,
+          "shine",
+          "shine"
+        ],
+        [
+          0.1333,
+          "slash_mesh",
+          "slash_placeholder"
+        ],
+        [
+          0.5333,
+          "slash_mesh",
+          null
+        ],
+        [
+          0.1,
+          "top hand",
+          null
+        ],
+        [
+          0.7667,
+          "top hand",
+          "top hand"
+        ],
+        [
+          0.1,
+          "top lower arm",
+          null
+        ],
+        [
+          0.7667,
+          "top lower arm",
+          "top lower arm"
+        ],
+        [
+          0.1,
+          "top upper arm",
+          null
+        ],
+        [
+          0.7667,
+          "top upper arm",
+          "top upper arm"
+        ]
+      ],
+      "times": [
+        0,
+        0.03333,
+        0.06667,
+        0.08005,
+        0.08222,
+        0.09024,
+        0.0938,
+        0.1,
+        0.11078,
+        0.11775,
+        0.11796,
+        0.12565,
+        0.13333,
+        0.16667,
+        0.18485,
+        0.2,
+        0.23333,
+        0.26667,
+        0.3,
+        0.33333,
+        0.36667,
+        0.4,
+        0.43333,
+        0.46667,
+        0.5,
+        0.53333,
+        0.56667,
+        0.6,
+        0.63333,
+        0.66667,
+        0.7,
+        0.72939,
+        0.73333,
+        0.76112,
+        0.76288,
+        0.76319,
+        0.76345,
+        0.76376,
+        0.76401,
+        0.76667,
+        0.79178,
+        0.8,
+        0.83333,
+        0.86667,
+        0.9,
+        0.93333,
+        0.96667,
+        1,
+        1.03333,
+        1.06667,
+        1.16667
+      ]
+    },
+    {
+      "name": "attack_heavy",
+      "seconds": 1.5333,
+      "tracks": 175,
+      "bones": 63,
+      "nk": 1270,
+      "distinct": 59,
+      "bezier": 653,
+      "steps": 189,
+      "types": {
+        "Attachment": 29,
+        "RGBA": 2,
+        "Rotate": 54,
+        "TranslateX": 4,
+        "TranslateY": 4,
+        "Scale": 32,
+        "Translate": 37,
+        "Shear": 5,
+        "Inherit": 3,
+        "IkConstraint": 3,
+        "DrawOrder": 1,
+        "Event": 1
+      },
+      "events": [
+        [
+          0,
+          "clear_vfx"
+        ],
+        [
+          0.4139,
+          "heavy_slash_start"
+        ]
+      ],
+      "swaps": [
+        [
+          0.1667,
+          "bod",
+          "attack/bod attack"
+        ],
+        [
+          1.1,
+          "bod",
+          "bod"
+        ],
+        [
+          0.1667,
+          "bottom lower arm",
+          null
+        ],
+        [
+          1.1,
+          "bottom lower arm",
+          "bottom lower arm"
+        ],
+        [
+          0.1667,
+          "bottom lower arm attack",
+          "attack/bottom lower arm attack"
+        ],
+        [
+          1.1,
+          "bottom lower arm attack",
+          null
+        ],
+        [
+          0.1667,
+          "bottom upper arm",
+          null
+        ],
+        [
+          1.1,
+          "bottom upper arm",
+          "bottom upper arm"
+        ],
+        [
+          0.1667,
+          "bottom upper arm attack",
+          "attack/bottom upper arm attack"
+        ],
+        [
+          1.1,
+          "bottom upper arm attack",
+          null
+        ],
+        [
+          0.1667,
+          "bottom_hand",
+          null
+        ],
+        [
+          1.1,
+          "bottom_hand",
+          "bottom_hand"
+        ],
+        [
+          0.1667,
+          "bottom_hand_fingers",
+          null
+        ],
+        [
+          1.1,
+          "bottom_hand_fingers",
+          "bottom_hand_fingers"
+        ],
+        [
+          0.2,
+          "collar_back",
+          "collar_back_attack_position"
+        ],
+        [
+          1.1,
+          "collar_back",
+          "collar_back"
+        ],
+        [
+          0.1667,
+          "front arm attack",
+          "attack/front arm attack"
+        ],
+        [
+          1.1,
+          "front arm attack",
+          null
+        ],
+        [
+          0.1667,
+          "front bracer attack",
+          "attack/front bracer attack"
+        ],
+        [
+          1.1,
+          "front bracer attack",
+          null
+        ],
+        [
+          0.1667,
+          "front hand attack",
+          "attack/front hand attack"
+        ],
+        [
+          1.1,
+          "front hand attack",
+          null
+        ],
+        [
+          0.0771,
+          "l foot",
+          "attack/l foot attack"
+        ],
+        [
+          1.1,
+          "l foot",
+          "l foot"
+        ],
+        [
+          0.0771,
+          "l knee",
+          "attack/l knee attack"
+        ],
+        [
+          1.1,
+          "l knee",
+          "l knee"
+        ],
+        [
+          0.0771,
+          "l lower leg",
+          "attack/l leg attack"
+        ],
+        [
+          1.1,
+          "l lower leg",
+          "l lower leg"
+        ],
+        [
+          0.2,
+          "l neck armor",
+          "attack/l neck armor attack"
+        ],
+        [
+          1.1,
+          "l neck armor",
+          "l neck armor"
+        ],
+        [
+          0.1667,
+          "open hand_death",
+          "attack/bottom hand attack"
+        ],
+        [
+          1.1,
+          "open hand_death",
+          null
+        ],
+        [
+          0.1333,
+          "r foot",
+          "attack/r foot attack"
+        ],
+        [
+          1.0667,
+          "r foot",
+          "r foot"
+        ],
+        [
+          0.1333,
+          "r knee",
+          "attack/r knee attack"
+        ],
+        [
+          1.1,
+          "r knee",
+          "r knee"
+        ],
+        [
+          0.1333,
+          "r lower leg",
+          "attack/r lower leg attack"
+        ],
+        [
+          1.1,
+          "r lower leg",
+          "r lower leg"
+        ],
+        [
+          0.2,
+          "r neck armor",
+          "attack/r neck armor attack"
+        ],
+        [
+          1.1,
+          "r neck armor",
+          "r neck armor"
+        ],
+        [
+          0.1667,
+          "r shoulder armor bottom",
+          null
+        ],
+        [
+          1.1,
+          "r shoulder armor bottom",
+          "r shoulder armor bottom"
+        ],
+        [
+          0.1667,
+          "r shoulder armor top",
+          null
+        ],
+        [
+          1.1,
+          "r shoulder armor top",
+          "r shoulder armor top"
+        ],
+        [
+          0.1667,
+          "r shoulder bottom attack",
+          "attack/r shoulder bottom attack"
+        ],
+        [
+          1.1,
+          "r shoulder bottom attack",
+          null
+        ],
+        [
+          0.1667,
+          "r shoulder top attack",
+          "attack/r shoulder top attack"
+        ],
+        [
+          1.1,
+          "r shoulder top attack",
+          null
+        ],
+        [
+          0,
+          "shine",
+          "shine"
+        ],
+        [
+          0.4155,
+          "slash_mesh",
+          "slash_placeholder"
+        ],
+        [
+          0.8333,
+          "slash_mesh",
+          null
+        ],
+        [
+          0.1667,
+          "top hand",
+          null
+        ],
+        [
+          1.1,
+          "top hand",
+          "top hand"
+        ],
+        [
+          0.1667,
+          "top lower arm",
+          null
+        ],
+        [
+          1.1,
+          "top lower arm",
+          "top lower arm"
+        ],
+        [
+          0.1667,
+          "top upper arm",
+          null
+        ],
+        [
+          1.1,
+          "top upper arm",
+          "top upper arm"
+        ]
+      ],
+      "times": [
+        0,
+        0.06667,
+        0.07712,
+        0.09452,
+        0.1,
+        0.13333,
+        0.16667,
+        0.2,
+        0.23333,
+        0.26667,
+        0.3,
+        0.33333,
+        0.36667,
+        0.4,
+        0.40142,
+        0.41389,
+        0.41553,
+        0.42464,
+        0.42821,
+        0.43333,
+        0.46667,
+        0.5,
+        0.53333,
+        0.56667,
+        0.6,
+        0.63333,
+        0.66667,
+        0.7,
+        0.73333,
+        0.73377,
+        0.76518,
+        0.76667,
+        0.8,
+        0.83333,
+        0.86667,
+        0.9,
+        0.93057,
+        0.93333,
+        0.96667,
+        1,
+        1.02687,
+        1.03333,
+        1.05769,
+        1.06667,
+        1.08987,
+        1.09204,
+        1.09349,
+        1.09764,
+        1.1,
+        1.13333,
+        1.16667,
+        1.2,
+        1.23333,
+        1.26667,
+        1.3,
+        1.33333,
+        1.36667,
+        1.4,
+        1.53333
+      ]
+    },
+    {
+      "name": "cast",
+      "seconds": 1.5667,
+      "tracks": 112,
+      "bones": 51,
+      "nk": 536,
+      "distinct": 44,
+      "bezier": 266,
+      "steps": 84,
+      "types": {
+        "RGBA": 5,
+        "Attachment": 4,
+        "Rotate": 40,
+        "TranslateX": 2,
+        "TranslateY": 2,
+        "Scale": 22,
+        "Translate": 24,
+        "Shear": 9,
+        "ScaleX": 1,
+        "ScaleY": 1,
+        "DrawOrder": 1,
+        "Event": 1
+      },
+      "events": [
+        [
+          0,
+          "clear_vfx"
+        ],
+        [
+          0.1667,
+          "cast_eyes_start"
+        ],
+        [
+          1.2333,
+          "clear_vfx"
+        ]
+      ],
+      "swaps": [
+        [
+          0.1667,
+          "eye glow",
+          "eye glow"
+        ],
+        [
+          1.1667,
+          "eye glow",
+          null
+        ],
+        [
+          0.1333,
+          "l knee",
+          "attack/l knee attack"
+        ],
+        [
+          1.2,
+          "l knee",
+          "l knee"
+        ],
+        [
+          0.1333,
+          "l lower leg",
+          "attack/l leg attack"
+        ],
+        [
+          1.2,
+          "l lower leg",
+          "l lower leg"
+        ],
+        [
+          0,
+          "shine",
+          "shine"
+        ]
+      ],
+      "times": [
+        0,
+        0.03333,
+        0.1,
+        0.13333,
+        0.15865,
+        0.16667,
+        0.2,
+        0.23333,
+        0.26667,
+        0.3,
+        0.33333,
+        0.36667,
+        0.4,
+        0.43333,
+        0.46667,
+        0.5,
+        0.53333,
+        0.56667,
+        0.63333,
+        0.66667,
+        0.73333,
+        0.76667,
+        0.8,
+        0.83333,
+        0.86667,
+        0.9,
+        0.93333,
+        0.96667,
+        1,
+        1.03333,
+        1.06667,
+        1.1,
+        1.13333,
+        1.16667,
+        1.19274,
+        1.2,
+        1.23333,
+        1.26667,
+        1.3,
+        1.33333,
+        1.36667,
+        1.4,
+        1.46667,
+        1.56667
+      ]
+    },
+    {
+      "name": "die",
+      "seconds": 2.3333,
+      "tracks": 237,
+      "bones": 71,
+      "nk": 980,
+      "distinct": 60,
+      "bezier": 552,
+      "steps": 149,
+      "types": {
+        "Attachment": 51,
+        "RGBA": 13,
+        "Rotate": 62,
+        "TranslateX": 2,
+        "TranslateY": 2,
+        "Translate": 59,
+        "Scale": 37,
+        "Shear": 7,
+        "IkConstraint": 2,
+        "DrawOrder": 1,
+        "Event": 1
+      },
+      "events": [
+        [
+          0,
+          "clear_vfx"
+        ]
+      ],
+      "swaps": [
+        [
+          1.5667,
+          "back mask",
+          null
+        ],
+        [
+          1.5667,
+          "belt",
+          null
+        ],
+        [
+          1.5667,
+          "belt 2",
+          null
+        ],
+        [
+          1.5667,
+          "belt 3",
+          null
+        ],
+        [
+          0.1333,
+          "bod",
+          "attack/bod attack"
+        ],
+        [
+          1.5667,
+          "bod",
+          null
+        ],
+        [
+          1.5667,
+          "body death",
+          "death/body death"
+        ],
+        [
+          0.1333,
+          "bottom lower arm",
+          null
+        ],
+        [
+          0.1333,
+          "bottom lower arm attack",
+          "attack/bottom lower arm attack"
+        ],
+        [
+          1.5667,
+          "bottom lower arm attack",
+          null
+        ],
+        [
+          1.5667,
+          "bottom shoulder death",
+          "death/bottom shoulder death"
+        ],
+        [
+          0.1333,
+          "bottom upper arm",
+          null
+        ],
+        [
+          0.1333,
+          "bottom upper arm attack",
+          "attack/bottom upper arm attack"
+        ],
+        [
+          1.5667,
+          "bottom upper arm attack",
+          null
+        ],
+        [
+          0.1333,
+          "bottom_hand",
+          null
+        ],
+        [
+          0.1333,
+          "bottom_hand_fingers",
+          null
+        ],
+        [
+          1.5667,
+          "bracer_death",
+          "death/bracer_death"
+        ],
+        [
+          0.1333,
+          "collar_back",
+          "collar_back_attack_position"
+        ],
+        [
+          1.5667,
+          "collar_back",
+          null
+        ],
+        [
+          0.1333,
+          "front arm attack",
+          "attack/front arm attack"
+        ],
+        [
+          1.5667,
+          "front arm attack",
+          null
+        ],
+        [
+          0.1333,
+          "front bracer attack",
+          "attack/front bracer attack"
+        ],
+        [
+          1.5667,
+          "front bracer attack",
+          null
+        ],
+        [
+          0.1333,
+          "front hand attack",
+          "attack/front hand attack"
+        ],
+        [
+          1.5667,
+          "front hand attack",
+          null
+        ],
+        [
+          1.5667,
+          "hair",
+          null
+        ],
+        [
+          1.5667,
+          "hair death",
+          "death/hair death"
+        ],
+        [
+          1.5667,
+          "hand death",
+          "death/hand death"
+        ],
+        [
+          1.5667,
+          "head",
+          null
+        ],
+        [
+          1.5667,
+          "head death",
+          "death/head death"
+        ],
+        [
+          1.5,
+          "hips",
+          null
+        ],
+        [
+          0.1333,
+          "l foot",
+          "attack/l foot attack"
+        ],
+        [
+          0.1333,
+          "l knee",
+          "attack/l knee attack"
+        ],
+        [
+          0.7,
+          "l knee",
+          "death/knee_death"
+        ],
+        [
+          1.5333,
+          "l knee",
+          "attack/l knee attack"
+        ],
+        [
+          0.1333,
+          "l lower leg",
+          "attack/l leg attack"
+        ],
+        [
+          0.7,
+          "l lower leg",
+          "death/lower leg_death"
+        ],
+        [
+          1.5333,
+          "l lower leg",
+          "attack/l leg attack"
+        ],
+        [
+          0.1333,
+          "l neck armor",
+          "attack/l neck armor attack"
+        ],
+        [
+          1.5667,
+          "l neck armor",
+          null
+        ],
+        [
+          1.5667,
+          "lower arm_death",
+          "death/lower arm_death"
+        ],
+        [
+          0.1333,
+          "l shoulder armor bottom",
+          null
+        ],
+        [
+          0.1333,
+          "l shoulder armor top",
+          null
+        ],
+        [
+          0.1333,
+          "l shoulder bottom attack",
+          "attack/l shoulder bottom attack"
+        ],
+        [
+          1.5667,
+          "l shoulder bottom attack",
+          null
+        ],
+        [
+          0.1333,
+          "l shoulder bottom back attack",
+          "attack/l shoulder bottom back attack"
+        ],
+        [
+          1.5667,
+          "l shoulder bottom back attack",
+          null
+        ],
+        [
+          0.1333,
+          "l shoulder top attack",
+          "attack/l shoulder top attack"
+        ],
+        [
+          1.5667,
+          "l shoulder top attack",
+          null
+        ],
+        [
+          1.5667,
+          "neck",
+          null
+        ],
+        [
+          0.1333,
+          "open hand_death",
+          "death/open hand_death"
+        ],
+        [
+          0.8333,
+          "open hand_death",
+          "attack/bottom hand attack"
+        ],
+        [
+          1.5667,
+          "open hand_death",
+          null
+        ],
+        [
+          0.1333,
+          "r foot",
+          "attack/r foot attack"
+        ],
+        [
+          0.1333,
+          "r knee",
+          "attack/r knee attack"
+        ],
+        [
+          0.6667,
+          "r knee",
+          "death/knee_death"
+        ],
+        [
+          1.5333,
+          "r knee",
+          "attack/r knee attack"
+        ],
+        [
+          0.1333,
+          "r lower leg",
+          "attack/r lower leg attack"
+        ],
+        [
+          0.6667,
+          "r lower leg",
+          "death/lower leg_death"
+        ],
+        [
+          1.5333,
+          "r lower leg",
+          "attack/r lower leg attack"
+        ],
+        [
+          0.1333,
+          "r neck armor",
+          "attack/r neck armor attack"
+        ],
+        [
+          1.5667,
+          "r neck armor",
+          null
+        ],
+        [
+          0.1333,
+          "r shoulder armor bottom",
+          null
+        ],
+        [
+          0.1333,
+          "r shoulder armor top",
+          null
+        ],
+        [
+          0.1333,
+          "r shoulder bottom attack",
+          "attack/r shoulder bottom attack"
+        ],
+        [
+          1.5667,
+          "r shoulder bottom attack",
+          null
+        ],
+        [
+          0.1333,
+          "r shoulder top attack",
+          "attack/r shoulder top attack"
+        ],
+        [
+          1.5667,
+          "r shoulder top attack",
+          null
+        ],
+        [
+          0,
+          "shine",
+          "shine"
+        ],
+        [
+          0.1333,
+          "top hand",
+          null
+        ],
+        [
+          0.1333,
+          "top lower arm",
+          null
+        ],
+        [
+          1.5667,
+          "top mask",
+          null
+        ],
+        [
+          1.5667,
+          "top shoulder death",
+          "death/top shoulder death"
+        ],
+        [
+          0.1333,
+          "top upper arm",
+          null
+        ],
+        [
+          1.5667,
+          "upper arm_death",
+          "death/upper arm_death"
+        ]
+      ],
+      "times": [
+        0,
+        0.03333,
+        0.06667,
+        0.12554,
+        0.12644,
+        0.13333,
+        0.16667,
+        0.2,
+        0.23333,
+        0.26667,
+        0.33333,
+        0.36667,
+        0.4,
+        0.43333,
+        0.46667,
+        0.53333,
+        0.56667,
+        0.6,
+        0.63333,
+        0.66667,
+        0.7,
+        0.71912,
+        0.73333,
+        0.76667,
+        0.8,
+        0.83333,
+        0.84474,
+        0.86667,
+        0.9,
+        0.93333,
+        0.96667,
+        1,
+        1.03333,
+        1.06667,
+        1.1,
+        1.13333,
+        1.2,
+        1.23333,
+        1.33333,
+        1.36667,
+        1.4,
+        1.46667,
+        1.5,
+        1.53333,
+        1.56007,
+        1.56011,
+        1.56667,
+        1.6,
+        1.63333,
+        1.66667,
+        1.68918,
+        1.7,
+        1.73333,
+        1.76667,
+        1.8,
+        1.83333,
+        1.86667,
+        1.96667,
+        2,
+        2.33333
+      ]
+    },
+    {
+      "name": "hurt",
+      "seconds": 1,
+      "tracks": 137,
+      "bones": 64,
+      "nk": 662,
+      "distinct": 28,
+      "bezier": 463,
+      "steps": 52,
+      "types": {
+        "RGBA": 2,
+        "Attachment": 1,
+        "Rotate": 53,
+        "TranslateX": 2,
+        "TranslateY": 2,
+        "Translate": 50,
+        "Scale": 19,
+        "ScaleX": 1,
+        "ScaleY": 1,
+        "Shear": 4,
+        "DrawOrder": 1,
+        "Event": 1
+      },
+      "events": [
+        [
+          0,
+          "clear_vfx"
+        ]
+      ],
+      "swaps": [
+        [
+          0,
+          "shine",
+          "shine"
+        ]
+      ],
+      "times": [
+        0,
+        0.06667,
+        0.13333,
+        0.16667,
+        0.2,
+        0.23333,
+        0.26667,
+        0.3,
+        0.33333,
+        0.36667,
+        0.4,
+        0.43333,
+        0.46667,
+        0.5,
+        0.53333,
+        0.56667,
+        0.6,
+        0.66667,
+        0.7,
+        0.73333,
+        0.76667,
+        0.8,
+        0.83333,
+        0.86667,
+        0.9,
+        0.93333,
+        0.96667,
+        1
+      ]
+    },
+    {
+      "name": "idle_loop",
+      "seconds": 2,
+      "tracks": 73,
+      "bones": 43,
+      "nk": 181,
+      "distinct": 30,
+      "bezier": 107,
+      "steps": 1,
+      "types": {
+        "RGBA": 2,
+        "Attachment": 1,
+        "Rotate": 32,
+        "Translate": 19,
+        "Scale": 15,
+        "TranslateX": 1,
+        "TranslateY": 1,
+        "DrawOrder": 1,
+        "Event": 1
+      },
+      "events": [
+        [
+          0,
+          "clear_vfx"
+        ]
+      ],
+      "swaps": [
+        [
+          0,
+          "shine",
+          "shine"
+        ]
+      ],
+      "times": [
+        0,
+        0.1,
+        0.13333,
+        0.16667,
+        0.2,
+        0.26667,
+        0.4,
+        0.46667,
+        0.53333,
+        0.56667,
+        0.6,
+        0.73333,
+        0.8,
+        0.83333,
+        0.9,
+        0.93333,
+        1,
+        1.03333,
+        1.2,
+        1.33333,
+        1.36667,
+        1.4,
+        1.5,
+        1.6,
+        1.63333,
+        1.66667,
+        1.86667,
+        1.9,
+        1.93333,
+        2
+      ]
+    },
+    {
+      "name": "low_health_loop",
+      "seconds": 1.4667,
+      "tracks": 94,
+      "bones": 52,
+      "nk": 476,
+      "distinct": 44,
+      "bezier": 372,
+      "steps": 6,
+      "types": {
+        "RGBA": 3,
+        "Attachment": 2,
+        "Rotate": 41,
+        "TranslateX": 2,
+        "TranslateY": 2,
+        "Scale": 19,
+        "Translate": 23,
+        "Shear": 1,
+        "DrawOrder": 1
+      },
+      "events": [],
+      "swaps": [
+        [
+          0,
+          "shine",
+          "shine"
+        ],
+        [
+          0.8333,
+          "tired_puff",
+          "tired_puff"
+        ],
+        [
+          1.1,
+          "tired_puff",
+          null
+        ]
+      ],
+      "times": [
+        0,
+        0.03333,
+        0.1,
+        0.13333,
+        0.16667,
+        0.2,
+        0.23333,
+        0.26667,
+        0.3,
+        0.33333,
+        0.36667,
+        0.4,
+        0.43333,
+        0.46667,
+        0.5,
+        0.53333,
+        0.56667,
+        0.6,
+        0.63333,
+        0.66667,
+        0.7,
+        0.73333,
+        0.76667,
+        0.8,
+        0.83333,
+        0.86667,
+        0.9,
+        0.93333,
+        0.96667,
+        1,
+        1.03333,
+        1.06667,
+        1.1,
+        1.13333,
+        1.16667,
+        1.2,
+        1.23333,
+        1.26667,
+        1.3,
+        1.33333,
+        1.36667,
+        1.4,
+        1.43333,
+        1.46667
+      ]
+    },
+    {
+      "name": "relaxed_loop",
+      "seconds": 12,
+      "tracks": 113,
+      "bones": 41,
+      "nk": 323,
+      "distinct": 59,
+      "bezier": 201,
+      "steps": 0,
+      "types": {
+        "Attachment": 20,
+        "RGBA": 1,
+        "Rotate": 31,
+        "Scale": 21,
+        "Translate": 29,
+        "Shear": 6,
+        "IkConstraint": 1,
+        "Deform": 2,
+        "DrawOrder": 1,
+        "Event": 1
+      },
+      "events": [
+        [
+          0,
+          "clear_vfx"
+        ]
+      ],
+      "swaps": [
+        [
+          0,
+          "bod",
+          "attack/bod attack"
+        ],
+        [
+          0,
+          "clipper",
+          "clipper"
+        ],
+        [
+          0,
+          "collar_back",
+          "collar_back_attack_position"
+        ],
+        [
+          0,
+          "l foot",
+          "attack/l foot attack"
+        ],
+        [
+          0,
+          "l knee",
+          "attack/l knee attack"
+        ],
+        [
+          0,
+          "l lower leg",
+          "attack/l leg attack"
+        ],
+        [
+          0,
+          "l neck armor",
+          "attack/l neck armor attack"
+        ],
+        [
+          0,
+          "l shoulder armor bottom",
+          null
+        ],
+        [
+          0,
+          "l shoulder armor top",
+          null
+        ],
+        [
+          0,
+          "l shoulder bottom attack",
+          "attack/l shoulder bottom attack"
+        ],
+        [
+          0,
+          "l shoulder bottom back attack",
+          "attack/l shoulder bottom back attack"
+        ],
+        [
+          0,
+          "l shoulder top attack",
+          "attack/l shoulder top attack"
+        ],
+        [
+          0,
+          "r foot",
+          "attack/r foot attack"
+        ],
+        [
+          0,
+          "r knee",
+          "attack/r knee attack"
+        ],
+        [
+          0,
+          "r lower leg",
+          "attack/r lower leg attack"
+        ],
+        [
+          0,
+          "r neck armor",
+          "attack/r neck armor attack"
+        ],
+        [
+          0,
+          "r shoulder armor bottom",
+          null
+        ],
+        [
+          0,
+          "r shoulder armor top",
+          null
+        ],
+        [
+          0,
+          "r shoulder bottom attack",
+          "attack/r shoulder bottom attack"
+        ],
+        [
+          0,
+          "r shoulder top attack",
+          "attack/r shoulder top attack"
+        ]
+      ],
+      "times": [
+        0,
+        0.26667,
+        0.4,
+        0.53333,
+        0.93333,
+        1.2,
+        1.26667,
+        1.46667,
+        1.6,
+        2,
+        2.03333,
+        2.26667,
+        2.33333,
+        2.53333,
+        2.73333,
+        3,
+        3.26667,
+        3.33333,
+        3.66667,
+        3.73333,
+        4,
+        4.26667,
+        4.4,
+        4.53333,
+        4.93333,
+        5.2,
+        5.26667,
+        5.46667,
+        5.6,
+        6,
+        6.26667,
+        6.33333,
+        6.53333,
+        6.73333,
+        7,
+        7.26667,
+        7.33333,
+        7.66667,
+        7.73333,
+        8,
+        8.26667,
+        8.4,
+        8.53333,
+        8.93333,
+        9.16667,
+        9.2,
+        9.46667,
+        9.6,
+        10,
+        10.26667,
+        10.33333,
+        10.53333,
+        10.73333,
+        11,
+        11.26667,
+        11.33333,
+        11.66667,
+        11.73333,
+        12
+      ]
+    }
+  ]
+}

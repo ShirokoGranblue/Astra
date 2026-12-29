@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astra · 待机 A / 静态校准验收</title>
+<style>
+:root{color-scheme:dark;--ink:#f3f1fb;--dim:#b5b9cd;--line:#373c52;--mint:#71e1ca;--gold:#ffdaa3;--back:#26293d}
+*{box-sizing:border-box}
+body{margin:0;background:#10121c;color:var(--ink);font:14px/1.6 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1424px,100%);margin:0 auto;padding:17px clamp(12px,2.4vw,36px) 20px}
+header,nav,.row,.group,.cap,footer{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+header,nav,.row,.cap,footer{justify-content:space-between}
+h1,h2,p,figure{margin:0}
+h1{font-weight:600;font-size:clamp(22px,2.05vw,30px);letter-spacing:.035em}
+.brand{color:var(--gold);font:bold 12px/1.5 "Segoe UI",sans-serif;letter-spacing:.2em}
+h2{font-size:16px;font-weight:600}
+a{color:#c3caff;text-decoration:none;border-bottom:1px solid #636781}
+a:hover{color:white}
+nav{padding:14px 0 13px}
+button{font:inherit;line-height:1.55;cursor:pointer;border:1px solid #40455e;background:#1b1f31;color:#dcdfee;padding:5px 10px;border-radius:7px}
+button:hover,button:focus-visible{border-color:#b1bad4}
+button[aria-pressed=true]{color:#17192b;background:#d1d6fe;border-color:#d1d6fe}
+button#guide[aria-pressed=true]{color:#98f6de;border-color:#467869;background:#173532}
+button:disabled{cursor:default;opacity:.5}
+.group{gap:6px}
+.panes{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:16px;align-items:start}
+figure,aside{border-radius:14px;overflow:hidden;background:#191d2b;border:1px solid var(--line);min-width:0}
+.cap{padding:10px 15px;color:#ced1e7}
+.cap b{font-weight:500;color:var(--ink)}
+#stage{display:grid;place-items:center;background:var(--back);position:relative;overflow:hidden}
+#stage.alpha{background:#000}
+#art{display:block;width:100%;aspect-ratio:4/3;max-height:calc(100vh - 240px);min-height:380px;overflow:hidden}
+#stage.small{min-height:445px;padding:12px 0;overflow:auto;justify-items:center}
+#stage.small #art{min-height:0;max-height:none;max-width:none;flex:none}
+#stage.alpha image{filter:url(#opacityMap)}
+#foot{display:block;width:100%;background:#292e43;border:1px solid #3b415a;border-radius:8px;margin:10px 0}
+#caption{color:var(--dim);font-size:13px;margin:10px 15px 11px}
+aside>div{padding:13px 16px}
+aside>div+div{border-top:1px solid var(--line)}
+#badge{color:var(--mint);font-weight:600}
+.muted,footer{color:var(--dim);font-size:13px}
+.points{display:grid;grid-template-columns:auto 1fr auto;gap:6px 0;margin:8px 0}
+.points span:nth-child(3n+2){text-align:center}
+.points span:nth-child(3n){text-align:right}
+.points span:nth-child(-n+3){color:var(--dim);font-size:12px}
+.mint{color:var(--mint)}.gold{color:var(--gold)}
+.legend{display:flex;gap:13px;font-size:13px}
+#extra{margin:9px 0 0;font-size:13px;display:none}
+#extra.on{display:flex}
+footer{padding:12px 0 0}
+#layer{font-family:"Segoe UI","Microsoft YaHei",sans-serif}
+#stage.checkers{background-color:#606579;background-image:conic-gradient(#767c91 25%,transparent 0 50%,#767c91 0 75%,transparent 0);background-size:28px 28px}
+#stage.checkers.alpha{background:#000}
+@media(max-width:1050px){.panes{grid-template-columns:minmax(0,1fr) 270px;gap:10px}aside>div{padding:12px}.points{font-size:13px}nav{align-items:flex-start}button{padding:4px 8px}}
+@media(max-width:850px){.panes{display:flex;flex-direction:column}figure,aside{width:100%}aside{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}aside>div+div{border-top:0;border-left:1px solid var(--line)}#art{min-height:0;max-height:none}#stage.small{min-height:395px}}
+@media(max-width:545px){aside{display:block}aside>div+div{border-left:0;border-top:1px solid var(--line)}.cap{padding:8px 10px;font-size:12px}header .group{font-size:13px}nav{padding:11px 0}button{font-size:13px;padding:4px 8px}#stage.small{display:flex;align-items:center;justify-content:safe center}#stage.small #art{flex-shrink:0}.legend{gap:9px}#caption{margin:10px}}
+</style>
+</head>
+<body>
+<main>
+<header><div><div class="brand">✦　ASTRA　 /　 IDLE A　 ·　 V004</div><h1>待机母稿 · 画布与脚点</h1></div>
+<div class="group"><a id="linkM" href="../../../../../refs/masters/A/v004/canvas/v001/astra_idle_A_v004_2048x1536.png">母稿 PNG ↗</a>　<a id="linkG" href="../../../../../refs/masters/A/v004/canvas/v001/astra_idle_A_v004_1024x768.png">导出 PNG ↗</a>　<a href="points.csv">坐标表 ↗</a></div></header>
+<nav aria-label="验收视图">
+<div class="group" id="views" role="group" aria-label="检查位置"></div>
+<div class="group" id="backgrounds" role="group" aria-label="背景"></div>
+</nav>
+<div class="panes">
+<figure>
+<div class="cap"><b id="dimensions"></b><div class="group"><button data-image="master">母稿</button><button data-image="game">导出</button><button id="guide">参考线</button></div></div>
+<div id="stage">
+<svg id="art" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 768" role="img" aria-label="当前校准图，参考线可关闭">
+<defs><filter id="opacityMap" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+<feColorMatrix type="matrix" values="0 0 0 1 0  0 0 0 1 0  0 0 0 1 0  0 0 0 0 1"/></filter></defs>
+<image id="sprite" width="1024" height="768" preserveAspectRatio="none"/>
+<g id="layer"></g></svg>
+</div>
+<div class="cap" id="extra"><div class="group"><button data-height="250">250 px</button><button data-height="275">275 px</button><button data-height="320">320 px</button></div><span class="muted">主发顶至地面，按 CSS 像素显示</span></div>
+<p id="caption" aria-live="polite"></p>
+</figure>
+<aside>
+<div>
+<div class="row"><h2>前掌落点</h2><span id="badge">静态合格</span></div>
+<svg id="foot" viewBox="349 605 202 93" role="img" aria-label="前掌落点放大"><image id="shoes" width="1024" height="768"/><g id="zoomMarks"></g></svg>
+<div class="legend"><span class="mint">●　前掌实测</span><span class="gold">＋　地面锚点 P</span></div>
+<div class="points" id="values"></div>
+<p class="muted" id="readout"></p>
+</div>
+<div><h2>透明边缘</h2>
+<p id="margins" style="margin:7px 0"></p>
+<p class="muted" id="edge"></p>
+<p class="muted" style="margin-top:9px">蓝晶坠与裙边在图中相接。细链保留半透明像素，缩小后请核对轮廓。</p>
+</div>
+</aside>
+</div>
+<footer><span>静态预览　 /　左右以角色自身为准　 /　参考线不写入素材</span>
+<div class="group"><a href="../../../../../refs/masters/A/v004/astra_idle_A_v004.png">已确认的原图</a>　<a href="measurements.json">测量数据</a></div></footer>
+</main>
+<script>
+const el=id=>document.getElementById(id)
+const stage=el('stage'), art=el('art')
+const mint='#71e1ca',gold='#ffdaa3'
+const images={
+ master:{id:'linkM',k:2,r:[761,1347.5],l:[1031,1340.5],heel:[969,1334.5],m:[260,285,769,188],chain:146,peak:6},
+ game:{id:'linkG',k:1,r:[380.5,673.5],l:[515,670.5],heel:[484.5,666.5],m:[130,143,385,94],chain:168,peak:3}
+}
+const views={
+ full:['全画布','0 0 1024 768','虚线框是安全边距。地面线通过两脚中点，近脚略低于远脚。'],
+ feet:['双脚','329 554 246 184.5','检查靴底最低接触行，细跟单独记录。右脚在画面左侧。'],
+ head:['发丝与角','267 107 276 207','查看角尖、呆毛内孔、耳坠和发束之间的空隙。'],
+ wing:['双翼','140 141 544 408','检查翼指、翼膜和下缘弧线。翼尖坐标按母稿投影。'],
+ gem:['手与剑坠','284 336 140 105','留意右手的指缝、剑格及链节。蓝晶坠贴近裙边，原图已有这处相接。'],
+ tip:['剑尖','102 527 160 120','核对刃尖和裙摆之间的负形，切换黑白底查看浅色边线。'],
+ tail:['尾尖','490 530 165 123.75','核对尾尖与靴子之间的透明间隔。'],
+ small:['实际尺寸','119 123 560 596','按游戏导出图查看 250、275、320 px 站高。此处是比例预览，没有加载游戏场景。']
+}
+const backs={'深底':'#26293d','黑底':'#000','白底':'#fff','灰底':'#89898b','棋盘':'checkers','透明度':'alpha'}
+let view='full',bg='深底',source='master',guide=true,height=275
+function group(id,labels,cb){
+ for(const [key,name] of Object.entries(labels)){
+  const b=document.createElement('button'); b.textContent=name; b.dataset.key=key
+  b.onclick=()=>{cb(key);draw()}
+  el(id).append(b)
+ }
+}
+group('views',Object.fromEntries(Object.entries(views).map(([k,v])=>[k,v[0]])),k=>{
+ view=k
+ if(k==='small')source='game'
+ guide=['full','feet'].includes(k)
+})
+group('backgrounds',Object.fromEntries(Object.keys(backs).map(k=>[k,k])),k=>bg=k)
+const press=(b,flag)=>b.setAttribute('aria-pressed',flag)
+for(const b of document.querySelectorAll('[data-image]'))b.onclick=()=>{
+ source=b.dataset.image
+ if(view==='small'&&source==='master'){view='full'; guide=true}
+ draw()
+}
+for(const b of document.querySelectorAll('[data-height]'))b.onclick=()=>{height=+b.dataset.height;draw()}
+el('guide').onclick=()=>{guide=!guide;draw()}
+function line(x,y,X,Y,c,w=1,d=''){
+ return '<line x1="'+x+'" y1="'+y+'" x2="'+X+'" y2="'+Y+'" stroke="'+c+'" stroke-width="'+w+'" stroke-dasharray="'+d+'" />'
+}
+function dot(x,y,c,r){
+ return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" stroke="#112434" stroke-width="'+(r*.29)+'"/>'
+}
+function tag(x,y,t,c,fs=15){
+ const w=(t.length*.56+1.55)*fs
+ return '<g transform="translate('+x+' '+y+')"><rect x="'+(-w/2)+'" y="'+(-fs*.89)+'" width="'+w+'" height="'+(fs*1.68)+'" rx="'+fs*.34+'" fill="#111725" fill-opacity=".93"/><text y="'+fs*.29+'" font-size="'+fs+'" font-weight="600" fill="'+c+'" text-anchor="middle">'+t+'</text></g>'
+}
+const fmt=p=>'('+p.join(', ')+')'
+function base(data,mode){
+ const k=data.k, z=mode==='full'?1:mode==='feet'?.32:.52
+ const [r,l]=[data.r,data.l].map(pt=>pt.map(v=>v/k))
+ let s=line(0,672,1024,672,gold,1.3*z,6*z+' '+5*z)
+ s+=line(448,672-10*z,448,672+10*z,gold,2*z)+line(448-10*z,672,448+10*z,672,gold,2*z)
+ for(const [pt,lab] of [[r,'R'],[l,'L']]){
+   s+=dot(...pt,mint,5*z)+line(...pt,pt[0],672+20*z,mint,1.2*z)
+   s+=tag(pt[0],672+34*z,mode==='feet'?lab+' '+fmt(lab==='R'?data.r:data.l):lab,mint,15*z)
+ }
+ s+=tag(448,672+34*z,'P',gold,15*z)
+ if(mode==='full')s+=tag(448,731,fmt([448*k,672*k]),gold,12)
+ if(mode==='feet'){
+   const [x,y]=data.heel.map(v=>v/k)
+   s+=dot(x,y,'#cdd3ff',1.5)+line(x,y+2,x,686,'#cdd3ff',.35,'1 1')+tag(x,692,'HEEL '+fmt(data.heel),'#cdd3ff',4.8)
+ }
+ return s
+}
+function guides(data){
+ const k=data.k
+ if(view==='full'){
+  let s='<rect x="24" y="24" width="976" height="720" rx="3" fill="none" stroke="#9dacc2" stroke-opacity=".56" stroke-width="1.2" stroke-dasharray="8 7"/>'
+  s+=line(488,172,776,172,mint,1,'5 5')+line(760,172,760,672,mint,1.3)+line(748,672,772,672,mint,1.6)
+  s+=tag(760,422,(500*k)+' px',mint,17)+tag(760,147,'Y '+172*k,mint,15)
+  s+=tag(916,50,'SAFE  '+24*k+' px','#c9d2ec',14)
+  return s+base(data,'full')
+ }
+ if(view==='feet')return base(data,'feet')
+ const labels={
+  gem:[[325.33,425.42,'G'],[379.61,372.86,'M'],[343,408.73,'FIST']],
+  wing:[[223.58,399.74,'R'],[588.73,390.32,'L']],
+  head:[[443.61,172,'CROWN'],[397.81,143.75,'HORN']],
+  tip:[[129.83,619.35,'T']], tail:[[534.37,631.76,'TAIL']]
+ }
+ const f=Number(views[view][1].split(' ')[2])*.019
+ return (labels[view]||[]).map(([x,y,t])=>dot(x,y,mint,f*.31)+tag(x,y+f*1.55,t,mint,f)).join('')
+}
+function draw(){
+ const d=images[source],k=d.k,small=view==='small'
+ const path=el(d.id).getAttribute('href')
+ for(const id of ['sprite','shoes'])el(id).setAttribute('href',path)
+ stage.style.setProperty('--back',backs[bg].startsWith('#')?backs[bg]:'#212338')
+ stage.classList.toggle('checkers',bg==='棋盘')
+ stage.classList.toggle('alpha',bg==='透明度')
+ stage.classList.toggle('small',small)
+ el('extra').classList.toggle('on',small)
+ art.setAttribute('viewBox',views[view][1])
+ art.style.width=small?560*height/500+'px':''
+ art.style.height=small?596*height/500+'px':''
+ el('guide').disabled=small
+ el('layer').innerHTML=guide&&!small?guides(d):''
+ el('zoomMarks').innerHTML=base(d,'inset')
+ el('caption').textContent=bg==='透明度'?'白色表示不透明，黑色表示透明，灰色表示部分透明。参考线可单独关闭。':views[view][2]
+ el('dimensions').textContent=(source==='master'?'标准母稿':'游戏尺寸')+'　'+(1024*k)+' × '+(768*k)+'　RGBA'
+ el('values').innerHTML=['位置','实测坐标','偏差¹','右脚 R',fmt(d.r),k===2?'1.35':'1.58','左脚 L',fmt(d.l),k===2?'1.35':'1.80','中点',k===2?'(896, 1344)':'(447.75, 672)','—'].map(t=>'<span>'+t+'</span>').join('')
+ el('readout').textContent='¹ 对照提案，单位为导出像素，容差 2 px。地面锚点 P = '+fmt([448*k,672*k])+'。'
+ el('margins').textContent='左、上、右、下净空为 '+d.m.join(' / ')+' px。'
+ el('edge').textContent='按 Alpha ≥128/255 量净空。轮廓 3 px 以外最高为 '+d.peak+'/255。细链连续，最淡一行的峰值为 '+d.chain+'/255。'
+ for(const b of el('views').children)press(b,b.dataset.key===view)
+ for(const b of el('backgrounds').children)press(b,b.dataset.key===bg)
+ for(const b of document.querySelectorAll('[data-image]'))press(b,b.dataset.image===source)
+ for(const b of document.querySelectorAll('[data-height]'))press(b,+b.dataset.height===height)
+ press(el('guide'),guide&&!small)
+}
+draw()
+</script>
+</body>
+</html>

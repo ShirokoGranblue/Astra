@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Astra · S4 起身回待机 · v003 与 v004 逐帧对照</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%239ce2d3' d='M16 0 20 12 32 16 20 20 16 32 12 20 0 16 12 12Z'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:dark;--bg:#10141e;--base:#181f2e;--deep:#0d121d;--ink:#eff4ff;--sub:#a4b1ca;--line:#323e54;--mint:#9ce2d3;--gold:#f1cf9b;--stage:#293449;--mono:Consolas,"SFMono-Regular",monospace}
+*{box-sizing:border-box}
+body{background:var(--bg);margin:0;color:var(--ink);font:14px/1.45 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif}
+main{width:min(95%,1550px,max(860px,calc((100vh - 292px)*2.66)));margin:auto;padding:19px 0 16px}
+h1,p,figure{margin:0}
+header,.tools,.row,.group,nav,.meta,.run,.track,.steps,footer,figcaption,.label,.tips,.badge{display:flex;align-items:center}
+header,.tools,.run,.track,footer,figcaption{justify-content:space-between;gap:12px}
+header{margin-bottom:16px}
+.row{gap:12px}
+nav{gap:17px;flex-wrap:wrap}
+.brand{font:600 12px/1.4 var(--mono);letter-spacing:.15em;color:var(--mint)}
+h1{font-size:clamp(20px,1.8vw,26px);line-height:1.35;font-weight:650;letter-spacing:.04em}
+h1 small{font-size:13px;color:var(--sub);font-weight:500;letter-spacing:.03em}
+.logo{width:45px;color:var(--gold)}
+a{color:var(--mint);text-decoration:none;font-size:13px}
+a:hover{text-decoration:underline;text-underline-offset:4px;color:#e2fff7}
+a:focus-visible,button:focus-visible,input:focus-visible,canvas:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+button,input{font:inherit;color:inherit}
+button{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:34px;padding:6px 13px;border:1px solid var(--line);border-radius:7px;background:#1e2738;cursor:pointer;white-space:nowrap}
+button:hover:enabled{border-color:var(--mint);color:var(--mint)}
+button:disabled{opacity:.38;cursor:default}
+button[aria-pressed=true]{color:var(--mint);border-color:#699a99;background:#203c42}
+.group{border:1px solid #30394d;padding:3px;gap:3px;border-radius:9px;background:var(--deep)}
+.group button{border:0;font-size:13px;background:none;color:var(--sub);min-height:30px;padding:5px 13px;border-radius:6px}
+.group button[aria-pressed=true]{color:var(--ink);background:#33425b}
+.group button:hover:enabled{background:#273448}
+.tools,.run,footer{flex-wrap:wrap}
+.tools{margin-bottom:11px}
+.badge{gap:7px;color:var(--sub);font-size:13px}
+.badge button{padding:3px;min-height:28px;width:28px;border-radius:50%;background:none;border-color:transparent}
+.badge button[aria-pressed=true]{border-color:var(--mint)}
+.badge i{display:block;width:20px;height:20px;background:var(--swatch);border-radius:50%;box-shadow:inset 0 0 0 1px #7789ab80}
+.grid,.badge i.grid{background-color:#394458;background-image:conic-gradient(#596680 25%,transparent 25% 50%,#596680 50% 75%,transparent 75%);background-size:24px 24px}
+.badge i.grid{background-size:10px 10px}
+.stage{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stage.solo{grid-template-columns:minmax(0,1fr);width:min(100%,max(540px,calc((100vh - 292px)*1.3333)));margin-inline:auto}
+figure{overflow:hidden;background:var(--base);border-radius:10px;border:1px solid var(--line)}
+figcaption{padding:8px 12px;color:var(--sub);font-size:12px;gap:6px}
+.label{gap:9px}
+.label strong{color:var(--ink);font-size:14px;font-weight:600}
+.label i{width:7px;height:7px;border-radius:50%;background:var(--gold)}
+#done .label i{background:var(--mint)}
+figcaption a{font-size:12px;white-space:nowrap}
+@media(max-width:760px){figcaption .row{gap:7px}figcaption .label span{display:none}}
+canvas{display:block;width:100%;height:auto;aspect-ratio:4/3;touch-action:pan-y;cursor:zoom-in}
+canvas.zoomed{cursor:grab;touch-action:none}
+canvas.zoomed:active{cursor:grabbing}
+.paper:not(.grid){background:var(--stage)}
+#repeat button[aria-pressed=true]{background:#224442;color:var(--mint)}
+#repeat button{font-size:13px;padding:5px 10px}
+#repeat{max-width:100%}
+@media(max-width:930px){#repeat{order:3}.run .meta{flex-basis:100%}}
+@media(max-width:580px){#repeat{width:100%}#repeat button{flex:1;padding-inline:6px}.tools .group:nth-child(2){width:100%}}
+@media(max-width:360px){#repeat button{font-size:12px;padding-inline:4px}}
+.deck{margin:12px 0 0;background:var(--base);border-radius:10px;border:1px solid var(--line);padding:13px 16px 11px}
+.run{gap:10px}
+.meta{gap:12px;color:var(--sub);font:14px var(--mono)}
+#frame{font:600 31px/1.1 var(--mono);color:var(--mint);letter-spacing:.03em}
+#phase{font:500 13px/1.2 "Microsoft YaHei UI",system-ui,sans-serif;color:var(--gold);min-width:70px}
+#play{font-weight:600;background:var(--mint);border-color:var(--mint);color:#133431;min-width:94px}
+#play:hover{background:#bbf6e8}
+.run .row{gap:7px}
+#play svg,#prev svg,#next svg{width:16px;height:16px;fill:currentColor}
+#prev,#next{padding:7px 11px}
+.track{gap:12px;margin-top:8px;font:13px var(--mono);color:var(--sub)}
+#scrub{display:block;flex:1;width:100%;margin:0;min-width:0;accent-color:var(--mint);height:26px;cursor:pointer;touch-action:none}
+.steps{display:grid;grid-template-columns:repeat(6,1fr);gap:7px;margin-top:8px}
+.steps button{font-size:13px;line-height:1.35;min-height:35px;background:transparent;color:#c1cce0}
+.steps button[aria-current]{background:#1b343c;border-color:#507f80;color:var(--mint)}
+.steps b{font:600 14px var(--mono);color:var(--ink)}
+footer,.tips{color:var(--sub);font-size:12px;gap:8px;flex-wrap:wrap}
+footer{margin-top:12px}
+kbd{font:12px var(--mono);border:1px solid #3b485f;background:var(--base);border-radius:4px;color:var(--ink);padding:2px 5px}
+#notice{padding:8px 12px;color:var(--gold);border-radius:7px;background:#352c26;margin-top:10px}
+[hidden]{display:none!important}
+@media(min-width:841px) and (max-height:790px){
+main{padding-top:10px}
+header{margin-bottom:10px}
+.tools,.deck{margin-top:6px;margin-bottom:6px}
+.deck{padding:8px 12px}
+.track,.steps{margin-top:5px}
+footer{margin-top:8px}
+}
+@media(max-width:990px){
+main{width:96%}
+.group button{padding-inline:9px}
+.tools,.run{gap:8px}
+.steps button{padding:5px}
+.tips{display:none}
+}
+@media(max-width:840px){
+main{width:94%;padding:13px 0}
+.logo{width:38px}
+header{flex-wrap:wrap;margin-bottom:12px}
+.tools{gap:7px;justify-content:start}
+.tools .badge{margin-left:auto}
+.run{justify-content:space-between}
+.meta{flex:1 1 100%;gap:9px}
+#phase{margin-left:auto;text-align:right}
+#frame{font-size:26px}
+.steps{grid-template-columns:repeat(3,1fr)}
+.stage{gap:8px}
+figcaption{padding:6px 9px}
+.deck{padding:10px}
+nav{gap:7px 14px}
+}
+@media(max-width:660px){
+header{gap:8px}
+.tools .group:first-child{width:100%}
+.tools .group button{flex:1;min-width:0}
+.tools .badge{margin-left:0}
+.tools{justify-content:space-between}
+.stage{grid-template-columns:minmax(0,1fr)}
+.stage:not(.solo){max-width:445px;margin:auto}
+.group button{padding-inline:10px}
+.run .row{gap:5px}
+#play{min-width:70px;padding-inline:9px}
+#prev,#next{padding:7px 9px}
+.run .group button{padding-inline:9px}
+.steps button{gap:4px;font-size:12px}
+.steps b{font-size:12px}
+.label{gap:7px}
+.track{gap:7px}
+}
+@media(max-width:420px){
+.logo{width:32px}
+.brand{font-size:11px}
+header .row{gap:7px}
+.tools .group:nth-child(2){width:100%}
+.badge button{width:30px;min-height:30px}
+.steps{gap:5px}
+.steps button{padding-inline:2px}
+#phase{font-size:12px}
+nav{font-size:12px}
+}
+@media(max-width:359px){
+.steps button{flex-direction:column;gap:2px}
+#play{min-width:62px}
+#prev,#next{padding-inline:7px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div class="row">
+  <svg class="logo" aria-hidden="true" viewBox="0 0 48 54" fill="none">
+   <path d="M24 2 28 21 43 27 28 32 24 52 20 32 5 27 20 21Z" stroke="currentColor" stroke-width="1.6"/>
+   <path d="M10 12 19 17 24 7 29 17 38 12 34 23 44 27 34 31 38 42 29 37 24 48 19 37 10 42 14 31 4 27 14 23Z" stroke="currentColor" opacity=".46"/>
+   <path d="M24 16 29 27 24 37 19 27Z" fill="#9ce2d3"/>
+  </svg>
+  <div><div class="brand">ASTRA　/　ATTACK_3　/　S4</div><h1>起身回待机 <small>逐帧对照 · v003 / v004</small></h1></div>
+ </div>
+ <nav aria-label="独立文件">
+  <a href="../../../../../shots/attack_3/v001/review/s04_t01_v002/normal.mp4" target="_blank">v004 原速 ↗</a>
+  <a href="../../../../../shots/attack_3/v001/review/s04_t01_v002/half.mp4" target="_blank">v004 半速 ↗</a>
+  <a href="../../../../../shots/attack_3/v001/review/s04_t01_v002/neck.mp4" target="_blank">头颈对照 ↗</a>
+  <a href="../../../../../shots/attack_3/v001/review/s04_t01_v002/wings.mp4" target="_blank">两翼慢放 ↗</a>
+  <a href="CHECK.md" target="_blank">检查记录 ↗</a>
+  <a href="Astra_S4_0000-0071_v004_PNG.zip" download>透明序列 ↓</a>
+ </nav>
+</header>
+<div class="tools">
+ <div class="group" id="view" role="group" aria-label="对照方式">
+  <button data-view="pair" aria-pressed="true">同步对照</button>
+  <button data-view="done" aria-pressed="false">仅 v004</button>
+  <button data-view="source" aria-pressed="false">仅 v003</button>
+ </div>
+ <div class="group" id="detail" role="group" aria-label="查看部位">
+  <button data-detail="all" aria-pressed="true">全身</button>
+  <button data-detail="face" aria-pressed="false">头颈</button>
+  <button data-detail="wings" aria-pressed="false">两翼</button>
+  <button data-detail="hand" aria-pressed="false">翻腕</button>
+  <button data-detail="feet" aria-pressed="false">靴底</button>
+ </div>
+ <div class="badge" id="matte" role="group" aria-label="两版共用底色">
+  共用底色
+  <button data-bg="#293449" aria-label="深蓝底" title="深蓝" aria-pressed="true"><i style="--swatch:#293449"></i></button>
+  <button data-bg="#101010" aria-label="黑底" title="黑色" aria-pressed="false"><i style="--swatch:#101010"></i></button>
+  <button data-bg="#808080" aria-label="灰底" title="灰色" aria-pressed="false"><i style="--swatch:#808080"></i></button>
+  <button data-bg="#ffffff" aria-label="白底" title="白色" aria-pressed="false"><i style="--swatch:#fff"></i></button>
+  <button data-bg="grid" aria-label="棋盘格" title="棋盘格" aria-pressed="false"><i class="grid"></i></button>
+ </div>
+</div>
+<div class="stage" id="stage">
+ <figure id="source">
+  <figcaption><div class="label"><i></i><strong>v003 · 原版</strong><span id="oldSize">1024 × 768</span></div><div class="row"><a id="original" target="_blank">1024 ↗</a><a id="oldLarge" target="_blank">2048 ↗</a></div></figcaption>
+  <div class="paper" id="oldPaper"><canvas id="raw" width="1024" height="768" aria-label="v003 原版"></canvas></div>
+ </figure>
+ <figure id="done">
+  <figcaption><div class="label"><i></i><strong>v004 · 修订</strong><span id="size">1024 × 768</span></div><div class="row"><a id="small" target="_blank">1024 ↗</a><a id="large" target="_blank">2048 ↗</a></div></figcaption>
+  <div class="paper" id="paper"><canvas id="art" width="1024" height="768" aria-label="v004 修订"></canvas></div>
+ </figure>
+</div>
+<p role="alert" id="notice" hidden></p>
+<section class="deck" aria-label="播放控制">
+ <div class="run">
+  <div class="meta"><output id="frame" for="scrub">0020</output><span>/ 0071</span><time id="stamp">0.833 s</time><span id="phase">起身转肩</span></div>
+  <div class="row">
+   <button id="prev" title="上一帧（←）" aria-label="上一帧"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 3h2v14H3zM16 3v14L6 10z"/></svg></button>
+   <button id="play" title="播放或暂停（空格）"><svg viewBox="0 0 20 20" aria-hidden="true"><path id="symbol" d="M4 2v16l13-8z"/></svg><span>播放</span></button>
+   <button id="next" title="下一帧（→）" aria-label="下一帧"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M15 3h2v14h-2zM4 3v14l10-7z"/></svg></button>
+  </div>
+  <div class="group" id="repeat" role="group" aria-label="循环范围">
+   <button data-repeat="off" aria-pressed="true">单次</button>
+   <button id="neckLoop" data-repeat="focus" aria-pressed="false">循环 0012–0036</button>
+   <button id="loop" data-repeat="all" aria-pressed="false">全部循环</button>
+  </div>
+  <div class="group" role="group" aria-label="播放速度">
+   <button id="normal" data-rate="1" aria-pressed="true">原速</button>
+   <button id="half" data-rate="0.5" aria-pressed="false">半速</button>
+  </div>
+ </div>
+ <div class="track"><span>0000</span><input type="range" min="0" max="71" value="20" step="1" id="scrub" aria-label="源帧号"><span>0071</span></div>
+ <div class="steps" aria-label="动作定位">
+  <button data-frame="0"><b>0000</b>低位</button>
+  <button data-frame="12"><b>0012</b>起身</button>
+  <button data-frame="20"><b>0020</b>转肩</button>
+  <button data-frame="36"><b>0036</b>垂臂</button>
+  <button data-frame="44"><b>0044</b>翻腕</button>
+  <button data-frame="71"><b>0071</b>待机</button>
+ </div>
+</section>
+<footer>
+ <div class="tips"><kbd>←</kbd><kbd>→</kbd> 逐帧　<kbd>空格</kbd> 播放　<kbd>Home</kbd><kbd>End</kbd> 首尾</div>
+ <span>点画面放大，拖动查看，双击复位</span>
+ <span>72 帧　·　24 fps　·　3 秒</span>
+</footer>
+<noscript>请在浏览器中启用 JavaScript 查看 PNG 序列。</noscript>
+</main>
+<script>
+'use strict';
+const id = name => document.getElementById(name);
+const all = selector => Array.from(document.querySelectorAll(selector));
+const base = '../../../../../shots/attack_3/v001/';
+const num = n => String(n).padStart(4,'0');
+const path = (n,res,old=false) => base+'paint/S4/'+(old?'v003':'v004')+'/canvas/astra_S4_src_'+num(n)+(old?'_v001_':'_v002_')+res+'.png';
+const raw=id('raw'), art=id('art'), scrub=id('scrub'), last=71;
+let mode='pair', detail='all', rate=1, repeat='off', playing=false;
+let at=20, ticket=0, origin=0, raf=0, shown=null;
+let offset=[0,0], manual=null;
+const limit=(n,a,b)=>Math.max(a,Math.min(b,n));
+const press=(el,v)=>el.setAttribute('aria-pressed',String(v));
+const select=(key,v)=>all('[data-'+key+']').forEach(el=>press(el,el.dataset[key]===String(v)));
+const cache=new Map();
+function load(url){
+ if(cache.has(url)){
+  const task=cache.get(url);
+  cache.delete(url);cache.set(url,task);
+  return task;
+ }
+ const task=new Promise((resolve,reject)=>{
+  const img=new Image();
+  img.decoding='async';
+  img.onload=()=>resolve(img);
+  img.onerror=()=>{cache.delete(url);reject(new Error(url.split('/').pop()))};
+  img.src=url;
+ });
+ cache.set(url,task);
+ while(cache.size>12) cache.delete(cache.keys().next().value);
+ return task;
+}
+// Framing guides only. Both panels use the same logical pixel scale.
+const guides={
+ hand:[[0,553,465],[13,522,456],[18,498,454],[30,478,444],[39,432,451],[44,397,443],[49,365,427],[55,346,413],[61,342,405],[71,344,407]],
+ face:[[0,528,293],[6,530,290],[12,535,274],[18,537,252],[24,523,237],[30,513,234],[39,497,236],[44,476,231],[49,448,224],[55,435,219],[61,433,218],[71,433,219]],
+ wings:[[0,390,323],[12,394,307],[18,395,289],[24,392,274],[36,390,266],[49,399,259],[61,404,255],[71,404,255]]
+};
+function follow(keys,n){
+ let i=1;
+ while(i<keys.length-1 && keys[i][0]<n) i++;
+ const a=keys[i-1], b=keys[i], t=(n-a[0])/(b[0]-a[0]);
+ return [a[1]+(b[1]-a[1])*t,a[2]+(b[2]-a[2])*t];
+}
+function rect(n){
+ const zoom={all:1,hand:4,face:3.05,wings:1.85,feet:2.75,custom:2.6}[detail];
+ const center=detail==='custom'?manual:detail==='feet'?[422,615]:detail==='all'?[512,384]:follow(guides[detail],n);
+ const w=1024/zoom,h=768/zoom;
+ return [limit(center[0]+offset[0]-w/2,0,1024-w),limit(center[1]+offset[1]-h/2,0,768-h),w,h];
+}
+function render(c,img,n){
+ if(!img)return;
+ const ctx=c.getContext('2d');
+ const [x,y,w,h]=rect(n);
+ const scale=img.naturalHeight/768;
+ ctx.clearRect(0,0,c.width,c.height);
+ ctx.imageSmoothingEnabled=true;
+ ctx.imageSmoothingQuality='high';
+ ctx.drawImage(img,x*scale,y*scale,w*scale,h*scale,0,0,c.width,c.height);
+}
+function paint(){
+ if(!shown)return;
+ render(raw,shown.raw,shown.n);render(art,shown.art,shown.n);
+}
+function urls(n){
+ const res=detail==='all'?'1024x768':'2048x1536';
+ return [mode==='done'?null:path(n,res,true),mode==='source'?null:path(n,res)];
+}
+function seek(n){
+ at=limit(Math.round(n),0,last);
+ const current=at, serial=++ticket;
+ scrub.value=at;
+ const pair=urls(current);
+ Promise.all(pair.map(src=>src?load(src):null)).then(([a,b])=>{
+  if(serial!==ticket)return;
+  shown={n:current,raw:a,art:b};
+  paint();
+  id('notice').hidden=true;
+  id('frame').textContent=num(current);
+  id('stamp').textContent=(current/24).toFixed(3)+' s';
+  id('phase').textContent=current===0?'K09 姿势 · S4 补绘':current===71?'K13 · A v004':current<26?'起身转肩':current<39?'右臂垂落':current<49?'低位翻腕':'回到待机';
+  id('size').textContent=id('oldSize').textContent=detail==='all'?'1024 × 768':'2048 × 1536';
+  id('original').href=path(current,'1024x768',true);
+  id('oldLarge').href=path(current,'2048x1536',true);
+  id('small').href=path(current,'1024x768');
+  id('large').href=path(current,'2048x1536');
+  id('prev').disabled=current===0;
+  id('next').disabled=current===last;
+  all('[data-frame]').forEach(el=>{
+   if(Number(el.dataset.frame)===current)el.setAttribute('aria-current','true');
+   else el.removeAttribute('aria-current');
+  });
+  const next=[1,2,3,-1];
+  for (const delta of next) {
+   let m=current+delta;
+   if(repeat==='focus'&&current>=12&&current<=36)m=12+(m-12+25)%25;
+   if(repeat==='all')m=(m+72)%72;
+   if(m>=0&&m<=last) for (const u of urls(m)) if(u) load(u).catch(()=>{});
+  }
+ }).catch(err=>{
+  if(serial!==ticket)return;
+  stop();
+  id('notice').hidden=false;
+  id('notice').textContent='未能读取 '+err.message+'，请检查序列目录是否完整。';
+ });
+}
+function stop(){
+ playing=false;cancelAnimationFrame(raf);
+ id('play').querySelector('span').textContent='播放';
+ id('symbol').setAttribute('d','M4 2v16l13-8z');
+}
+function bounds(){return repeat==='focus'?[12,36]:[0,last]}
+function advance(time){
+ if(!playing)return;
+ const [first,end]=bounds(), elapsed=Math.max(0,Math.floor((time-origin)*24*rate/1000));
+ if(repeat==='off'&&elapsed>end){
+  if(at!==end)seek(end);
+  stop();return;
+ }
+ const n=first+elapsed%(end-first+1);
+ if(n!==at)seek(n);
+ raf=requestAnimationFrame(advance);
+}
+function resetClock(){origin=performance.now()-(at-bounds()[0])*1000/(24*rate)}
+function toggle(){
+ if(playing)return stop();
+ const [first,end]=bounds();
+ if(at<first||at>end||(at===end&&repeat==='off'))seek(first);
+ playing=true;resetClock();
+ id('play').querySelector('span').textContent='暂停';
+ id('symbol').setAttribute('d','M4 3h4v14H4zM12 3h4v14h-4z');
+ raf=requestAnimationFrame(advance);
+}
+function jump(n){stop();seek(n)}
+function setDetail(v,center=null){
+ detail=v;manual=center;offset=[0,0];select('detail',v);
+ for(const c of [raw,art])c.classList.toggle('zoomed',v!=='all');
+ seek(at);
+}
+all('[data-view]').forEach(el=>el.onclick=()=>{
+ mode=el.dataset.view;select('view',mode);
+ id('stage').classList.toggle('solo',mode!=='pair');
+ id('done').hidden=mode==='source';
+ id('source').hidden=mode==='done';
+ seek(at);
+});
+all('[data-detail]').forEach(el=>el.onclick=()=>setDetail(el.dataset.detail));
+all('[data-bg]').forEach(el=>el.onclick=()=>{
+ const bg=el.dataset.bg;
+ select('bg',bg);
+ for(const target of all('.paper')){
+  target.classList.toggle('grid',bg==='grid');
+  target.style.background=bg==='grid'?'':bg;
+ }
+});
+all('[data-frame]').forEach(el=>el.onclick=()=>jump(Number(el.dataset.frame)));
+all('[data-rate]').forEach(el=>el.onclick=()=>{
+ rate=Number(el.dataset.rate);select('rate',rate);resetClock();
+});
+all('[data-repeat]').forEach(el=>el.onclick=()=>{
+ repeat=el.dataset.repeat;
+ select('repeat',repeat);
+ const [first,end]=bounds();
+ if(at<first||at>end)seek(first);
+ if(playing)resetClock();
+});
+id('play').onclick=toggle;
+id('prev').onclick=()=>jump(at-1);
+id('next').onclick=()=>jump(at+1);
+scrub.oninput=()=>jump(Number(scrub.value));
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey)return;
+ const actions={ArrowLeft:()=>jump(at-1),ArrowRight:()=>jump(at+1),Home:()=>jump(0),End:()=>jump(last),' ':()=>{if(!e.repeat)toggle()}};
+ if(Object.hasOwn(actions,e.key)){e.preventDefault();actions[e.key]()}
+});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+for(const c of [raw,art]){
+ let drag=null;
+ c.addEventListener('pointerdown',e=>{
+  if(e.button!==0||!e.isPrimary)return;
+  const r=c.getBoundingClientRect();
+  drag={id:e.pointerId,x:e.clientX,y:e.clientY,origin:offset.slice(),r,zoomed:detail!=='all'};
+  c.setPointerCapture(e.pointerId);
+ });
+ c.addEventListener('pointermove',e=>{
+  if(!drag||!drag.zoomed||e.pointerId!==drag.id)return;
+  const [,,w,h]=rect(at);
+  offset=[drag.origin[0]-(e.clientX-drag.x)*w/drag.r.width,drag.origin[1]-(e.clientY-drag.y)*h/drag.r.height];
+  paint();
+ });
+ c.addEventListener('pointerup',e=>{
+  if(!drag||e.pointerId!==drag.id)return;
+  if(!drag.zoomed&&Math.hypot(e.clientX-drag.x,e.clientY-drag.y)<7){
+   const r=drag.r;
+   setDetail('custom',[(e.clientX-r.left)*1024/r.width,(e.clientY-r.top)*768/r.height]);
+  }
+  drag=null;
+ });
+ c.addEventListener('pointercancel',()=>{drag=null});
+ c.addEventListener('dblclick',()=>setDetail('all'));
+}
+seek(20);
+</script>
+</body>
+</html>

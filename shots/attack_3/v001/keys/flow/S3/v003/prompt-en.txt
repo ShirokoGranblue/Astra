@@ -1,0 +1,7 @@
+Animate only the small change between the two images. The first image is the highest point of her right fist, guard and sword tip. The second image is their lowest point.
+
+By frame two, all three are already lower. Move them straight to their final positions at full speed within the first 0.2 seconds. Her fist drops almost vertically beside her front thigh. The tip moves down and slightly right, always above the guard. The blade points up-right the entire time, turning only 10 degrees, from 30 to 20 degrees above horizontal.
+
+Her right shoulder drops, her torso leans forward and her front knee bends together. Both boots stay planted. Hair and skirt trail briefly behind the movement. One rigid sword, right hand only.
+
+Stop exactly at the second image on first arrival and hold it still for the rest of the clip. No lifting, overshoot or return. Locked full-body camera, same cel shading and gray background, no effects or blur.

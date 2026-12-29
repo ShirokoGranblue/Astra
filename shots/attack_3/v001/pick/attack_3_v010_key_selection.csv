@@ -1,0 +1,11 @@
+key,tick,version,status,art_2048,art_1024
+K04,7,v013,selected,shots/attack_3/v001/keys/candidates/K04/v013/canvas/v001/astra_attack_3_K04_v013_2048x1536.png,shots/attack_3/v001/keys/candidates/K04/v013/canvas/v001/astra_attack_3_K04_v013_1024x768.png
+K05,8,v001,selected,shots/attack_3/v001/keys/candidates/K05/v001/canvas/v002/astra_attack_3_K05_v001_2048x1536.png,shots/attack_3/v001/keys/candidates/K05/v001/canvas/v002/astra_attack_3_K05_v001_1024x768.png
+K06,9,v002,selected,shots/attack_3/v001/keys/candidates/K06/v002/canvas/v001/astra_attack_3_K06_v002_2048x1536.png,shots/attack_3/v001/keys/candidates/K06/v002/canvas/v001/astra_attack_3_K06_v002_1024x768.png
+K07,10,v012,review,shots/attack_3/v001/keys/candidates/K07/v012/canvas/v001/astra_attack_3_K07_v012_2048x1536.png,shots/attack_3/v001/keys/candidates/K07/v012/canvas/v001/astra_attack_3_K07_v012_1024x768.png
+K08,12,v001,selected,shots/attack_3/v001/keys/candidates/K08/v001/canvas/v001/astra_attack_3_K08_v001_2048x1536.png,shots/attack_3/v001/keys/candidates/K08/v001/canvas/v001/astra_attack_3_K08_v001_1024x768.png
+K09,13,v007,review,shots/attack_3/v001/keys/candidates/K09/v007/canvas/v001/astra_attack_3_K09_v007_2048x1536.png,shots/attack_3/v001/keys/candidates/K09/v007/canvas/v001/astra_attack_3_K09_v007_1024x768.png
+K10,14,v001,review,shots/attack_3/v001/keys/candidates/K10/v001/canvas/v001/astra_attack_3_K10_v001_2048x1536.png,shots/attack_3/v001/keys/candidates/K10/v001/canvas/v001/astra_attack_3_K10_v001_1024x768.png
+K11,15,v001,review,shots/attack_3/v001/keys/candidates/K11/v001/canvas/v001/astra_attack_3_K11_v001_2048x1536.png,shots/attack_3/v001/keys/candidates/K11/v001/canvas/v001/astra_attack_3_K11_v001_1024x768.png
+K12,16,v001,review,shots/attack_3/v001/keys/candidates/K12/v001/canvas/v001/astra_attack_3_K12_v001_2048x1536.png,shots/attack_3/v001/keys/candidates/K12/v001/canvas/v001/astra_attack_3_K12_v001_1024x768.png
+K13,18,v004,selected,refs/masters/A/v004/canvas/v001/astra_idle_A_v004_2048x1536.png,refs/masters/A/v004/canvas/v001/astra_idle_A_v004_1024x768.png

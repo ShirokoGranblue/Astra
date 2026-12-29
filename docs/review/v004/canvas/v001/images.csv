@@ -1,0 +1,4 @@
+folder,path,width,height,channels,bits,sha256,status
+refs,refs/masters/A/v004/astra_idle_A_v004.png,1254,1254,4,8,2f1bece538b06f6e8d3cdc70e2cddb2253c721e23693d852edd5e01c3356f5ca,source
+refs,refs/masters/A/v004/canvas/v001/astra_idle_A_v004_2048x1536.png,2048,1536,4,8,a309f48892902f5d94a8b0b2288623b36756dc054c6e31a140475b5d28c43267,master
+refs,refs/masters/A/v004/canvas/v001/astra_idle_A_v004_1024x768.png,1024,768,4,8,18a5a3cb312b1fe6ebf12b3f6a0cc17ba37851035d094a9e73239c81f793001a,game

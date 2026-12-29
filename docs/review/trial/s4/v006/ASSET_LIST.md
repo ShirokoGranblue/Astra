@@ -1,0 +1,6 @@
+# S4 v006 · 素材版本
+
+- [原片](../../../../../shots/attack_3/v001/takes/s04_t01.mp4) · [源图和时间戳](../v003/source.csv) · [逐帧文件和散列](selection.csv) · [视频清单](previews.csv)
+- [原速预览](../../../../../shots/attack_3/v001/review/s04_t01_v004/normal.mp4) · [半速预览](../../../../../shots/attack_3/v001/review/s04_t01_v004/half.mp4) · [关键帧](../../../../../shots/attack_3/v001/review/s04_t01_v004/contact.png) · [全段新旧对照](../../../../../shots/attack_3/v001/review/s04_t01_v004/before-after.mp4) · [身体对照](../../../../../shots/attack_3/v001/review/s04_t01_v004/body.mp4)
+- [合成入口](../../../../../shots/attack_3/v001/paint/S4/v006/render.mjs) · [身体](../../../../../shots/attack_3/v001/paint/S4/v006/torso.mjs) · [头部](../../../../../shots/attack_3/v001/paint/S4/v006/head.mjs) · [裙装](../../../../../shots/attack_3/v001/paint/S4/v006/gown.mjs) · [持剑手](../../../../../shots/attack_3/v001/paint/S4/v006/sword.mjs) · [翼膜](../../../../../shots/attack_3/v001/paint/S4/v006/wings.mjs) · [尾鳞](../../../../../shots/attack_3/v001/paint/S4/v006/tail.mjs)
+- [透明帧包](Astra_S4_0000-0071_v006_PNG.zip)含 2048 × 1536 与 1024 × 768 两档 RGBA PNG 各 72 张。序列文件名标记 v004，审片版为 v006。共 57,048,517 字节，解包后逐图核对。SHA-256 为 `b1b93e71524183141209ca1edb8eec60b8a2918674a9a5cf8cf6583ddb389e43`。

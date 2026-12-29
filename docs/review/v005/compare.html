@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astra · 待机 A　v004 与 v005 对照</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#303447;--muted:#b9bdcf;--gold:#ffdcad;--ink:#f4f3fb}
+body{margin:0;color:var(--ink);background:#11131c;font:15px/1.55 "Segoe UI","Microsoft YaHei",sans-serif}
+main{max-width:1320px;margin:auto;padding:21px clamp(12px,3.2vw,42px)}
+header,nav,div,figcaption,aside{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header,nav,figcaption,aside{justify-content:space-between}
+h1{margin:0;font-size:clamp(21px,2.25vw,30px);font-weight:600}
+small{letter-spacing:.15em;font:bold 13px "Segoe UI",sans-serif;color:var(--gold);margin-right:14px}
+a{color:#c6cafa;text-underline-offset:4px}
+nav{margin:14px 0}
+button{font:inherit;padding:5px 12px;border-radius:7px;border:1px solid #464b62;background:#212434;color:#e5e6f2;cursor:pointer}
+button:hover{border-color:#bbbfe4}
+button[aria-pressed=true]{color:#191c2c;border-color:#c8c9ff;background:#c8c9ff}
+section{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+figure{margin:0;background:#1b1e2d;border:1px solid #43475a;min-width:0;border-radius:12px;overflow:hidden}
+figcaption{padding:10px 16px;font-weight:500}
+figcaption a{font-size:14px}
+b{font-weight:600;color:var(--gold);margin-right:10px;font-variant-numeric:tabular-nums}
+.frame{display:grid;place-items:center;background:var(--bg)}
+svg{display:block;width:100%;max-height:67vh;aspect-ratio:1;overflow:hidden}
+.small svg{width:min(100%,var(--size));max-height:none}
+.marks{display:none;fill:none;stroke:#f69e43;stroke-width:1.8;stroke-dasharray:5 4}
+.show .marks{display:block}
+circle{fill:#11131c;stroke:#ffbe73;stroke-dasharray:none}
+circle.goal{stroke:#38e4cc;fill:#02372e}
+aside{margin:12px 0;gap:12px}
+p{margin:0;color:#dedff0}
+footer{border-top:1px solid #33384e;padding-top:11px;color:var(--muted);font-size:14px}
+@media(max-width:780px){section{gap:8px}div{gap:5px}header,nav{gap:9px}button{font-size:14px;padding:4px 9px}figcaption{padding:8px;font-size:13px}figcaption a{font-size:12px}small{display:none}}
+@media(max-width:630px){section{grid-template-columns:1fr}svg{max-height:47vh}main{padding-top:12px}header a{font-size:13px}}
+</style>
+<main>
+<header><h1><small>ASTRA　/　IDLE A</small>待机母稿 · 精修对照</h1>
+<a href="../../../refs/cel/v001/04-sword.png">武器设定图 ↗</a></header>
+<nav aria-label="查看方式">
+<div role="group" aria-label="部位">
+<button data-view="body">全身</button><button data-view="sword" aria-pressed="true">握剑</button><button data-view="grip">右手</button><button data-view="free">左手</button><button data-view="head">表情与角</button><button data-view="gem">吊坠</button><button data-view="tip">剑尖</button><button data-view="feet">靴底</button><button data-view="small">275 px</button>
+</div>
+<div role="group" aria-label="背景色">
+<button data-color="#303447" aria-pressed="true">深底</button><button data-color="#000">黑底</button><button data-color="#86878b">灰底</button><button data-color="#fff">白底</button>
+</div>
+</nav>
+<section>
+<figure>
+<figcaption><span><b>v004</b>原稿</span><a href="../../../refs/masters/A/v004/astra_idle_A_v004_imagegen.png">PNG ↗</a></figcaption>
+<div class="frame"><svg role="img" aria-label="待机 v004" viewBox="367 442 359 359" style="--size:295.5px">
+<image width="1254" height="1254" href="../../../refs/masters/A/v004/astra_idle_A_v004_imagegen.png"/>
+<g class="marks"><path d="M38 1113 L660.2 507.8"/><circle cx="38" cy="1113" r="4"/><circle cx="500.6" cy="663" r="4"/><circle cx="624" cy="550" r="4"/><circle class="goal" cx="660.2" cy="507.8" r="5"/></g>
+</svg></div>
+</figure>
+<figure>
+<figcaption><span><b>v005</b>精修候选</span><a href="../../../refs/masters/A/v005/astra_idle_A_v005_imagegen.png">PNG ↗</a></figcaption>
+<div class="frame"><svg role="img" aria-label="待机 v005" viewBox="367 442 359 359" style="--size:295.37px">
+<image width="1254" height="1254" href="../../../refs/masters/A/v005/astra_idle_A_v005_imagegen.png"/>
+<g class="marks"><path d="M33 1117 L646.7 509.3"/><circle cx="33" cy="1117" r="4"/><circle cx="489.3" cy="665.2" r="4"/><circle cx="640.5" cy="511.3" r="4"/><circle class="goal" cx="646.7" cy="509.3" r="5"/></g>
+</svg></div>
+</figure>
+</section>
+<aside><p id="note" aria-live="polite"></p><button id="axis" aria-pressed="false">标出剑轴</button></aside>
+<footer>两张原图均为 1254 × 1254。剑格到柄尾金星的距离约为剑格到剑尖的 25.9% → 33.6%，正视设定为 34.5%。</footer>
+</main>
+<script>
+const views={
+ body:['0 0 1254 1254','同坐标对照。检查站姿、两翼下沿、发束空隙、披风和尾尖。'],
+ sword:['367 442 359 359','对照护手月牙、握柄金线、柄尾的蓝星和晶坠。晶坠与裙边仍很接近。'],
+ grip:['461 547 153 153','角色右手。检查拇指和四指如何包住握柄，以及虎口与护手的距离。'],
+ free:['922 526 168 168','角色左手。检查露指手套开口、拇指和自然弯垂的指尖。'],
+ head:['608 -9 321 321','检查眼睑、视线和嘴角，核对双角、呆毛与玫瑰的外形。'],
+ gem:['552 473 182 182','蓝星与晶坠由细链连接。链节半透明，缩小时避免硬切透明度。'],
+ tip:['0 958 222 222','剑尖从 (38, 1113) 移到 (33, 1117)，左移 5 px、下移 4 px。'],
+ feet:['537 869 478 478','按角色右、左前掌顺序，v005 相对原稿分别位移 (0, +1) 和 (+0.5, 0) px。'],
+ small:['0 0 1254 1254','按主发顶到前掌中点约 275 CSS 像素预览。窄屏空间不足时等比缩小。']
+}
+const section=document.querySelector('section'), note=document.querySelector('#note'), axis=document.querySelector('#axis')
+let current='sword'
+function show(view) {
+ current=view
+ for(const b of document.querySelectorAll('[data-view]')) b.setAttribute('aria-pressed',b.dataset.view===view)
+ for(const svg of document.querySelectorAll('svg')) svg.setAttribute('viewBox',views[view][0])
+ section.classList.toggle('small',view==='small')
+ const marked=section.classList.contains('show')
+ note.textContent=marked?'橙点标出实测位置。青点按设定比例推算柄尾星心，未计透视。':views[view][1]
+ axis.setAttribute('aria-pressed',marked)
+ axis.textContent=marked?'隐藏剑轴':'标出剑轴'
+}
+for(const btn of document.querySelectorAll('[data-view]'))btn.onclick=()=>{
+ section.classList.remove('show')
+ show(btn.dataset.view)
+}
+for(const btn of document.querySelectorAll('[data-color]'))btn.onclick=()=>{
+ document.documentElement.style.setProperty('--bg',btn.dataset.color)
+ for(const b of btn.parentElement.children)b.setAttribute('aria-pressed',b===btn)
+}
+axis.onclick=()=>{
+ section.classList.toggle('show')
+ show(['body','sword','tip','gem'].includes(current)?current:'sword')
+}
+show('sword')
+</script>
+</html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astra · 跨身斜劈与跪伏 · 03</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#101520;--paper:#1a2131;--rule:#343d53;--gold:#f2cc93;--sub:#bac3d8;--teal:#82e5d1;--red:#ff9382}
+body{margin:0;background:var(--bg);color:#f1f2fc;font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1590px;padding:26px 3.4vw 48px;margin:auto}h1,h2,h3,p,figure,dl,dd{margin:0}
+h1{font-size:clamp(24px,2.3vw,36px);letter-spacing:.03em}h2{font-size:22px}small,p,dt{color:var(--sub)}small{font-size:13px}
+.mark{font:600 13px/1.6 Consolas,monospace;letter-spacing:.14em;color:var(--gold)}b{color:var(--teal)}
+em{font-style:normal;color:var(--red)}header,.spread,.title,nav,.bar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+nav,.bar{justify-content:flex-start}nav{gap:18px}label{cursor:pointer}input{accent-color:var(--teal);vertical-align:middle}a{color:#c0c8ff;text-underline-offset:4px}
+section{border-top:1px solid var(--rule);padding-top:20px;margin-top:26px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:15px}
+.card,figure,.panel{display:block;overflow:hidden;background:var(--paper);margin:0;padding:0;border:1px solid var(--rule);border-radius:14px;text-align:left}
+button{font:inherit;color:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--rule);background:var(--paper);padding:6px 12px}
+button:hover,button:focus-visible,figure.active{border-color:var(--teal)}button[aria-pressed=true]{background:var(--teal);color:#142828}
+.title{padding:11px 16px;font-size:17px;border-bottom:1px solid var(--rule);letter-spacing:.02em}
+.card .title b{font:600 15px Consolas,monospace}
+.board{display:block;width:100%;height:auto;background:radial-gradient(ellipse at 50% 43%,#313952,#232b40 87%)}
+.ghost{opacity:.28}.hide .dir,.noaxis .axis{display:none}
+.caption{padding:11px 16px;border-top:1px solid var(--rule);color:#d3d9e8;min-height:5em}
+.callout{color:var(--gold)}.split{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(320px,1fr);gap:22px;margin-top:14px}
+aside{display:flex;flex-direction:column;gap:16px;justify-content:center}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:10px}dt{font-size:13px}dd{font-size:19px;color:var(--teal)}
+#zoom{background:#232b40;display:grid;align-items:center}#tabs{gap:6px}
+#kneel figure:nth-child(2){border-color:#578e88}#delta svg+div{border-top:1px solid var(--rule)}
+footer{border-top:1px solid var(--rule);margin-top:26px;padding-top:16px}
+@media(max-width:900px){.trio,.split{grid-template-columns:1fr}.card .board,figure .board{max-height:460px}main{padding:16px}.title{font-size:16px}h2{font-size:20px}nav{gap:9px}.caption{min-height:0}.spread{gap:6px}}
+</style></head>
+<body><main>
+<header><div class="mark">ASTRA　 /　POSE STUDY　　 03</div><nav><label><input type="checkbox" id="arrows" checked> 方向箭头</label><label><input type="checkbox" id="guides" checked> 站位中线</label><a href="../v002/layout.html">上版构图</a></nav></header>
+<div id="action">
+<h1>单手斜劈　从右肩砍向对侧</h1>
+<p>以 Astra 自身为准，从右肩向左下砍。画面上从左上带向右下。<em>红箭头</em>标挥动方向，<span class="callout">金色</span>标剑刃朝向。</p>
+<div class="trio" id="attack"></div>
+</div>
+<section id="down">
+<div class="spread"><h2>跪伏　双手在身前拄剑</h2><small>右膝落地，左脚前撑　·　青点为地面支撑位置</small></div>
+<div id="kneel" class="trio"></div>
+<p style="margin-top:10px">中图沿用战斗朝向，头和胸朝画面右侧前倾。右图单独核对面向镜头时的轮廓。</p>
+</section>
+<section id="changes">
+<div class="spread"><h2>斜劈前后对比</h2><small>同一画布、同一标尺。沿每列从上往下看。</small></div>
+<div class="trio" id="delta"></div></section>
+<section id="inspector"><div class="spread"><h2>单姿势检查</h2><label><input id="ghost" type="checkbox"> 叠加待机 A</label></div>
+<div class="split"><div class="panel" id="zoom"></div><aside>
+<div class="bar" id="tabs"></div><h2 id="current"></h2><p id="desc"></p>
+<dl><div><dt>剑尖 X</dt><dd id="x"></dd></div><div><dt>剑尖 Y</dt><dd id="y"></dd></div><div><dt>剑尖离地 / px</dt><dd id="height"></dd></div><div><dt>剑线</dt><dd id="angle"></dd></div></dl>
+<small>构图采用 1024 × 768 坐标，地面 y = 672。剑长按 A 的标记取 275.37 px。图中保留原坐标，局部放大显示。仅核对静态姿势与方向。</small>
+</aside></div></section>
+<section id="blade">
+<div class="spread"><h2>低血 B　保留首稿剑长</h2><small>同一原图标尺 · 按剑格中心对齐 · 数值折算为 1024 画布像素</small></div>
+<div class="trio" id="versions"></div>
+<p style="margin-top:11px">v001 与 v005 原图的投影差约 0.09 px。v004 负责屈膝护肋姿势，保留 v005 的剑和饰品，停用后两版的短剑。</p>
+</section>
+<footer class="spread"><small>构图静稿 03　/　未提交视频生成</small><nav><a href="CHECK.md">复核记录</a><a href="timing.csv">试片拍表</a><a href="../v002/index.html">待机与低血对照</a><a href="../../../../refs/pose/v002/attack_3-user-direction.png">红箭头原图</a></nav></footer>
+</main>
+<script src="poses.js"></script>
+<script>
+const blades=[["v001　首稿","refs/masters/B/v001/astra_low_health_B_v001_imagegen.png",[310.338,425.936],[110.32,622.674],280.558],["v004　姿势参考","refs/masters/B/v004/astra_low_health_B_v004_imagegen.png",[309.162,469.708],[107.845,672.884],286.022],["v005　保留","refs/masters/B/v005/astra_low_health_B_v005_imagegen.png",[308.294,453.096],[109.967,651.669],280.65]];
+el('versions').innerHTML=blades.map(([name,src,g,t,len],i)=>{
+ const box=[g[0]-246,g[1]-100,330,342].join(' ');
+ const mark=disc(g,10,'none',c.teal,1.5)+disc(t,6,'none',c.teal,1.6);
+ return '<figure class="'+(i===2?'active':'')+'"><div class="title">'+name+'<b>'+len.toFixed(2)+' px</b></div>'+board(img('../../../../'+src)+'<g class="dir">'+mark+'</g>',box)+'</figure>'
+}).join('')
+</script></body></html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astra · K09 · 剑面转至近侧视 · 07</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#101520;--paper:#1a2131;--rule:#343d53;--gold:#f2cc93;--sub:#bac3d8;--teal:#82e5d1;--red:#ff9382}
+body{margin:0;background:var(--bg);color:#f1f2fc;font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1590px;padding:26px 3.4vw 48px;margin:auto}h1,h2,h3,p,figure,dl,dd{margin:0}
+h1{font-size:clamp(24px,2.3vw,36px);letter-spacing:.03em}h2{font-size:22px}small,p,dt{color:var(--sub)}small{font-size:13px}
+.mark{font:600 13px/1.6 Consolas,monospace;letter-spacing:.14em;color:var(--gold)}b{color:var(--teal)}
+em{font-style:normal;color:var(--red)}header,.spread,.title,nav,.bar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+nav,.bar{justify-content:flex-start}nav{gap:18px}label{cursor:pointer}input{accent-color:var(--teal);vertical-align:middle}a{color:#c0c8ff;text-underline-offset:4px}
+section{border-top:1px solid var(--rule);padding-top:20px;margin-top:26px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:15px}
+.card,figure,.panel{display:block;overflow:hidden;background:var(--paper);margin:0;padding:0;border:1px solid var(--rule);border-radius:14px;text-align:left}
+button{font:inherit;color:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--rule);background:var(--paper);padding:6px 12px}
+button:hover,button:focus-visible,figure.active{border-color:var(--teal)}button[aria-pressed=true]{background:var(--teal);color:#142828}
+.title{padding:11px 16px;font-size:17px;border-bottom:1px solid var(--rule);letter-spacing:.02em}
+.card .title b{font:600 15px Consolas,monospace}
+.board{display:block;width:100%;height:auto;background:radial-gradient(ellipse at 50% 43%,#313952,#232b40 87%)}
+.ghost{opacity:.28}.hide .dir,.noaxis .axis{display:none}
+.caption{padding:11px 16px;border-top:1px solid var(--rule);color:#d3d9e8;min-height:5em}
+.callout{color:var(--gold)}.split{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(320px,1fr);gap:22px;margin-top:14px}
+aside{display:flex;flex-direction:column;gap:16px;justify-content:center}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:10px}dt{font-size:13px}dd{font-size:19px;color:var(--teal)}
+#zoom{background:#232b40;display:grid;align-items:center}#tabs{gap:6px}
+footer{border-top:1px solid var(--rule);margin-top:26px;padding-top:16px}
+@media(max-width:900px){.trio,.split{grid-template-columns:1fr}.card .board,figure .board{max-height:460px}main{padding:16px}.title{font-size:16px}h2{font-size:20px}nav{gap:9px}.caption{min-height:0}.spread{gap:6px}}
+
+#attack .board+.board{border-top:1px solid var(--rule);background:#21293c}
+#attack .caption{min-height:5.4em}
+#attack .title small{color:var(--gold)}
+.nomark .trace{display:none}
+#delta{grid-template-columns:repeat(2,minmax(0,1fr))}
+#delta svg+svg{background:#20293d}
+@media(max-width:780px){#delta{grid-template-columns:1fr}}
+#focus{border:0;padding-top:4px;margin-top:15px}
+#delta figure:nth-child(2),#attack button:nth-child(3){border-color:var(--teal)}
+#focus h1,#action h2{font-size:clamp(23px,2vw,29px)}
+#delta svg+svg{border-top:1px solid var(--rule)}
+#delta .title small{color:var(--gold)}
+@media(max-width:1100px){.title{font-size:15px}}
+@media(max-width:900px){#attack .caption{min-height:0}.card .board+.board{max-height:258px}}
+</style></head>
+<body><main>
+<header><div class="mark">ASTRA　 /　POSE STUDY　　 07</div><nav><label><input type="checkbox" id="arrows" checked> 方向箭头</label><label><input type="checkbox" id="guides" checked> 辅助线</label><label><input type="checkbox" id="marks" checked> 红圈标注</label><a href="../v006/index.html">上版构图</a></nav></header>
+<section id="focus">
+<div class="spread"><h1>K09　剑面继续内转</h1><small>attack_3　 /　 第三张　 ·　 起拍 13</small></div>
+<p>第三张从 +40° 转到 <b>+84°</b>，距完全侧视还差 6°。<em>红圈</em>为上轮落点，<b>青点</b>为剑尖。下排对齐剑轴，放大比较护手与握拳。</p>
+<div class="trio" id="delta"></div>
+</section>
+<section id="action">
+<div class="spread"><h2>单手斜劈　三张构图连看</h2><small>attack_3　/　K04 → K07 → K09</small></div>
+<p><em>红箭头</em>表示挥剑方向。下排把剑轴对齐到水平，比较护手、蓝石和握拳。圆窗显示剑身截面，<span class="callout">金边</span>标记同一面。</p>
+<div class="trio" id="attack"></div>
+<p style="margin-top:10px">转刃角以剑面正对镜头为 0°，正负表示向两侧转。K07 → K09 保持同向内扣，从 +32° 到 +84°。剑尖从右上 31° 落到右上 25°。</p>
+</section>
+<section id="inspector"><div class="spread"><h2>单姿势检查</h2><nav><label><input id="earlier" type="checkbox"> 对照 v006</label><label><input id="ghost" type="checkbox"> 叠加待机 A</label></nav></div>
+<div class="split"><div class="panel" id="zoom"></div><aside>
+<div class="bar" id="tabs"></div><h2 id="current"></h2><p id="desc"></p>
+<dl><div><dt>剑尖 X</dt><dd id="x"></dd></div><div><dt>剑尖 Y</dt><dd id="y"></dd></div><div><dt>剑尖离地 / px</dt><dd id="height"></dd></div><div><dt id="measure">剑线</dt><dd id="angle"></dd></div></dl>
+
+<small>画布 1024 × 768 px，地面 y = 672。斜劈三张构图的剑格至剑尖均为 275.37 px。转刃角用于静稿试排，试片时根据纵深与前臂动作复核。</small>
+</aside></div></section>
+<footer class="spread"><small>第三阶段　/　静态构图 07</small><nav><a href="CHECK.md">复核记录</a><a href="timing.csv">试片拍表</a><a href="layout-points.csv">坐标与角度</a><a href="../../../../refs/cel/weapon/v003/astra_sword_4view_v003_imagegen.png">无鞘剑四视图</a><a href="../v004/kneel.png">跪伏</a><a href="../v004/cuts.png">其他劈砍</a></nav></footer>
+</main><script src="poses.js"></script></body></html>

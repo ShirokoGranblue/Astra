@@ -1,0 +1,6 @@
+clip,out_index,source,src_index,ticks,repair,notes
+attack_3,009,keys/candidates/K09/v007/canvas/v001/astra_attack_3_K09_v007_1024x768.png,,1,no,K09 v007 review
+attack_3,010,keys/candidates/K10/v001/canvas/v001/astra_attack_3_K10_v001_1024x768.png,,1,no,K10 v001 review
+attack_3,011,keys/candidates/K11/v001/canvas/v001/astra_attack_3_K11_v001_1024x768.png,,1,no,K11 v001 review
+attack_3,012,keys/candidates/K12/v001/canvas/v001/astra_attack_3_K12_v001_1024x768.png,,2,no,K12 v001 review
+attack_3,013,../../../refs/masters/A/v004/canvas/v001/astra_idle_A_v004_1024x768.png,,2,no,K13 v004 selected

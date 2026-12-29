@@ -1,0 +1,4 @@
+﻿id,path,width,height,sha256,reference,prompt
+sword_v001,refs/cel/weapon/v001/astra_sword_3view_v001_imagegen.png,1024,1536,3948782c57db84ec184be5642ff91486a37ea044db73839010bf47c255f433b0,refs/cel/v001/04-sword.png + refs/cel/v001/02-front.png,refs/cel/weapon/v001/imagegen-prompt.txt
+sword_v002,refs/cel/weapon/v002/astra_sword_4view_v002_imagegen.png,1254,1254,279d347914add9d416ce63041cfaf64d46272ba41c4ecca7d6dadb2f3bf85941,refs/cel/weapon/v001/astra_sword_3view_v001_imagegen.png + refs/cel/v001/02-front.png,refs/cel/weapon/v002/imagegen-prompt.txt
+sword_v003,refs/cel/weapon/v003/astra_sword_4view_v003_imagegen.png,1254,1254,ae967285c8671d74c3c4ded3cb34369a888a256dd14036a949b01849456158cf,refs/cel/weapon/v002/astra_sword_4view_v002_imagegen.png,refs/cel/weapon/v003/imagegen-prompt.txt

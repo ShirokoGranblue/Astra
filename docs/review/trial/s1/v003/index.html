@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astra · S1 提剑 · 三张静态试修</title>
+<style>
+:root{color-scheme:dark;--bg:#101623;--mint:#9fe6d8;--muted:#bdcce1;--line:#35445c;--gold:#ffda9e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#eef4ff;font:15px/1.55 "Microsoft YaHei UI",system-ui,sans-serif}
+main{width:min(96%,1680px);margin:auto;padding:20px 0 36px}
+h1,h2,p,figure{margin:0}
+h1{font-size:clamp(22px,2vw,30px)}
+h2{font-size:19px}
+header,.bar,.tools,.choices,figcaption{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px}
+header,.bar,.tools,figcaption{justify-content:space-between}
+.tag,.id{font-family:Consolas,monospace;font-weight:600;letter-spacing:.08em;color:var(--mint)}
+.tag{font-size:13px}
+.id{font-size:18px}
+.state{color:var(--gold);font-size:14px}
+.tools{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:14px 0}
+.choices{gap:6px}
+.choices span{color:var(--muted);margin-right:4px}
+button{cursor:pointer;font:inherit;color:inherit;border:1px solid #465777;border-radius:6px;background:#1b2538;padding:6px 14px}
+button:enabled:hover{border-color:var(--mint)}
+button[aria-pressed=true]{background:var(--mint);border-color:var(--mint);color:#12283a}
+button:disabled{cursor:default;opacity:.48}
+button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+section{padding-top:17px}
+section+section{margin-top:18px;border-top:1px solid var(--line)}
+.bar p,figcaption,footer{color:var(--muted);font-size:14px}
+.sheet{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:8px}
+figcaption{padding:0 2px 6px}
+.viewport{display:block;position:relative;overflow:hidden;border-radius:6px;background:#293247;color:#eef4ff}
+[data-backdrop=light] .viewport{background:#f5f3ee;color:#242f43}
+[data-backdrop=grid] .viewport{background:conic-gradient(#b2b7c2 25%,#e1e4eb 0 50%,#b2b7c2 0 75%,#e1e4eb 0) 0 0/24px 24px;color:#152338}
+.viewport img{display:block;position:absolute;height:auto;max-width:none}
+.viewport.failed{display:grid;place-items:center}
+.viewport.failed img{display:none}
+.viewport.failed::after{content:"图片未载入，点此检查文件路径";padding:10px;text-align:center}
+footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--line)}
+@media(max-width:860px){
+  .tools{padding:9px 0}
+  button{font-size:14px;padding:5px 10px}
+  .sheet{gap:8px}
+  .bar p,figcaption{font-size:13px}
+}
+@media(max-width:640px){
+  main{width:94%}
+  .sheet{grid-template-columns:1fr;gap:14px}
+  .choices{gap:5px}
+  .choices span{font-size:14px}
+  button{padding:5px 8px}
+}
+</style>
+</head>
+<body data-backdrop="dark">
+<main>
+  <header>
+    <div>
+      <div class="tag">ASTRA　/　ATTACK 03　/　S1</div>
+      <h1>提剑 · 三张静态试修</h1>
+    </div>
+    <span class="state">0035　/　0037　/　0039　·　v001 待审</span>
+  </header>
+  <div class="tools">
+    <div class="choices" role="group" aria-label="查看版本">
+      <span>版本</span>
+      <button type="button" data-layer="master" aria-pressed="true">精修母稿</button>
+      <button type="button" data-layer="game" aria-pressed="false">游戏版</button>
+      <button type="button" data-layer="source" aria-pressed="false">视频原帧</button>
+    </div>
+    <div class="choices" role="group" aria-label="透明图底色">
+      <span>底色</span>
+      <button type="button" data-bg="dark" aria-pressed="true">深色</button>
+      <button type="button" data-bg="light" aria-pressed="false">浅色</button>
+      <button type="button" data-bg="grid" aria-pressed="false">棋盘格</button>
+    </div>
+  </div>
+  <section aria-labelledby="bodyTitle">
+    <div class="bar">
+      <h2 id="bodyTitle">全身对照</h2>
+      <p id="summary" aria-live="polite"></p>
+    </div>
+    <div class="sheet" id="whole"></div>
+  </section>
+  <section aria-labelledby="gripTitle">
+    <div class="bar">
+      <h2 id="gripTitle">持剑手与护手</h2>
+      <p>0035 从下方扣柄　·　0037 侧转　·　0039 翻到掌心向上</p>
+    </div>
+    <div class="sheet" id="grip"></div>
+  </section>
+  <section aria-labelledby="hairTitle">
+    <div class="bar">
+      <h2 id="hairTitle">呆毛与角</h2>
+      <p>检查发卷和角的轮廓能否分清，留意交界处的透明边缘。</p>
+    </div>
+    <div class="sheet" id="hair"></div>
+  </section>
+  <footer>三列使用相同取景。按母稿画布显示视频时左边会切到剑尖，点击可查看完整原片。精修稿保持脚点与剑长，将肘和握点向躯干收近，给剑尖留出空间。上方可切换底色检查透明边缘。</footer>
+  <noscript>请启用浏览器的 JavaScript 以查看本地图片。</noscript>
+</main>
+<script>
+'use strict';
+// 母稿的统一横向偏移，单位为 2048 母稿像素，正值向右。游戏版随画布等比换算。
+const MASTER_OFFSET_X = 0;
+const scale = 2048 / 1440;
+const masterX = sourceX => (sourceX - 240) * scale + MASTER_OFFSET_X;
+const shot = '../../../../../shots/attack_3/v001/';
+const numbers = ['0035', '0037', '0039'];
+const artwork = (frame, size) => shot + 'paint/S1/v001/canvas/v002/astra_S1_src_' + frame + '_v001_' + size + '.png';
+const layers = {
+  master: { name:'精修母稿', note:'2048 × 1536 · 透明母稿', left:0, width:2048, url:f => artwork(f, '2048x1536') },
+  game: { name:'游戏版', note:'1024 × 768 · 透明游戏版', left:0, width:2048, url:f => artwork(f, '1024x768') },
+  source: { name:'视频原帧', note:'1920 × 1080 · 按母稿取景，点图看完整原帧', left:masterX(0), width:1920 * scale, url:f => shot + 'raw/s01_t01/src_' + f + '.png' }
+};
+// 所有窗口都在母稿坐标中定位。这里只改变浏览器的显示范围。
+const areas = [
+  { id:'whole', name:'全身', x:0, y:0, w:2048, h:1536 },
+  { id:'grip', name:'持剑手与护手', x:masterX(505), y:355 * scale, w:300 * scale, h:210 * scale },
+  { id:'hair', name:'呆毛与角', x:masterX(741), y:161 * scale, w:240 * scale, h:160 * scale }
+];
+const layerButtons = document.querySelectorAll('[data-layer]');
+const bgButtons = document.querySelectorAll('[data-bg]');
+const panels = [];
+for (const area of areas) {
+  for (const frame of numbers) {
+    const card = document.createElement('figure');
+    const caption = document.createElement('figcaption');
+    const number = document.createElement('span');
+    number.className = 'id';
+    number.textContent = frame;
+    const label = document.createElement('span');
+    caption.append(number, label);
+    const link = document.createElement('a');
+    link.className = 'viewport';
+    link.target = '_blank';
+    link.rel = 'noopener';
+    link.style.aspectRatio = area.w + ' / ' + area.h;
+    const image = document.createElement('img');
+    image.addEventListener('error', () => link.classList.add('failed'));
+    image.addEventListener('load', () => link.classList.remove('failed'));
+    link.append(image);
+    card.append(caption, link);
+    document.getElementById(area.id).append(card);
+    panels.push({ area, frame, image, link, label });
+  }
+}
+function showLayer(key) {
+  const layer = layers[key];
+  document.getElementById('summary').textContent = layer.note;
+  for (const button of layerButtons) button.setAttribute('aria-pressed', String(button.dataset.layer === key));
+  for (const button of bgButtons) button.disabled = key === 'source';
+  for (const { area, frame, image, link, label } of panels) {
+    label.textContent = layer.name;
+    link.href = layer.url(frame);
+    link.title = '打开 ' + frame + ' ' + layer.name + '完整图片';
+    image.alt = frame + ' ' + layer.name + ' · ' + area.name;
+    image.style.width = (100 * layer.width / area.w) + '%';
+    image.style.left = (100 * (layer.left - area.x) / area.w) + '%';
+    image.style.top = (-100 * area.y / area.h) + '%';
+    image.src = layer.url(frame);
+  }
+}
+for (const button of layerButtons) button.addEventListener('click', () => showLayer(button.dataset.layer));
+for (const button of bgButtons) {
+  button.addEventListener('click', () => {
+    document.body.dataset.backdrop = button.dataset.bg;
+    for (const item of bgButtons) item.setAttribute('aria-pressed', String(item === button));
+  });
+}
+showLayer('master');
+</script>
+</body>
+</html>

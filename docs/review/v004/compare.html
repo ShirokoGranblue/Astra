@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astra · 待机 A v004 画风对照</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#141520;color:#f6f5ff;font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif}
+main{max-width:1310px;margin:auto;padding:24px clamp(10px,3vw,42px)}
+small{color:#babcd5;letter-spacing:2px}
+h1{font-size:clamp(24px,2.5vw,32px);font-weight:600;margin:2px 0 14px}
+nav,header,section,div{display:flex;gap:8px;align-items:center}
+nav,header{justify-content:space-between;flex-wrap:wrap}
+section{align-items:stretch;gap:clamp(5px,1.4vw,20px);margin:14px 0}
+article{border:1px solid #45465a;border-radius:12px;overflow:hidden;flex:1;background:#232539;min-width:0}
+header{padding:12px 16px}
+b{font-weight:600;color:#ffdaa5}
+button{padding:5px 12px;font:inherit;background:#27283b;border-radius:7px;color:inherit;border:1px solid #57586c;cursor:pointer}
+button[aria-pressed=true]{background:#cfc9fa;color:#211c38;border-color:#cfc9fa}
+a{color:#c6c7ff;text-underline-offset:4px}
+svg{display:block;width:100%;aspect-ratio:1/1;max-height:72vh;background:var(--back,#35374a)}
+p{margin:0 0 10px;color:#cecce2}
+@media(max-width:600px){header{padding:8px;gap:4px;font-size:13px}button{padding:4px 8px}main{padding-top:14px}}
+
+nav div{flex-wrap:wrap}
+</style>
+<main>
+<small>ASTRA　/　待机 A　/　v004</small>
+<h1>赛璐璐重绘对照</h1>
+<nav>
+<div role="group" aria-label="左图来源">
+<button data-pick="source" aria-pressed="true">图 2 原稿</button>
+<button data-pick="style" aria-pressed="false">图 1 画风</button>
+</div>
+<div role="group" aria-label="查看部位">
+<button data-detail="body" aria-pressed="true">全图</button>
+<button data-detail="head" aria-pressed="false">面部</button>
+<button data-detail="hair" aria-pressed="false">发束</button>
+<button data-detail="armor" aria-pressed="false">衣甲</button>
+<button data-detail="hand" aria-pressed="false">手部</button>
+</div>
+<div role="group" aria-label="背景色">
+<button data-bg="#35374a" aria-pressed="true">深底</button>
+<button data-bg="#89898b" aria-pressed="false">灰底</button>
+<button data-bg="#fff" aria-pressed="false">白底</button>
+</div>
+</nav>
+<section>
+<article>
+<header><b id="name">图 2 原稿</b><a id="original" href="../../../refs/inputs/idle_A/v004/02-source.png">原图 ↗</a></header>
+<svg id="left" viewBox="0 0 1254 1254" role="img" aria-label="本次输入"><image id="src" width="1254" height="1254" href="../../../refs/inputs/idle_A/v004/02-source.png"/></svg>
+</article>
+<article>
+<header><b>v004 · 重绘</b><a href="../../../refs/masters/A/v004/astra_idle_A_v004_imagegen.png">原图 ↗</a></header>
+<svg id="right" viewBox="0 0 1254 1254" role="img" aria-label="重绘稿"><image width="1254" height="1254" href="../../../refs/masters/A/v004/astra_idle_A_v004_imagegen.png"/></svg>
+</article>
+</section>
+<p>左侧可切换两张输入图，右侧始终显示重绘稿。查看发束与甲片的分界，再切换深浅底检查透明边缘。</p>
+</main>
+<script>
+const el=id=>document.getElementById(id)
+const files={source:el('original').getAttribute('href'),style:'../../../refs/inputs/idle_A/v004/01-style.png'}
+const target={body:'0 0 1254 1254',head:'610 0 320 320',hair:'380 120 470 470',armor:'582 195 460 460',hand:'385 448 340 340'}
+const style={body:'0 -420 1920 1920',head:'750 24 690 690',hair:'100 20 975 975',armor:'730 440 640 640',hand:'1290 340 580 580'}
+let pick='source',detail='body'
+for (const btn of document.querySelectorAll('button')) btn.onclick=()=>{
+  for (const s of btn.parentElement.children) s.setAttribute('aria-pressed',s===btn)
+  if (btn.dataset.bg) document.documentElement.style.setProperty('--back',btn.dataset.bg)
+  if (btn.dataset.detail) detail=btn.dataset.detail
+  if (btn.dataset.pick) {
+    pick=btn.dataset.pick
+    el('name').textContent=btn.textContent
+    el('original').setAttribute('href',files[pick])
+    el('src').setAttribute('href',files[pick])
+    el('src').setAttribute('width',pick==='style'?1920:1254)
+    el('src').setAttribute('height',pick==='style'?1080:1254)
+  }
+  el('left').setAttribute('viewBox',pick==='style'?style[detail]:target[detail])
+  el('right').setAttribute('viewBox',target[detail])
+}
+</script>
+</html>

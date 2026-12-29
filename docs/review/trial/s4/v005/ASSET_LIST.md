@@ -1,0 +1,8 @@
+# S4 v005 · 素材清单
+
+- 原件为 [s04_t01.mp4](../../../../../shots/attack_3/v001/takes/s04_t01.mp4)。[原始拆帧清单](../v003/source.csv)含 72 个时间戳及校验值。
+- 造型核对了新版赛璐璐背面、正面、侧面及武器图。[对照图](../../../../../shots/attack_3/v001/paint/S4/v005/study/cel.png) · [视频抽帧](../../../../../shots/attack_3/v001/paint/S4/v005/study/clip.png) · [五张姿势参考所在清单](../../../../../shots/attack_3/v001/pick/attack_3_v011_key_selection.csv)
+- [透明序列](Astra_S4_0000-0071_v005_PNG.zip)内有 2048 × 1536 和 1024 × 768 两档，每档 72 张，0000～0071。文件名中 v003 指本镜头第三次输出序列，审片版本为 v005。
+- [逐帧资源与 SHA-256](selection.csv) · [9 条预览及校验值](previews.csv) · [关键帧](../../../../../shots/attack_3/v001/review/s04_t01_v003/contact.png) · [全帧](../../../../../shots/attack_3/v001/review/s04_t01_v003/all.png) · [起止六帧](../../../../../shots/attack_3/v001/review/s04_t01_v003/joins.png) · [黑底](../../../../../shots/attack_3/v001/review/s04_t01_v003/black.png) · [白底](../../../../../shots/attack_3/v001/review/s04_t01_v003/white.png) · [灰底](../../../../../shots/attack_3/v001/review/s04_t01_v003/gray.png)
+- [合成入口](../../../../../shots/attack_3/v001/paint/S4/v005/render.mjs) · [服装与肩甲](../../../../../shots/attack_3/v001/paint/S4/v005/torso.mjs) · [头发与脸](../../../../../shots/attack_3/v001/paint/S4/v005/head.mjs) · [裙装](../../../../../shots/attack_3/v001/paint/S4/v005/gown.mjs) · [剑与右臂](../../../../../shots/attack_3/v001/paint/S4/v005/sword.mjs) · [翼膜](../../../../../shots/attack_3/v001/paint/S4/v005/wings.mjs) · [尾鳞](../../../../../shots/attack_3/v001/paint/S4/v005/tail.mjs) · [末段线条对齐](../../../../../shots/attack_3/v001/paint/S4/v005/settle.mjs)
+- ZIP 大小为 60,750,876 字节。复读压缩包的 144 个文件并核对散列，结果一致。ZIP SHA-256 为 `6943b5f8acf68be4fae566c8308d3d902a4eefe99861d4e23a6970d51b9e41a1`。

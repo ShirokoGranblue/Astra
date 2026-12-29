@@ -1,0 +1,27 @@
+﻿id,path,width,height,mode,sha256,source
+K05,shots/idle/v001/keys/candidates/K05/v001/astra_idle_K05_v001_imagegen.png,1448,1086,RGBA8,f25c6f83424d316aa06e59ebb34d10946cfa0eecd2e0ba3ea923a6e39d49aea7,A
+B1,refs/masters/B/v001/astra_low_health_B_v001_imagegen.png,1448,1086,RGBA8,9830cde29b722c3f47c2c348d933f283c81260030bacecde7ca187576c875e84,A
+B2,refs/masters/B/v002/astra_low_health_B_v002_imagegen.png,1448,1086,RGBA8,01b11ce1cfd88d9e8f53be90932a1f0278cbfcb18f8e02875630da9dedabf910,B1 + A
+B3,refs/masters/B/v003/astra_low_health_B_v003_imagegen.png,1448,1086,RGBA8,191ff7419dd1f71888c6821fda44d0fffc6f4af286ecb4954f9f60e6f35e6743,B1
+B4,refs/masters/B/v004/astra_low_health_B_v004_imagegen.png,1448,1086,RGBA8,3f9d4208f5ae3b56d710205015d3bed5f5b3cf8c719213953f815717a8dc7139,A + B1
+A,refs/masters/A/v004/canvas/v001/astra_idle_A_v004_1024x768.png,1024,768,RGBA8,18a5a3cb312b1fe6ebf12b3f6a0cc17ba37851035d094a9e73239c81f793001a,accepted
+A,refs/masters/A/v004/canvas/v001/astra_idle_A_v004_2048x1536.png,2048,1536,RGBA8,a309f48892902f5d94a8b0b2288623b36756dc054c6e31a140475b5d28c43267,accepted
+K05,shots/idle/v001/keys/candidates/K05/v001/canvas/v001/astra_idle_K05_v001_1024x768.png,1024,768,RGBA8,4f5eafc1c5c6c810bbfe86ac88e13508a39992ab31aa83352cd3e80987d0a23a,K05_1448
+K05,shots/idle/v001/keys/candidates/K05/v001/canvas/v001/astra_idle_K05_v001_2048x1536.png,2048,1536,RGBA8,3989f22b38c20a158af7e798e50c7ba28db13c0822ca13f6fe37fa30c2e3d4bb,K05_1448
+B4,refs/masters/B/v004/canvas/v001/astra_low_health_B_v004_1024x768.png,1024,768,RGBA8,d5aff157dd16d2a00eca2c9b390f863bc0caabee178be38faf2c12b171de2d63,B4_1448
+B4,refs/masters/B/v004/canvas/v001/astra_low_health_B_v004_2048x1536.png,2048,1536,RGBA8,8d816d55dd0442e8cfb82ec92284cc29edea5d1fb759fec69594fed9c00f9aa3,B4_1448
+K05v2,shots/idle/v001/keys/candidates/K05/v002/canvas/v001/astra_idle_K05_v002_1024x768.png,1024,768,RGBA8,ea267c875012b8976aaeebe992393411bdc60fbb8ca13ab5be3e5efb90e5d312,K05v2_1448
+K05v2,shots/idle/v001/keys/candidates/K05/v002/canvas/v001/astra_idle_K05_v002_2048x1536.png,2048,1536,RGBA8,6e0377818231979eb67d13691b9c7bd90610efa24aead0aa7938f78386a39488,K05v2_1448
+B5,refs/masters/B/v005/canvas/v001/astra_low_health_B_v005_1024x768.png,1024,768,RGBA8,9fa2897fcff892950e1a89d1fd6a0c811f251068e97c816232462e32c1f7a3bd,B5_1448
+B5,refs/masters/B/v005/canvas/v001/astra_low_health_B_v005_2048x1536.png,2048,1536,RGBA8,c86a8a84a90147513eadeb6460c41f2c5b42feeb9d05342360ac673a75885425,B5_1448
+B6,refs/masters/B/v006/canvas/v001/astra_low_health_B_v006_1024x768.png,1024,768,RGBA8,7ec7950abe1848286d56d85bf0a4abf8f5099dce85221e4c9b7c84650b6072ec,B6_1448
+B6,refs/masters/B/v006/canvas/v001/astra_low_health_B_v006_2048x1536.png,2048,1536,RGBA8,8e3467009663222e8dfa1693c4df74f6bd72fe7d0453980260ed08300d2d2ece,B6_1448
+B7,refs/masters/B/v007/canvas/v001/astra_low_health_B_v007_1024x768.png,1024,768,RGBA8,e216c039e45896e113dbb9616c5f9688a29ed6b631ecbb0fe0e213837d9361f0,B7_1448
+B7,refs/masters/B/v007/canvas/v001/astra_low_health_B_v007_2048x1536.png,2048,1536,RGBA8,5708a7d36033e38ebe3f258f3e46cacc96e94905ddcf7a2baeb4eef7f0f82889,B7_1448
+idle_K00,shots/idle/v001/keys/K00.png,2048,1536,RGBA8,a309f48892902f5d94a8b0b2288623b36756dc054c6e31a140475b5d28c43267,A_2048
+attack_3_K00,shots/attack_3/v001/keys/K00.png,2048,1536,RGBA8,a309f48892902f5d94a8b0b2288623b36756dc054c6e31a140475b5d28c43267,A_2048
+attack_3_K13,shots/attack_3/v001/keys/K13.png,2048,1536,RGBA8,a309f48892902f5d94a8b0b2288623b36756dc054c6e31a140475b5d28c43267,A_2048
+K05v2,shots/idle/v001/keys/candidates/K05/v002/astra_idle_K05_v002_imagegen.png,1448,1086,RGBA8,07ee15695a24357916444de528950ff30419400b1d1f84c6f8150cde51478c28,A_2048 + K05_2048
+B5,refs/masters/B/v005/astra_low_health_B_v005_imagegen.png,1448,1086,RGBA8,4dca8af01b4f6c8ee5f40d2e955beb3cd5e0c5ba8d329ff4e999d94a330217ae,B4_2048 + A_2048
+B6,refs/masters/B/v006/astra_low_health_B_v006_imagegen.png,1448,1086,RGBA8,510b20b1c951b0df24848264180ff70e24414c0d26b7b0b5074d3b6558570d88,B5_1448
+B7,refs/masters/B/v007/astra_low_health_B_v007_imagegen.png,1448,1086,RGBA8,38a57f0bcfd463a6dfc559b8a9a1dc94d875a64b033f23e410deb9ad93933db7,B5_1448 + B6_1448

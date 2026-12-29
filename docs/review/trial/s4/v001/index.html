@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astra · 单手斜劈 · S4 收剑复核</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101623;color:#eef4ff;font:16px/1.65 "Microsoft YaHei UI",system-ui,sans-serif}
+main{width:min(95%,1320px);margin:auto;padding:24px 0 48px}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(22px,2.3vw,32px)}
+h2{font-size:21px}
+h3{font-size:18px}
+p,small{color:#c5d1e2;font-size:15px}
+a{color:#9fe6d8;text-underline-offset:4px}
+a:hover{color:#fff}
+header,nav,.bar,.switch{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.bar{justify-content:space-between}
+.kicker{color:#9fe6d8;font:600 14px/2 Consolas,monospace;letter-spacing:2px}
+b{color:#ffda9e;font-weight:500}
+nav{gap:6px 18px;margin:10px 0}
+section{padding:20px 0;border-top:1px solid #344259}
+.split{display:grid;grid-template-columns:minmax(0,2.35fr) minmax(287px,1fr);gap:18px}
+video,img{width:100%;display:block}
+video{aspect-ratio:16/9;background:#293247}
+aside{background:#1b2538;border:1px solid #344259;border-radius:10px;padding:17px 20px}
+aside p{margin:4px 0 15px}
+.bar{margin-bottom:12px}
+.files{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,228px),1fr));gap:14px;margin-top:12px}
+.files a{white-space:nowrap}
+.files nav{margin-bottom:0}
+.switch{gap:8px}
+.switch input{position:absolute;opacity:0;pointer-events:none}
+.switch label{cursor:pointer;padding:6px 16px;background:#1d2940;border:1px solid #495972;border-radius:7px;font-family:Consolas,monospace}
+.switch input:checked+label{color:#122336;background:#9fe6d8;border-color:#9fe6d8}
+.switch input:focus-visible+label,a:focus-visible{outline:2px solid #ffd497;outline-offset:3px}
+.stage{position:relative;background:#293247;aspect-ratio:4/3;width:100%;overflow:hidden}
+.stage figure{position:absolute;inset:0;visibility:hidden}
+.stage figcaption{position:absolute;top:2%;left:3%;color:#c8f8ef;font-weight:bold;font-size:15px}
+.stage img{height:100%;object-fit:contain}
+#p9:checked~.stage .frame9,#p10:checked~.stage .frame10,#p11:checked~.stage .frame11,#p12:checked~.stage .frame12,#p13:checked~.stage .frame13{visibility:visible}
+#posed{grid-template-columns:minmax(0,1.85fr) minmax(290px,1fr)}
+#posed aside{align-self:start}
+ol{list-style:none;padding:0;margin:12px 0}
+li{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-top:1px solid #354561}
+time{font-size:14px;color:#9fe6d8;font-variant-numeric:tabular-nums}
+#play .clip{display:block;margin-top:10px}
+#play h2,#posed h2{margin-bottom:12px}
+#posed p:last-of-type{margin-bottom:8px}
+#original h3{font-size:17px}
+#original aside:nth-child(n+2):nth-child(-n+4){border-color:#76c8bc}
+#original nav{gap:6px 14px}
+@media(max-width:840px){
+  .split,#posed,.files{grid-template-columns:minmax(0,1fr)}
+  main{width:94%}
+  h2{font-size:19px}
+  aside{padding:14px}
+  .switch label{padding:5px clamp(5px,2.25vw,12px)}
+  .stage figcaption{font-size:13px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div><div class="kicker">ASTRA　/　ATTACK 03　/　S4</div><h1>单手斜劈　收剑回待机</h1></div>
+  <b>009～012 待验收　/　013 沿用待机 A</b>
+</header>
+<nav aria-label="审片导航">
+  <a href="#play">连播</a><a href="#posed">逐帧切换</a><a href="#contact">全身对照</a>
+  <a href="#hand">握剑</a><a href="#blade">整剑</a><a href="#original">透明原画</a>
+</nav>
+
+<section class="split" id="play">
+  <div>
+    <video controls playsinline muted preload="metadata" aria-label="004 到 013 常速、半速与收剑逐张检查" src="../../../../../shots/attack_3/v001/review/s04_pose_v001/review.mp4"></video>
+    <nav aria-label="独立预览">
+      <a href="../../../../../shots/attack_3/v001/review/s04_pose_v001/normal.mp4">009～013 常速</a>
+      <a href="../../../../../shots/attack_3/v001/review/s04_pose_v001/half.mp4">009～013 半速</a>
+      <a href="../../../../../shots/attack_3/v001/review/s04_pose_v001/run.mp4">004～013 连播</a>
+    </nav>
+  </div>
+  <aside>
+    <h2>从随挥到待机</h2>
+    <p>先看右肘收回时，剑是否沿身体外侧回到低位。再看 012 接 013 时，肩背、发尾和剑穗是否自然停稳。</p>
+    <ol aria-label="综合预览时间轴">
+      <li><time datetime="PT0S">00–04 秒</time><span>常速两遍</span></li>
+      <li><time datetime="PT4S">04–08 秒</time><span>半速两遍</span></li>
+      <li><time datetime="PT8S">08–13 秒</time><span>逐张看 009～013</span></li>
+    </ol>
+    <small class="clip">独立预览按每秒 24 拍播放。009、010、011 各占一拍，012、013 各占两拍。半速版将每拍时长加倍。</small>
+  </aside>
+</section>
+
+<section class="split" id="posed">
+  <div class="switch" role="group" aria-label="逐帧切换">
+    <input type="radio" name="pose" id="p9"><label for="p9">009</label>
+    <input type="radio" name="pose" id="p10"><label for="p10">010</label>
+    <input type="radio" name="pose" id="p11" checked><label for="p11">011</label>
+    <input type="radio" name="pose" id="p12"><label for="p12">012</label>
+    <input type="radio" name="pose" id="p13"><label for="p13">013</label>
+    <div class="stage">
+      <figure class="frame9"><img src="../../../../../shots/attack_3/v001/keys/candidates/K09/v007/canvas/v001/astra_attack_3_K09_v007_1024x768.png" alt="009 沉肩随挥全身图"><figcaption>009　沉肩随挥　/　第 13 拍</figcaption></figure>
+      <figure class="frame10"><img src="../../../../../shots/attack_3/v001/keys/candidates/K10/v001/canvas/v001/astra_attack_3_K10_v001_1024x768.png" alt="010 屈肘回收全身图"><figcaption>010　屈肘回收　/　第 14 拍</figcaption></figure>
+      <figure class="frame11"><img src="../../../../../shots/attack_3/v001/keys/candidates/K11/v001/canvas/v001/astra_attack_3_K11_v001_1024x768.png" alt="011 低位收腕全身图"><figcaption>011　低位收腕　/　第 15 拍</figcaption></figure>
+      <figure class="frame12"><img src="../../../../../shots/attack_3/v001/keys/candidates/K12/v001/canvas/v001/astra_attack_3_K12_v001_1024x768.png" alt="012 肩背归位全身图"><figcaption>012　肩背归位　/　第 16～17 拍</figcaption></figure>
+      <figure class="frame13"><img src="../../../../../refs/masters/A/v004/canvas/v001/astra_idle_A_v004_1024x768.png" alt="013 回待机 A全身图"><figcaption>013　回待机 A　/　第 18～19 拍</figcaption></figure>
+    </div>
+  </div>
+  <aside>
+    <h2>固定机位逐帧看</h2>
+    <p>点图号切换 009～013。选中后可用方向键逐张查看，默认显示 011。</p>
+    <h3>收势与落点</h3>
+    <p>观察右手屈肘、手腕回转和剑尖的走向，检查有没有反向再砍的感觉。再看两只靴子的前掌和左后跟。</p>
+    <nav><a href="points.csv">逐帧测量表</a><a href="CHECK.md">复核记录</a></nav>
+  </aside>
+</section>
+
+<section id="contact">
+  <div class="bar"><h2>收剑全身对照</h2><a href="../../../../../shots/attack_3/v001/review/s04_pose_v001/contact.png">查看原尺寸</a></div>
+  <img src="../../../../../shots/attack_3/v001/review/s04_pose_v001/contact.png" alt="009～013 固定机位全身对照">
+  <nav>
+    <a href="../../../../../shots/attack_3/v001/review/s04_pose_v001/light.png">浅底轮廓</a>
+    <a href="../../../../../shots/attack_3/v001/review/s04_pose_v001/heads.png">头部与双肩</a>
+    <a href="../../../../../shots/attack_3/v001/review/s04_pose_v001/feet.png">靴底与脚点</a>
+    <a href="../../../../../shots/attack_3/v001/review/s04_pose_v001/encoded.png">004～013 视频抽帧</a>
+  </nav>
+</section>
+
+<section id="hand">
+  <div class="bar"><h2>右手握剑</h2><a href="../../../../../shots/attack_3/v001/review/s04_pose_v001/grip.png">查看原尺寸</a></div>
+  <p>对照持剑手的转向。食指靠护手，小指靠尾帽，左手始终离柄。</p>
+  <img src="../../../../../shots/attack_3/v001/review/s04_pose_v001/grip.png" alt="五张握剑局部对照，查看右手和握柄的相对位置">
+</section>
+
+<section id="blade">
+  <div class="bar"><h2>护手、剑柄与刃面</h2><a href="../../../../../shots/attack_3/v001/review/s04_pose_v001/weapon.png">查看原尺寸</a></div>
+  <p>以护手蓝石为中心，将五把剑转到同一方向对照。011、012 的刃身与衣裙重叠，角度按待机 A 的剑身转角换算，测量表中无法直接量出的刃宽留空。</p>
+  <img src="../../../../../shots/attack_3/v001/review/s04_pose_v001/weapon.png" alt="五张整剑对照，查看双月牙、蓝石、刃面和柄尾晶坠">
+  <nav><a href="steel.csv">武器测量表</a></nav>
+</section>
+
+<section id="original">
+  <h2>透明原画</h2>
+  <div class="files">
+    <aside>
+      <h3>009　v007　/　沉肩随挥</h3>
+      <nav><a href="../../../../../shots/attack_3/v001/keys/candidates/K09/v007/canvas/v001/astra_attack_3_K09_v007_2048x1536.png">2048 × 1536</a><a href="../../../../../shots/attack_3/v001/keys/candidates/K09/v007/canvas/v001/astra_attack_3_K09_v007_1024x768.png">1024 × 768</a></nav>
+    </aside>
+    <aside>
+      <h3>010　v001　/　屈肘回收</h3>
+      <nav><a href="../../../../../shots/attack_3/v001/keys/candidates/K10/v001/canvas/v001/astra_attack_3_K10_v001_2048x1536.png">2048 × 1536</a><a href="../../../../../shots/attack_3/v001/keys/candidates/K10/v001/canvas/v001/astra_attack_3_K10_v001_1024x768.png">1024 × 768</a></nav>
+    </aside>
+    <aside>
+      <h3>011　v001　/　低位收腕</h3>
+      <nav><a href="../../../../../shots/attack_3/v001/keys/candidates/K11/v001/canvas/v001/astra_attack_3_K11_v001_2048x1536.png">2048 × 1536</a><a href="../../../../../shots/attack_3/v001/keys/candidates/K11/v001/canvas/v001/astra_attack_3_K11_v001_1024x768.png">1024 × 768</a></nav>
+    </aside>
+    <aside>
+      <h3>012　v001　/　肩背归位</h3>
+      <nav><a href="../../../../../shots/attack_3/v001/keys/candidates/K12/v001/canvas/v001/astra_attack_3_K12_v001_2048x1536.png">2048 × 1536</a><a href="../../../../../shots/attack_3/v001/keys/candidates/K12/v001/canvas/v001/astra_attack_3_K12_v001_1024x768.png">1024 × 768</a></nav>
+    </aside>
+    <aside>
+      <h3>013　v004　/　回待机 A</h3>
+      <nav><a href="../../../../../refs/masters/A/v004/canvas/v001/astra_idle_A_v004_2048x1536.png">2048 × 1536</a><a href="../../../../../refs/masters/A/v004/canvas/v001/astra_idle_A_v004_1024x768.png">1024 × 768</a></nav>
+    </aside>
+  </div>
+  <nav><a href="CHECK.md">复核记录</a><a href="../../../../../shots/attack_3/v001/pick/attack_3_v010_key_selection.csv">选帧表 v010</a></nav>
+</section>
+</main>
+</body>
+</html>

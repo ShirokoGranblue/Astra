@@ -1,0 +1,29 @@
+﻿folder,path,width,height,channels,bits,sha256,status
+design/character,design/character/astra-cel-v001/01-back.png,1024,1536,3,8,c3fc013295c27023095365ca1d24ed3ce9afe6ac785fbb75ecab6b86b28f9e8b,archive
+design/character,design/character/astra-cel-v001/02-front.png,1024,1536,3,8,cef3f040ab9dfb6645cbaddf0738c1502aee7f126727a49762d8f395b0d00015,archive
+design/character,design/character/astra-cel-v001/03-side.png,1024,1536,3,8,4c5edab42f0e76f85a1c839226e16af4fafcb320c54d54be9c12430d45ff261b,archive
+design/character,design/character/astra-cel-v001/04-sword.png,1024,1536,3,8,97d0155d3f743be67d16f3614ce338aeedd8bacce6d045679e2a3d84b3fc0540,archive
+design/character,design/character/Gemini_Generated_Image_09afe3e5f5e304f7 (1).jpeg,1664,2496,3,8,d57e1c4a6b5433df23da269f08343a1dfea0f8f0aec86911b0f0a5ee28294953,archive
+design/character,design/character/Gemini_Generated_Image_09afe3e5f5e304f7 (2).jpeg,1664,2496,3,8,9e9a021ed5b3641628b353f7133c941d3e6411710d801015175ddea799cd052e,archive
+design/character,design/character/Gemini_Generated_Image_09afe3e5f5e304f7 (3).jpeg,1664,2496,3,8,46b32a15758b05b706160c97b48abf8ee354cfa2b925fab277b65051df51c777,archive
+design/character,design/character/Gemini_Generated_Image_09afe3e5f5e304f7.jpeg,1664,2496,3,8,a1458164a5e68bc0312714ffeace83731061777bcd5c0b0187544350a78482a3,archive
+design/character,design/character/Gemini_Generated_Image_40a8616d786d2b3a.jpeg,2688,1512,3,8,c8eff0396f4b491d9585ac441f11f5f99d7e3b35747e718fe391053aead70f5e,archive
+design/character,design/character/完整设定图_浏览预览.jpg,4200,2380,3,8,f403020234d1c86030f79d24937431b7ece7218deca8d37fa80c7ccf3a24bf03,archive
+battle,battle/attack3.jpg,2720,1530,3,8,04524e127ce6e082413de8c6f36dd2ed60b463ac4efea66a8ac923fea1fca2dd,archive
+battle,battle/attack4.png,1672,941,3,8,4848ec64abc3280efcb689a54659b6d5fa9ccf6977d307b72de3b530d738bf61,archive
+battle,battle/attack_start.jpg,2496,1664,3,8,660d1fda241dbf3cef87161ed144c8381e8c1f4ec0cd4603f3f74611bb631576,archive
+battle,battle/attack_windup.jpg,1408,1408,3,8,9e1e9f91257c1e43ad1f3ddf209f993c58b3a15eb88b31a213803c3818cb961c,archive
+battle,battle/cast.jpeg,2496,1664,3,8,90561c7169a48abea7b0d392e240fc2443e7e5ee997d282b34972830f2fa59dd,archive
+battle,battle/codex-clipboard-91a4dd6f-5440-4578-8b34-9f43f7243352.jpg,2496,1664,3,8,9629c1560502d36d0bcace28c3291b0f71d7d5073948e5c502475126b73ba154,archive
+battle,battle/codex-clipboard-f7bf054d-e40f-4bd8-afee-d28cb2ce9a5c.jpg,2496,1664,3,8,e28432746493999654709c50710e4535c89e4309f928c4c08bbf308ea788199a,archive
+battle,battle/exec-3e75012e-b4ed-4a30-8e63-ecd7cde74437.png,1254,1254,4,8,40930b31e18fdc56a2f442594152f445dbcccf9ffb38a014d2c19847abaa2a28,archive
+battle,battle/heavy_attack1.jpeg,2496,1664,3,8,fe297e11bb2fda4a1f0e7d26692f895ac83181259401ef5313b22bdc441c8949,archive
+battle,battle/heavy_attack2.jpeg,2496,1664,3,8,c133e49d07fcdaeb2720bb77967d1d2e8d611be3df5f242fb463bf22c5fa4a75,archive
+battle,battle/heavy_attack3.png,1536,1024,3,8,e590f6e15e7205521324620babd4784758867bbb804e519d982dd23c7e17b414,archive
+refs,refs/cel/v001/01-back.png,1024,1536,3,8,c3fc013295c27023095365ca1d24ed3ce9afe6ac785fbb75ecab6b86b28f9e8b,copy:design/character/astra-cel-v001/01-back.png
+refs,refs/cel/v001/02-front.png,1024,1536,3,8,cef3f040ab9dfb6645cbaddf0738c1502aee7f126727a49762d8f395b0d00015,copy:design/character/astra-cel-v001/02-front.png
+refs,refs/cel/v001/03-side.png,1024,1536,3,8,4c5edab42f0e76f85a1c839226e16af4fafcb320c54d54be9c12430d45ff261b,copy:design/character/astra-cel-v001/03-side.png
+refs,refs/cel/v001/04-sword.png,1024,1536,3,8,97d0155d3f743be67d16f3614ce338aeedd8bacce6d045679e2a3d84b3fc0540,copy:design/character/astra-cel-v001/04-sword.png
+refs,refs/masters/A/v001/astra_idle_A_v001_imagegen.png,1448,1086,4,8,2b203be84d402a985b9ba87f274ace684c6559a80b311e1cc26e9310260165ea,candidate
+refs,refs/pose/v001/attack_start.jpg,2496,1664,3,8,660d1fda241dbf3cef87161ed144c8381e8c1f4ec0cd4603f3f74611bb631576,copy:battle/attack_start.jpg
+refs,refs/pose/v001/exec-3e75012e-b4ed-4a30-8e63-ecd7cde74437.png,1254,1254,4,8,40930b31e18fdc56a2f442594152f445dbcccf9ffb38a014d2c19847abaa2a28,copy:battle/exec-3e75012e-b4ed-4a30-8e63-ecd7cde74437.png

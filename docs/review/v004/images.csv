@@ -1,0 +1,5 @@
+folder,path,width,height,channels,bits,sha256,status
+refs,refs/inputs/idle_A/v004/01-style.png,1920,1080,4,8,6bd144647e55fe875db286cb16f2d71428b4c28a23b5b0957f1302d1eea96790,style:codex-clipboard-f5914250-44fc-4bb9-b7ab-929393fa75bb.png
+refs,refs/inputs/idle_A/v004/02-source.png,1254,1254,4,8,ec4b520008b97a1702045306f8de4c194be037b9d83ac0b149b7cb2b6bd4bfbd,source:codex-clipboard-798aa7a3-6aaf-4a7c-ae3e-0f6f9a55c103.png
+refs,refs/masters/A/v004/astra_idle_A_v004_imagegen.png,1254,1254,4,8,32498aa8e15d50f2c6218d2267d667353c80e92c6d3252421ae415a6c4db36c4,candidate
+refs,refs/masters/A/v004/astra_idle_A_v004.png,1254,1254,4,8,2f1bece538b06f6e8d3cdc70e2cddb2253c721e23693d852edd5e01c3356f5ca,selected

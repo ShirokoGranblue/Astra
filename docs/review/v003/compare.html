@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astra · 待机 A v003 对照</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#141520;color:#f6f5ff;font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif}
+main{max-width:1310px;margin:auto;padding:24px clamp(10px,3vw,42px)}
+small{color:#babcd5;letter-spacing:2px}
+h1{font-size:clamp(24px,2.5vw,32px);font-weight:600;margin:2px 0 14px}
+nav,header,section,div{display:flex;gap:8px;align-items:center}
+nav,header{justify-content:space-between;flex-wrap:wrap}
+section{align-items:stretch;gap:clamp(5px,1.4vw,20px);margin:14px 0}
+article{border:1px solid #45465a;border-radius:12px;overflow:hidden;flex:1;background:#232539;min-width:0}
+header{padding:12px 16px}
+b{font-weight:600;color:#ffdaa5}
+button{padding:5px 12px;font:inherit;background:#27283b;border-radius:7px;color:inherit;border:1px solid #57586c;cursor:pointer}
+button[aria-pressed=true]{background:#cfc9fa;color:#211c38;border-color:#cfc9fa}
+a{color:#c6c7ff;text-underline-offset:4px}
+svg{display:block;width:100%;aspect-ratio:4/3;background:var(--back,#35374a)}
+p{margin:0 0 10px;color:#cecce2}
+@media(max-width:600px){header{padding:8px;gap:4px;font-size:13px}button{padding:4px 8px}main{padding-top:14px}}
+</style>
+<main>
+<small>ASTRA　/　待机 A　/　v003</small>
+<h1>神态与龙角对照</h1>
+<nav>
+<div role="group" aria-label="左图来源">
+<button data-pick="ref" aria-pressed="true">指定参考</button>
+<button data-pick="v001" aria-pressed="false">v001</button>
+<button data-pick="v002" aria-pressed="false">v002</button>
+</div>
+<div role="group" aria-label="查看部位">
+<button data-detail="head" aria-pressed="true">头部</button>
+<button data-detail="face" aria-pressed="false">眼神</button>
+<button data-detail="body" aria-pressed="false">全身</button>
+</div>
+<div role="group" aria-label="背景色">
+<button data-bg="#35374a" aria-pressed="true">深底</button>
+<button data-bg="#89898b" aria-pressed="false">灰底</button>
+<button data-bg="#fff" aria-pressed="false">白底</button>
+</div>
+</nav>
+<section>
+<article>
+<header><b id="name">指定参考</b><a id="original" href="../../../refs/pose/v001/exec-3e75012e-b4ed-4a30-8e63-ecd7cde74437.png">原图 ↗</a></header>
+<svg id="left" viewBox="600 0 384 288" role="img" aria-label="参考或旧版"><image id="source" width="1254" height="1254" href="../../../refs/pose/v001/exec-3e75012e-b4ed-4a30-8e63-ecd7cde74437.png"/></svg>
+</article>
+<article>
+<header><b>v003 · 银灰龙角</b><a href="../../../refs/masters/A/v003/astra_idle_A_v003_imagegen.png">原图 ↗</a></header>
+<svg id="right" viewBox="636 0 336 252" role="img" aria-label="待机 A v003"><image width="1448" height="1086" href="../../../refs/masters/A/v003/astra_idle_A_v003_imagegen.png"/></svg>
+</article>
+</section>
+<p>左侧默认显示指定的神态参考，可切回前两版。右侧为本次调整。查看眼睑、嘴角和两只角的分节明暗，再切到全身看整体配色。</p>
+<p>原姿态图与候选画幅不同，头部按相近尺寸展示。此页仅用于静稿对照。</p>
+</main>
+<script>
+const el=id=>document.getElementById(id)
+const ref=el('original').getAttribute('href')
+const frame={head:['600 0 384 288','636 0 336 252'],face:['730 105 156 117','747 93 136 102'],body:['-209 0 1672 1254','0 0 1448 1086']}
+let pick='ref',detail='head'
+for (const btn of document.querySelectorAll('button')) btn.onclick=()=>{
+  for (const s of btn.parentElement.children) s.setAttribute('aria-pressed',s===btn)
+  if (btn.dataset.bg) document.documentElement.style.setProperty('--back',btn.dataset.bg)
+  if (btn.dataset.detail) detail=btn.dataset.detail
+  if (btn.dataset.pick) {
+    pick=btn.dataset.pick
+    const path=pick==='ref'?ref:'../../../refs/masters/A/'+pick+'/astra_idle_A_'+pick+'_imagegen.png'
+    el('name').textContent=btn.textContent
+    el('original').setAttribute('href',path)
+    el('source').setAttribute('href',path)
+    el('source').setAttribute('width',pick==='ref'?1254:1448)
+    el('source').setAttribute('height',pick==='ref'?1254:1086)
+  }
+  el('left').setAttribute('viewBox',frame[detail][pick==='ref'?0:1])
+  el('right').setAttribute('viewBox',frame[detail][1])
+}
+</script>
+</html>

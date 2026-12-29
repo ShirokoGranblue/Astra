@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astra · 单手斜劈 · 006 伸臂复核</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101623;color:#eef4ff;font:16px/1.65 "Microsoft YaHei UI",system-ui,sans-serif}
+main{width:min(95%,1320px);margin:auto;padding:24px 0 48px}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(22px,2.3vw,32px)}
+h2{font-size:21px}
+h3{font-size:18px}
+p,small{color:#c5d1e2;font-size:15px}
+a{color:#9fe6d8;text-underline-offset:4px}
+a:hover{color:#fff}
+header,nav,.bar,.switch{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.bar{justify-content:space-between}
+.kicker{color:#9fe6d8;font:600 14px/2 Consolas,monospace;letter-spacing:2px}
+b{color:#ffda9e;font-weight:500}
+nav{gap:6px 18px;margin:10px 0}
+section{padding:20px 0;border-top:1px solid #344259}
+.split{display:grid;grid-template-columns:minmax(0,2.35fr) minmax(287px,1fr);gap:18px}
+video,img{width:100%;display:block}
+video{aspect-ratio:16/9;background:#293247}
+aside{background:#1b2538;border:1px solid #344259;border-radius:10px;padding:17px 20px}
+aside p{margin:4px 0 15px}
+.bar{margin-bottom:12px}
+.files{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:12px}
+.files a{white-space:nowrap}
+.files nav{margin-bottom:0}
+.switch input{position:absolute;opacity:0;pointer-events:none}
+.switch label{cursor:pointer;padding:6px 18px;background:#1d2940;border:1px solid #495972;border-radius:7px;font-family:Consolas,monospace}
+.switch input:checked+label{color:#122336;background:#9fe6d8;border-color:#9fe6d8}
+.switch input:focus-visible+label,a:focus-visible{outline:2px solid #ffd497;outline-offset:3px}
+.stage{position:relative;background:#293247;aspect-ratio:4/3;width:100%;overflow:hidden}
+.stage figure{position:absolute;inset:0;visibility:hidden}
+.stage figcaption{position:absolute;top:2%;left:3%;color:#c8f8ef;font-weight:bold;font-size:15px}
+.stage img{height:100%;object-fit:contain}
+#p4:checked~.stage .frame4,#p5:checked~.stage .frame5,
+#p6:checked~.stage .frame6,#p7:checked~.stage .frame7{visibility:visible}
+#posed{grid-template-columns:minmax(0,1.5fr) minmax(290px,1fr)}
+@media(max-width:840px){
+  .split,#posed,.files{grid-template-columns:minmax(0,1fr)}
+  main{width:94%}
+  h2{font-size:19px}
+  aside{padding:14px}
+  .switch label{padding:5px 12px}
+  .stage figcaption{font-size:13px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div><div class="kicker">ASTRA　/　ATTACK 03　/　S2</div><h1>单手斜劈　006 伸臂调整</h1></div>
+  <b>K06 v002　待验收</b>
+</header>
+<p>这次只改 006。持剑手向画面右前方再送一点，保持前臂内旋和手背朝外的握姿。</p>
+<nav aria-label="审片导航">
+  <a href="#play">连播</a><a href="#posed">逐帧切换</a><a href="#hand">翻腕</a>
+  <a href="#blade">整剑</a><a href="#original">透明原画</a>
+</nav>
+
+<section id="compare">
+  <div class="bar"><h2>006　左为原稿，右为伸臂版</h2><a href="../../../../../shots/attack_3/v001/review/s02_pose_v003/compare.png">查看原尺寸</a></div>
+  <img src="../../../../../shots/attack_3/v001/review/s02_pose_v003/compare.png" alt="006 的前后对照，左侧 v001，右侧 v002，比较肘部的伸展和握拳位置">
+</section>
+
+<section class="split" id="play">
+  <div>
+    <video controls playsinline muted preload="metadata" aria-label="004 到 007 常速、半速与逐张检查" src="../../../../../shots/attack_3/v001/review/s02_pose_v003/review.mp4"></video>
+    <nav aria-label="独立预览">
+      <a href="../../../../../shots/attack_3/v001/review/s02_pose_v003/normal.mp4">常速</a><a href="../../../../../shots/attack_3/v001/review/s02_pose_v003/half.mp4">半速</a>
+      <a href="../../../../../shots/attack_3/v001/review/s02_pose_v003/contact.png">全身接触表</a><a href="../../../../../shots/attack_3/v001/review/s02_pose_v003/light.png">浅底对照</a>
+    </nav>
+  </div>
+  <aside>
+    <h2>从前送到切入</h2>
+    <p>对照 005、006 和 007，看右肘展开时，握拳能否顺势向右下方切入。</p>
+    <h3>观察翻腕</h3>
+    <p>食指靠护手，小指靠柄尾。留意手背转向镜头的过程中，护手和刃面是否跟着转动。</p>
+    <small>常速和半速各播两遍，最后逐张停留。独立预览保留原有节拍。</small>
+  </aside>
+</section>
+
+<section class="split" id="posed">
+  <div class="switch" role="group" aria-label="逐帧切换">
+    <input type="radio" name="pose" id="p4"><label for="p4">004</label>
+    <input type="radio" name="pose" id="p5"><label for="p5">005</label>
+    <input type="radio" name="pose" id="p6" checked><label for="p6">006</label>
+    <input type="radio" name="pose" id="p7"><label for="p7">007</label>
+    <div class="stage">
+      <figure class="frame4"><img src="../../../../../shots/attack_3/v001/keys/candidates/K04/v013/canvas/v001/astra_attack_3_K04_v013_1024x768.png" alt="004 蓄力全身图"><figcaption>004　蓄力</figcaption></figure>
+      <figure class="frame5"><img src="../../../../../shots/attack_3/v001/keys/candidates/K05/v001/canvas/v002/astra_attack_3_K05_v001_1024x768.png" alt="005 前送全身图"><figcaption>005　前送</figcaption></figure>
+      <figure class="frame6"><img src="../../../../../shots/attack_3/v001/keys/candidates/K06/v002/canvas/v001/astra_attack_3_K06_v002_1024x768.png" alt="006 伸臂全身图"><figcaption>006　伸臂</figcaption></figure>
+      <figure class="frame7"><img src="../../../../../shots/attack_3/v001/keys/candidates/K07/v012/canvas/v001/astra_attack_3_K07_v012_1024x768.png" alt="007 切入全身图"><figcaption>007　切入</figcaption></figure>
+    </div>
+  </div>
+  <aside>
+    <h2>固定机位逐帧看</h2>
+    <p>默认显示新版 006。点选图号后，可用方向键在相邻姿势间切换。</p>
+    <h3>检查动作衔接</h3>
+    <p>先看握拳向前移动的幅度，再看剑尖转向右上时与脸部的距离。</p>
+    <a href="points.csv">逐帧测量表</a>
+  </aside>
+</section>
+
+<section id="hand">
+  <div class="bar"><h2>握剑与翻腕</h2><a href="../../../../../shots/attack_3/v001/review/s02_pose_v003/grip.png">查看原尺寸</a></div>
+  <img src="../../../../../shots/attack_3/v001/review/s02_pose_v003/grip.png" alt="004 至 007 的握剑手对照，查看手掌由朝上转到手背朝外的过程">
+</section>
+
+<section id="blade">
+  <div class="bar"><h2>护手、剑柄与刃面</h2><a href="../../../../../shots/attack_3/v001/review/s02_pose_v003/weapon.png">查看原尺寸</a></div>
+  <img src="../../../../../shots/attack_3/v001/review/s02_pose_v003/weapon.png" alt="四帧整剑对照，查看月牙护手、蓝石和刃面的方向">
+  <nav><a href="steel.csv">武器测量表</a></nav>
+</section>
+
+<section id="original">
+  <h2>透明原画</h2>
+  <div class="files">
+    <aside>
+      <h3>005　v001　/　画布 v002</h3>
+      <nav><a href="../../../../../shots/attack_3/v001/keys/candidates/K05/v001/canvas/v002/astra_attack_3_K05_v001_2048x1536.png">2048 × 1536</a><a href="../../../../../shots/attack_3/v001/keys/candidates/K05/v001/canvas/v002/astra_attack_3_K05_v001_1024x768.png">1024 × 768</a></nav>
+    </aside>
+    <aside>
+      <h3>006　v002　/　画布 v001</h3>
+      <nav><a href="../../../../../shots/attack_3/v001/keys/candidates/K06/v002/canvas/v001/astra_attack_3_K06_v002_2048x1536.png">2048 × 1536</a><a href="../../../../../shots/attack_3/v001/keys/candidates/K06/v002/canvas/v001/astra_attack_3_K06_v002_1024x768.png">1024 × 768</a></nav>
+    </aside>
+  </div>
+  <nav><a href="CHECK.md">复核记录</a><a href="../../../../../shots/attack_3/v001/pick/attack_3_v006_key_selection.csv">选帧表 v006</a></nav>
+</section>
+</main>
+</body>
+</html>

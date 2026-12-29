@@ -1,0 +1,13 @@
+/build/
+/output/
+/.temp/
+/docs/review/trial/**/*.zip
+__pycache__/
+.env
+.env.local
+node_modules/
+/.playwright-cli/
+/src/**/obj/
+/src/**/bin/
+/tools/**/obj/
+/tools/**/bin/

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astra · S2 前送与翻腕 · v003</title>
+<style>
+:root{color-scheme:dark;--base:#10121c;--line:#37394c;--soft:#c0c1d3;--gold:#ffe1a7;--violet:#d6caff;--accent:#b8a3ee}
+*{box-sizing:border-box}body{background:var(--base);margin:0;color:#f9f8ff;font:15px/1.55 "Microsoft YaHei UI",system-ui,sans-serif}main{width:min(1440px,96vw);margin:0 auto;padding:20px 8px 30px}header,nav,.row,.bar,footer{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header{margin-bottom:16px;justify-content:space-between}h1,h2,p{margin:0}h1{font-size:22px;letter-spacing:.04em}h2{font-size:15px;color:var(--gold);font-weight:600;margin-bottom:12px}b{color:var(--gold)}.tag,output,small,.num{font:14px/1.6 Consolas,monospace;font-variant-numeric:tabular-nums}.tag{color:var(--violet);letter-spacing:1px}.grid{display:grid;grid-template-columns:minmax(0,1fr) 268px;gap:16px}.panel,aside{background:#1a1c2a;border:1px solid var(--line);border-radius:12px;overflow:hidden}aside{padding:18px}.row,nav,.bar{padding:11px 14px}nav{gap:6px}button,a{transition:.14s;color:inherit}a{color:var(--violet);text-underline-offset:4px;text-decoration-color:#726a90}a:hover{color:#fff}button{font:inherit;font-size:14px;cursor:pointer;background:#25283c;color:#ecedf7;padding:7px 13px;border:1px solid #3b3e51;border-radius:7px}button:hover{border-color:var(--accent);background:#353650}button[aria-pressed=true],#play{color:#15142a;background:var(--violet);border-color:var(--violet);font-weight:600}.stage{display:grid;place-items:center;height:clamp(310px,calc(100vh - 277px),820px);background:#38364b;position:relative;overflow:hidden}video{display:block;object-fit:contain;width:100%;height:100%;min-height:0;cursor:pointer;position:absolute;inset:0}.stage.wide{background:#11131f}.bar{padding-bottom:0}.bar input{min-width:100px;flex:1;accent-color:var(--accent);cursor:pointer}output{color:var(--gold);font-size:17px}.row{gap:6px}.push{margin-left:auto}p,.sub{color:var(--soft);font-size:14px}.sub{margin-left:6px}aside button{display:block;text-align:left;width:100%;padding:10px 12px;margin:7px 0;background:#242639}.num{color:var(--gold);display:inline-block;width:51px}hr{border:none;border-top:1px solid var(--line);margin:18px 0}.links{display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:14px}footer{justify-content:space-between;color:var(--soft);font-size:13px;padding:14px 2px}kbd{color:#f5ebff}#legend{min-height:3em;margin-bottom:6px}#play{min-width:82px}#speed{min-width:64px}#error{display:none;padding:14px;background:#502c42;color:white}
+@media(max-width:920px){.grid{grid-template-columns:1fr}main{padding:12px 0}.stage{height:clamp(250px,68vw,60vh)}aside{padding:15px}#points{display:grid;grid-template-columns:1fr 1fr;gap:5px}aside button{margin:0}.links{grid-template-columns:1fr 1fr 1fr}button{padding:6px 10px}.sub{display:none}nav,.row,.bar{padding-left:9px;padding-right:9px}#legend{min-height:0}h1{font-size:19px}.tag{font-size:12px}}
+</style>
+</head>
+<body>
+<main>
+<header><h1><b>ASTRA</b>　S2 · 前送与翻腕</h1><span class="tag">K04 → K07　/　v003　·　24 fps　·　72 帧</span></header>
+<div class="grid">
+<section class="panel">
+<nav aria-label="审片视图">
+<button data-mode="original" aria-pressed="true">全身</button>
+<button data-mode="detail" aria-pressed="false">翻腕特写</button>
+<button data-mode="compare" aria-pressed="false">原片对照</button>
+<button data-mode="join" aria-pressed="false">S1 接缝</button>
+<a class="push" id="current" href="../../../../../shots/attack_3/v001/review/s02_body_v002/original.mp4" target="_blank">打开视频 ↗</a>
+</nav>
+<div class="stage"><video id="film" preload="auto" playsinline muted loop autoplay aria-label="S2 动画预览" src="../../../../../shots/attack_3/v001/review/s02_body_v002/original.mp4"></video></div>
+<div id="error">视频无法加载。如使用审片包，请先完整解压，再打开 index.html。</div>
+<div class="bar"><output id="counter">S2 0000</output><input type="range" id="time" min="0" max="71" value="0" step="1" aria-label="帧号"><small id="stamp">0.00 s</small></div>
+<div class="row">
+<button id="play">播放</button><button id="prev" aria-label="上一帧">←</button><button id="next" aria-label="下一帧">→</button>
+<button id="speed">1×</button><button id="cycle" aria-pressed="true">循环</button>
+<span class="push sub">当前帧</span><a id="hi" target="_blank" href="#">2048</a><a id="lo" target="_blank" href="#">1024</a>
+</div>
+</section>
+<aside>
+<h2>观察重点</h2>
+<p id="legend">全身固定机位。观察前送时的翻腕、衣发跟随以及尾尖回摆。</p>
+<div id="points">
+<button data-go="0"><span class="num">0000</span>承接 S1 末帧</button>
+<button data-go="14"><span class="num">0014</span>掌心抬起</button>
+<button data-go="24"><span class="num">0024</span>剑柄前送</button>
+<button data-go="29"><span class="num">0029</span>前臂过脸</button>
+<button data-go="36"><span class="num">0036</span>剑尖留白</button>
+<button data-go="43"><span class="num">0043</span>剑身过竖直</button>
+<button data-go="52"><span class="num">0052</span>眨眼与回摆</button>
+<button data-go="71"><span class="num">0071</span>右上定势</button>
+</div>
+<hr><h2>逐帧核对</h2>
+<div class="links">
+<a data-img="contact" target="_blank">全身接触表</a><a data-img="grip" target="_blank">翻腕接触表</a>
+<a data-img="all1" target="_blank">0000 – 0023</a><a data-img="all2" target="_blank">0024 – 0047</a>
+<a data-img="all3" target="_blank">0048 – 0071</a><a data-img="scale" target="_blank">小尺寸检查</a>
+<a href="CHECK.md" target="_blank">检查记录</a><a href="checks.csv" download>逐帧量点</a>
+</div></aside>
+</div>
+<footer><span><kbd>空格</kbd> 播放或暂停　<kbd>← →</kbd> 逐帧　·　点击帧号定位后暂停</span><span>全身画布 2048 × 1536　·　导出 1024 × 768　·　透明 PNG</span></footer>
+</main>
+<script>
+const media='../../../../../shots/attack_3/v001/review/s02_body_v002/',art='../../../../../shots/attack_3/v001/paint/S2/v003/canvas/'
+const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s)),v=$('#film'),slider=$('#time')
+const legend={original:'全身固定机位。观察前送时的翻腕、衣发跟随以及尾尖回摆。',detail:'跟随握柄的放大画面。观察四指露出量、护手双月牙和剑尾短链。',compare:'左侧是原片中央裁幅，右侧是补绘。原片 0032～0045 的剑尖触及画幅上沿。',join:'从 S1 的 0048 开始。S1 的 0071 与 S2 的 0000 共用一次，随后进入 S2 的 0001。'}
+let mode='original',n=0,speed=1,wanted=null
+const offset=()=>mode==='join'?23:0
+const id=x=>String(x).padStart(4,'0')
+function setFrame(k){
+ n=Math.min(71+offset(),Math.max(0,k))
+ const j=n-offset(),early=j<0
+ slider.value=n
+ $('#counter').textContent=early?'S1 '+id(j+71):'S2 '+id(j)
+ $('#stamp').textContent=(n/24).toFixed(2)+' s'
+ for(const [sel,sz] of [['#hi','2048x1536'],['#lo','1024x768']]){
+  $(sel).hidden=early
+  $(sel).href=art+'astra_S2_src_'+id(Math.max(j,0))+'_v001_'+sz+'.png'
+ }
+ $('.push.sub').hidden=early
+}
+function seek(k){
+ v.pause()
+ setFrame(k)
+ if(v.readyState)v.currentTime=(n+.18)/24
+ else wanted={pos:n,resume:false}
+}
+function play(){
+ if(v.ended||n===71+offset())v.currentTime=0
+ v.play().catch(()=>{})
+}
+function toggle(){if(v.paused)play();else v.pause()}
+function sync(){
+ if(!v.paused&&!v.seeking&&!wanted)setFrame(Math.floor(v.currentTime*24+.00001))
+ requestAnimationFrame(sync)
+}
+v.addEventListener('loadedmetadata',()=>{
+ v.playbackRate=speed
+ if(wanted){
+  const {pos,resume}=wanted;wanted=null
+  setFrame(pos);v.currentTime=(pos+.18)/24
+  if(resume)play();else v.pause()
+ }
+})
+v.addEventListener('error',()=>$('#error').style.display='block')
+v.addEventListener('play',()=>$('#play').textContent='暂停')
+v.addEventListener('pause',()=>$('#play').textContent='播放')
+v.addEventListener('ended',()=>{if(!v.loop)setFrame(71+offset())})
+all('[data-mode]').forEach(b=>b.onclick=()=>{
+ if(b.dataset.mode===mode)return
+ const frame=Math.max(0,n-offset()),resume=!v.paused
+ v.pause();v.autoplay=false
+ mode=b.dataset.mode
+ all('[data-mode]').forEach(a=>a.setAttribute('aria-pressed',a===b))
+ $('.stage').classList.toggle('wide',mode==='compare')
+ $('#legend').textContent=legend[mode]
+ slider.max=71+offset()
+ const pos=mode==='join'?0:frame
+ wanted={pos,resume};setFrame(pos)
+ $('#error').style.display='none'
+ v.src=media+mode+'.mp4';$('#current').href=v.src;v.load()
+})
+all('[data-go]').forEach(b=>b.onclick=()=>seek(+b.dataset.go+offset()))
+all('[data-img]').forEach(a=>a.href=media+a.dataset.img+'.png')
+v.onclick=$('#play').onclick=toggle
+slider.oninput=()=>seek(+slider.value)
+$('#prev').onclick=()=>seek(n-1)
+$('#next').onclick=()=>seek(n+1)
+$('#speed').onclick=()=>{speed=speed===1 ? .5 : 1;v.playbackRate=speed;$('#speed').textContent=speed+'×'}
+$('#cycle').onclick=()=>{v.loop=!v.loop;$('#cycle').setAttribute('aria-pressed',v.loop)}
+document.addEventListener('keydown',event=>{
+ if(event.ctrlKey||event.metaKey||event.altKey)return
+ if(event.key==='ArrowRight'||event.key==='ArrowLeft'){event.preventDefault();seek(n+(event.key==='ArrowRight'?1:-1))}
+ if(event.code==='Space'){event.preventDefault();if(!event.repeat)toggle()}
+})
+setFrame(0);sync()
+</script>
+</body>
+</html>

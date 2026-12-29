@@ -1,0 +1,13 @@
+﻿id,path,width,height,sha256
+K04,shots/attack_3/v001/keys/candidates/K04/v011/canvas/v001/astra_attack_3_K04_v011_2048x1536.png,2048,1536,1c40b50d883ac4a49a372b8f7850ee9cb299a281286a863754661a484617a9ea
+K04small,shots/attack_3/v001/keys/candidates/K04/v011/canvas/v001/astra_attack_3_K04_v011_1024x768.png,1024,768,675571f185998589d24e3eb52fbcfa1f741486bd18b346e3303d5ccaaf97b0fe
+K07,shots/attack_3/v001/keys/candidates/K07/v012/canvas/v001/astra_attack_3_K07_v012_2048x1536.png,2048,1536,8409f491ab334eea35047424c41a9f6b29a0aeb1a673452b3e22fbb1aa4e0834
+K07small,shots/attack_3/v001/keys/candidates/K07/v012/canvas/v001/astra_attack_3_K07_v012_1024x768.png,1024,768,1c336f35556bd09ffbc34ae1284d0990bf5887d98e82db95ad6da1efd30eeef9
+K09,shots/attack_3/v001/keys/candidates/K09/v007/canvas/v001/astra_attack_3_K09_v007_2048x1536.png,2048,1536,a92a9cbcba6795e90ceee1b1b5c41abe8a7e94ae326404200123ed144ef27c3c
+K09small,shots/attack_3/v001/keys/candidates/K09/v007/canvas/v001/astra_attack_3_K09_v007_1024x768.png,1024,768,21f6ed592640c313354f1e7edd696726b9b0363d9f2921592d7a97b3ffacfa9b
+old7,shots/attack_3/v001/keys/candidates/K07/v011/canvas/v001/astra_attack_3_K07_v011_2048x1536.png,2048,1536,5da3708cb4065224079de21032e79b2c7647233396d3b6089222d70cd465b53e
+old7small,shots/attack_3/v001/keys/candidates/K07/v011/canvas/v001/astra_attack_3_K07_v011_1024x768.png,1024,768,301ebfcdc8ca38b2eb1a7ff3b8015a8ef8d65abe09d2ba14cc03f11065b1120f
+old9,shots/attack_3/v001/keys/candidates/K09/v005/canvas/v002/astra_attack_3_K09_v005_2048x1536.png,2048,1536,f4942d56733521ea9f216b39c3eacee22ffcdb8c379b5c444b7608891d561e6d
+grip,shots/attack_3/v001/keys/candidates/K07/v012/astra_attack_3_K07_v012_imagegen.png,1448,1086,59b9d13bb4ea08864549912ccf9fc9d5ebe380801761ed3c5c034073da695a42
+ref7,shots/attack_3/v001/paint/K07/v012/K07-v011-grip.png,960,720,83f4b047f138fb8855ee940853f86cb3773ace5507f93e852f27cf3b66888165
+ref9,shots/attack_3/v001/paint/K07/v012/K09-v007-grip.png,960,720,f7452542279f1c7c77a055706001041f4e75d90499da4273c405ffd988b0ce2b

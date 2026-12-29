@@ -1,0 +1,126 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astra　动作构图检查</title>
+<style>
+body{margin:0;background:#11141e;color:#eeeefa;font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif}main{max-width:1360px;margin:auto;padding:26px}
+header,nav,.label{display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between}
+h1,h2,p{margin:0}h1{font-size:26px}h2{font-size:20px;margin:20px 0 8px}
+p,small{color:#bac4da}small{font-size:13px}b{color:#eac289}a{color:#b6b6fe}
+button{background:#252a40;border:1px solid #454d65;font:inherit;color:inherit;padding:5px 15px;border-radius:8px;cursor:pointer}button[aria-pressed=true]{background:#9be0d6;color:#152230}input{accent-color:#9be0d6}
+#limits,#slashes{display:grid;gap:12px;grid-template-columns:repeat(4,1fr)}#slashes{grid-template-columns:repeat(3,1fr)}
+article,.detail{border-radius:10px;background:#1b2030;overflow:hidden;border:1px solid #383f56}
+.label,article p{padding:8px 12px}article p{font-size:13px}svg{display:block;width:100%;height:auto}
+.bad{color:#ffa58d}.good{color:#83dbc9}.detail{margin-top:20px;padding:16px;display:grid;grid-template-columns:1.4fr 1fr;gap:20px}
+select{font:inherit;background:#10141f;color:inherit;padding:6px 12px;border:1px solid #555e7b;border-radius:6px}
+.detail p{margin:12px 0}.detail nav{justify-content:flex-start}code{font-family:Consolas,monospace;color:#afdddc}
+@media(max-width:960px){#limits{grid-template-columns:repeat(2,1fr)}.detail{grid-template-columns:1fr}}
+@media(max-width:680px){#limits,#slashes{grid-template-columns:1fr}main{padding:14px}}
+</style>
+<main>
+<div id="sheet">
+<header><div><b>ASTRA　 /　03　　 LAYOUT　·　01</b><h1>剑尖、翼展与支撑点</h1></div>
+<nav><button id="flat" aria-pressed="true">按手册竖剑</button><button id="lower" aria-pressed="false">试降剑格</button></nav></header>
+<p>静态构图草图。金色为剑，青线为地面，虚框为 24 px 安全区。坐标使用 1024 × 768，外圈保留越界区域。</p>
+<h2>四种边界姿势</h2><div id="limits"></div>
+<h2>单手斜劈　<small>右手单持，左手远离剑柄</small></h2><div id="slashes"></div>
+</div>
+<div class="detail"><div id="big"></div><aside><nav><select aria-label="选择轮廓" id="sel"></select><label><input type="checkbox" id="overlay"> 叠加待机 A</label></nav>
+<h2 id="title"></h2><code id="values"></code><p id="note"></p>
+<p>下拉菜单可单独查看每张轮廓。构图采用同一把 275.37 px 的平面剑。手、肩和衣摆按姿势估画，剑尖坐标是设计目标，仍须用最终静稿复测。</p>
+<a href="index.html">返回静稿对照</a>　<a href="timing.csv">查看拍表</a></aside></div>
+</main>
+<script>
+// Each row carries head center/tilt, hips, anatomical right and left shoulder / elbow / hand, blade angle.
+const rows=[
+ ['重击','heavy_1 · K07',[448,201,0],[451,370],[410,251],[363,180],[465,122],[493,250],[524,175],[438,130],-16,'双手过顶，右手靠剑格，左手握后段。让剑尖偏向右上，避开垂直出框。'],
+ ['龙威','cast_3 · K12',[447,199,-3],[451,365],[409,257],[370,333],[357,287],[491,258],[528,327],[476,286],-90,'双脚升高 10 px。剑格与胸前蓝石同高时，直刃会出框。可试将剑格降到胸甲下缘，保持全剑等长。'],
+ ['横斩','attack_1 · K07',[481,215,4],[467,379],[470,276],[547,290],[625,285],[444,277],[369,304],[295,320],0,'横斩到最远端时，全长投影向右。此处只看最远距离，剑锋朝向镜头的过渡另审。'],
+ ['跪伏','die · K23',[487,426,48],[408,528],[423,446],[350,448],[340,372.63],[483,472],[544,497],[558,560],90,'剑尖撑地，近膝接地，另一腿前撑。头向前垂，不再对齐待机靴底。'],
+ ['蓄力','attack_3 · K04',[433,203,-6],[441,379],[393,265],[347,328],[326,251],[475,267],[530,323],[548,397],-148,'手停在右肩外侧，剑尖指向画面左上。左臂向后收，在远侧保持平衡。'],
+ ['命中','attack_3 · K07',[484,231,11],[469,390],[455,285],[533,316],[610,318],[441,285],[369,324],[302,363],-3,'第 10 拍开始，刃腹通过胸腰线，停两拍。后续补胯先转、刃后到的 K05 和 K06。'],
+ ['随挥','attack_3 · K09',[493,253,16],[474,405],[457,309],[515,371],[586,389],[443,308],[369,323],[294,333],52,'剑尖指向画面右下，留在膝外、不触地。回收由肘带腕，避免反向再砍。']
+];
+const get=id=>document.getElementById(id), mint='#84e2cf',silver='#e1dff7',indigo='#7774ad',shade='#9999c3',dark='#3f425e',gold='#ffd292';
+const path=(d,c,attr='')=>'<path d="'+d+'" fill="'+c+'" '+attr+'/>';
+const stroke=(d,c,w)=>path(d,'none','stroke="'+c+'" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round"');
+const dot=(p,r,c)=>'<circle cx="'+p[0]+'" cy="'+p[1]+'" r="'+r+'" fill="'+c+'"/>';
+const group=(x,y,a,body)=>'<g transform="translate('+x+' '+y+') rotate('+a+')">'+body+'</g>';
+function limb(a,b,c,w,color){
+ return stroke('M'+a+'L'+b,dark,w+4)+stroke('M'+a+'L'+b,color,w)+stroke('M'+b+'L'+c,dark,w)+stroke('M'+b+'L'+c,color,w-4)+dot(c,13,dark)
+}
+function wing(x,y,side,tip,high){
+ const w=Math.abs(tip[0]-x),h=tip[1]-y;
+ const pt=(u,v)=>[x+side*w*u,y+v].join(' ')+' ';
+ const joint=pt(.53,high);
+ return path('M'+pt(0,0)+'Q'+pt(.27,high+42)+joint+'Q'+pt(.86,high+10)+pt(1,h)+'Q'+pt(.83,h-84)+pt(.67,h-4)+'Q'+pt(.55,h-76)+pt(.31,h+18)+'Q'+pt(.24,50)+pt(0,91)+'Z',indigo)+
+ stroke('M'+pt(0,0)+'Q'+pt(.27,high+42)+joint+'Q'+pt(.86,high+10)+pt(1,h)+'M'+joint+'Q'+pt(.67,high+32)+pt(.67,h-4)+'M'+joint+'Q'+pt(.38,high+48)+pt(.31,h+18),shade,5)
+}
+function head(x,y,ang){
+ return group(x,y,ang,path('M-37 -8Q-39 -42 0 -40Q36 -39 40 -9L35 5L40 9L19 33L2 31L-26 19L-51 29Q-35 7 -37 -8Z',silver)+
+ path('M-18 -18C-76 -33 -31 -52 -59 -70C-18 -69 -52 -42 -2 -36Z M14 -36Q29 -52 20 -62Q37 -59 34 -24Z',silver)+
+ stroke('M-9 -38C-39 -68 21 -74 10 -42',silver,5)+path('M-14 10L-43 0L-14 4 M6 1L20 2L18 6Z M28 3L33 3L32 6Z',dark)+dot([33,-16],10,shade)+dot([33,-16],5,silver))
+}
+const boots=(x,y,side)=>group(x,y,0,path(side?'M-28 -47L-11 -47L-6 -19Q0 -9 14 -8L18 -2L10 0L-10 0L-26 -24L-27 -4L-34 -4L-35 -30Z':'M-10 -48L10 -48L14 -5Q0 5 -14 -5Z',dark));
+let lowered=false;
+function build(i){
+ const [title,id,[hx,hy,tilt],[x,y],rs,re,fist,ls,le,lh,angle,note]=rows[i];
+ const cast=i===1,kneel=i===3,lift=cast?10:0,fly=cast||i===0;
+ const f=[fist[0],fist[1]+(cast&&lowered?38:0)];
+ const axis=d=>[f[0]+d*Math.cos(angle*Math.PI/180),f[1]+d*Math.sin(angle*Math.PI/180)];
+ const g=axis(24),t=axis(299.37),m=axis(-51.6),left=i===0?axis(-28):lh;
+ const leftTip=cast?[86,263]:kneel?[265,550]:fly?[159,311]:[x-229,y+10];
+ const rightTip=cast?[805,258]:kneel?[593,555]:fly?[716,314]:[x+156,y+17];
+ const highest=cast?-142:fly?-121:kneel?-9:-48;
+ let body=wing(x-14,y-92,-1,leftTip,highest)+wing(x+10,y-92,1,rightTip,highest);
+ const tx=kneel?605:x+168,ty=kneel?634:y+143;
+ body+=path('M'+x+' '+(y+4)+' Q'+(tx+78)+' '+(ty-32)+' '+tx+' '+(ty+14)+' Q'+(tx-20)+' '+(ty+51)+' '+(tx-87)+' '+(kneel?668:627-lift)+' Q'+(tx+76)+' '+ty+' '+x+' '+(y+65)+'Z',shade);
+ const drop=kneel?662:625-lift,wind=i>=5?70:0;
+ body+=path('M'+(x-30)+' '+y+' Q'+(x-120)+' '+(y+136)+' '+(x-181-wind)+' '+(drop-52)+' L'+(x-119-wind)+' '+drop+' Q'+x+' '+(drop-56)+' '+(x+105)+' '+(drop-20)+' L'+(x+133)+' '+(drop-87)+' L'+(x+35)+' '+y+'Z',indigo);
+ const rKnee=kneel?[434,649]:[407+(y-375)*1.55,510+(y-375)*.4],lKnee=kneel?[560,516]:[490+(y-375),514+(y-375)*.4];
+ const ra=kneel?[314,650]:[380.5,626-lift],la=kneel?[553,623]:[491,624-lift];
+ for(const [hip,k,a] of [[[x-24,y],rKnee,ra],[[x+24,y],lKnee,la]]){
+  body+=stroke('M'+hip+'L'+k,shade,46)+stroke('M'+k+'L'+a,dark,34)+dot(k,8,silver)
+ }
+ body+=kneel?stroke('M312 650L281 665',dark,13)+boots(577,670.5,true):boots(380.5,673.5-lift,false)+boots(515,670.5-lift,true);
+ const mid=[(rs[0]+ls[0])/2,(rs[1]+ls[1])/2];
+ const hp=(a,b)=>[hx+a,hy+b].join(' ')+' ';
+ body+=path('M'+hp(-25,-29)+'Q'+hp(-47,23)+hp(-119,21)+' Q'+hp(-184,25)+hp(-118,62)+' Q'+hp(-201,69)+hp(-154,115)+' Q'+hp(-201,170)+hp(-120,188)+' Q'+hp(-144,158)+hp(-68,165)+' L'+hp(4,43)+'Z',shade);
+ body+=limb(ls,le,left,28,shade);
+ body+=stroke('M'+[hx,hy+15]+'L'+mid,silver,32)+stroke('M'+mid+'L'+[x,y-14],dark,62)+stroke('M'+mid+'L'+[mid[0]+(x-mid[0])*.33,mid[1]+30],silver,78);
+ body+=path('M'+(x-27)+' '+(y-36)+' L'+(x-145-wind)+' '+(drop-55)+' L'+(x-83-wind)+' '+(drop-99)+' L'+x+' '+y+' L'+(x+79)+' '+(drop-73)+' L'+(x+104)+' '+(drop-23)+' L'+(x+30)+' '+(y-36)+'Z',silver);
+ body+=stroke('M'+[x-33,y-39]+'h66',dark,11)+stroke('M'+[x,y-30]+'l-10 '+(kneel?99:141),indigo,22);
+ body+=group(...ls,0,path('M-26 10L-11 -19L-7 -9L13 -39L16 -14L38 -6L22 0L28 21Z',dark)+dot([5,-6],8,silver));
+ body+=head(hx,hy,tilt);
+ body+=limb(rs,re,f,29,silver)+dot(rs,23,silver)+dot(rs,5,indigo);
+ body+=group(...g,angle,path('M-5 -9H192L275.37 0L192 9H-5Z',gold)+path('M-5 0L275.37 0L192 9H-5Z','#d89c70')+
+ path('M-7 -40Q-12 -21 -5 -7V7Q-12 22 -7 40Q-1 32 14 34L5 9V-9L14 -34Q1 -32 -7 -40Z',gold)+stroke('M0 0H-75.6',gold,10)+dot([0,0],8,dark));
+ body+=dot(m,7,gold)+stroke('M'+m+'v31',gold,2)+dot([m[0],m[1]+31],4,gold)+dot(f,13,dark)+dot(f,6,mint)+dot(left,11,dark)+dot(left,5,silver);
+ const margin=Math.min(t[0],t[1],1024-t[0],768-t[1]);
+ let frame='<rect width="1024" height="768" fill="#282e43" stroke="#747e97" stroke-width="2"/><rect x="24" y="24" width="976" height="720" stroke="#778198" stroke-width="2" fill="none" stroke-dasharray="9 9"/>';
+ frame+=stroke('M0 672H1024',mint,2)+stroke('M448 661v22',mint,3);
+ const mark=dot(t,7,margin<24?'#ff7757':mint);
+ return {body,frame,mark,t,g,m,margin,title,id,note}
+}
+const coords=p=>'('+p.map(v=>v.toFixed(1)).join(', ')+')';
+function svg(d,big){
+ return '<svg viewBox="-16 -38 1056 822" xmlns="http://www.w3.org/2000/svg">'+d.frame+(big&&get('overlay').checked?'<image href="../../../../refs/masters/A/v004/canvas/v001/astra_idle_A_v004_1024x768.png" width="1024" height="768" opacity=".32"/>':'')+'<g class="pose">'+d.body+'</g>'+d.mark+'</svg>'
+}
+function focusPose(){
+ const d=build(+get('sel').value);
+ get('big').innerHTML=svg(d,true);
+ get('title').textContent=d.title+'　'+d.id;
+ get('values').textContent='G '+coords(d.g)+'　T '+coords(d.t);
+ get('note').textContent=d.note+' 剑尖至最近画布边缘 '+d.margin.toFixed(1)+' px。';
+}
+function refresh(){
+ get('limits').innerHTML='';get('slashes').innerHTML='';
+ rows.forEach((row,i)=>{
+  const d=build(i);
+  get(i<4?'limits':'slashes').insertAdjacentHTML('beforeend','<article><div class="label"><strong>'+d.title+'</strong><small>'+d.id+'</small></div>'+svg(d,false)+'<p class="'+(d.margin<24?'bad':'good')+'">剑尖 '+coords(d.t)+(d.margin<0?'　越界 '+(-d.margin).toFixed(1)+' px':i===1?'　试降 38 px':'')+'</p></article>');
+ });
+ get('flat').setAttribute('aria-pressed',!lowered);get('lower').setAttribute('aria-pressed',lowered);focusPose()
+}
+get('sel').innerHTML=rows.map((r,i)=>'<option value="'+i+'">'+r[0]+'　'+r[1]+'</option>').join('');
+get('sel').value=1;get('sel').onchange=focusPose;get('overlay').onchange=focusPose;
+get('flat').onclick=()=>{lowered=false;refresh()};get('lower').onclick=()=>{lowered=true;refresh()};refresh();
+</script></html>

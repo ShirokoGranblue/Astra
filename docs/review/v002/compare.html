@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astra · 待机 A 两版对照</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#151522;color:#faf7ff;font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif}
+main{max-width:1350px;margin:auto;padding:24px clamp(12px,3vw,46px)}
+small{letter-spacing:2px;color:#c7bbe9}
+h1{font-size:clamp(24px,2.5vw,32px);margin:0 0 12px}
+nav,header,section,div{display:flex;gap:8px;align-items:center}
+nav,header{justify-content:space-between;flex-wrap:wrap}
+section{align-items:stretch;gap:clamp(6px,1.4vw,20px);margin:14px 0}
+article{border:1px solid #46455e;border-radius:12px;overflow:hidden;flex:1;background:#222338;min-width:0}
+header{padding:12px 16px}
+b{font-weight:600;color:#ffd598}
+button{padding:5px 12px;font:inherit;background:#27263c;border-radius:6px;color:inherit;border:1px solid #57546d;cursor:pointer}
+button[aria-pressed=true]{background:#d2c7ff;color:#211c38;border-color:#d2c7ff}
+a{color:#d2c7ff;text-underline-offset:4px}
+svg{display:block;width:100%;aspect-ratio:4/3;background:var(--back,#34354b)}
+p{margin:0 0 10px;color:#cecce2}
+@media(max-width:600px){header{padding:8px;gap:4px;font-size:13px}button{padding:4px 10px}main{padding-top:14px}}
+</style>
+<main>
+<small>ASTRA　/　待机 A</small>
+<h1>表情与配色对照</h1>
+<nav>
+<div id="detail" role="group" aria-label="查看部位">
+<button data-box="636 6 336 252" aria-pressed="true">面部</button>
+<button data-box="0 0 1448 1086" aria-pressed="false">全身</button>
+<button data-box="460 171 616 462" aria-pressed="false">衣甲</button>
+<button data-box="447 390 304 228" aria-pressed="false">握剑</button>
+</div>
+<div id="back" role="group" aria-label="背景色">
+<button data-color="#34354b" aria-pressed="true">深底</button>
+<button data-color="#89898b" aria-pressed="false">灰底</button>
+<button data-color="#fff" aria-pressed="false">白底</button>
+</div>
+</nav>
+<section>
+<article>
+<header><b>v001 · 上一版</b><a href="../../../refs/masters/A/v001/astra_idle_A_v001_imagegen.png">原图 ↗</a></header>
+<svg viewBox="636 6 336 252" role="img" aria-label="待机 A v001"><image width="1448" height="1086" href="../../../refs/masters/A/v001/astra_idle_A_v001_imagegen.png"/></svg>
+</article>
+<article>
+<header><b>v002 · 本次调整</b><a href="../../../refs/masters/A/v002/astra_idle_A_v002_imagegen.png">原图 ↗</a></header>
+<svg viewBox="636 6 336 252" role="img" aria-label="待机 A v002"><image width="1448" height="1086" href="../../../refs/masters/A/v002/astra_idle_A_v002_imagegen.png"/></svg>
+</article>
+</section>
+<p>两张原图均为 1448 × 1086 透明 PNG，按相同区域展示。可切换到全身查看银发、裙摆和翼膜的色调，切到衣甲查看明暗分区。</p>
+<p>v002 保留紫瞳与淡紫翼膜，白裙偏象牙白，银甲暗面偏灰。表情与画风待确认，剑柄和落点待单独复核。</p>
+</main>
+<script>
+for (const btn of document.querySelectorAll('button')) {
+  btn.onclick = () => {
+    for (const other of btn.parentElement.children) other.setAttribute('aria-pressed',other===btn)
+    if (btn.dataset.box) {
+      for (const view of document.querySelectorAll('svg')) view.setAttribute('viewBox',btn.dataset.box)
+    } else {
+      document.documentElement.style.setProperty('--back',btn.dataset.color)
+    }
+  }
+}
+</script>
+</html>

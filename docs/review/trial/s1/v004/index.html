@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Astra · S1 提剑 · 0035 至 0039 静态对照</title>
+<style>
+:root{color-scheme:dark;--base:#101623;--line:#35445c;--text:#f2f6ff;--sub:#bdcce1;--mint:#9fe6d8;--gold:#ffda9e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--text);font:15px/1.5 "Microsoft YaHei UI",system-ui,sans-serif;--back:#293247;--ink:#f2f6ff}
+body[data-backdrop=light]{--back:#f6f5ef;--ink:#1e273b}
+body[data-backdrop=grid]{--back:conic-gradient(#aebacb 25%,#e0e6ee 0 50%,#aebacb 0 75%,#e0e6ee 0) 0 0/22px 22px;--ink:#11192c}
+main{width:min(95%,1640px);margin:auto;padding:22px 0 26px}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(22px,2.3vw,32px);line-height:1.3;letter-spacing:.02em}
+h2{font-size:18px}
+h3{font-size:16px}
+.mono,kbd{font-family:Consolas,"Courier New",monospace;font-variant-numeric:tabular-nums}
+.brand{color:var(--mint);font-size:13px;letter-spacing:.12em;font-weight:700;margin-bottom:5px}
+header,.row,.group,.tools,.focusTitle,.legend{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header,.row{justify-content:space-between}
+header{padding-bottom:17px;border-bottom:1px solid var(--line);gap:14px}
+.tools{gap:12px 26px}
+.group{gap:4px}
+.group>span{margin-right:5px}
+.sub,.group>span,footer{font-size:14px;color:var(--sub)}
+button,a{font:inherit;cursor:pointer}
+button{color:var(--text);background:#1b2538;padding:5px 12px;min-height:34px;border:1px solid #42516a;border-radius:6px}
+button:enabled:hover{border-color:var(--mint)}
+button[aria-pressed=true]{background:var(--mint);color:#12283a;border-color:var(--mint);font-weight:600}
+button:disabled{opacity:.42;cursor:default}
+button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+a{color:var(--mint);text-underline-offset:4px}
+a:hover{color:white}
+section{margin-top:16px}
+.legend{gap:0 15px}
+.strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:10px}
+.card{display:block;min-width:0;padding:0;border:2px solid transparent;background:#1b2538;text-align:left;border-radius:8px}
+.card[aria-pressed=true]{background:#1b3c43;color:var(--text);border-color:var(--mint);font-weight:400}
+.card .caption{display:flex;align-items:center;justify-content:space-between;gap:3px;padding:5px 10px}
+.number{font-size:18px;font-weight:700;letter-spacing:.035em}
+.card[aria-pressed=true] .number{color:var(--mint)}
+.status{font-size:13px;color:var(--sub)}
+.fresh{color:var(--gold)}
+.viewport{display:block;position:relative;overflow:hidden;background:var(--back);color:var(--ink);border-radius:6px}
+.card .viewport{border-radius:0 0 6px 6px}
+.viewport img{display:block;position:absolute;max-width:none;height:auto;user-select:none}
+.viewport.failed img{display:none}
+.viewport.failed::after{content:"未能载入图片";position:absolute;inset:0;display:grid;place-items:center;font-size:13px}
+.detail{border-top:1px solid var(--line);padding-top:14px;margin-top:20px}
+.focusTitle .number{font-size:21px;color:var(--mint)}
+.focusTitle .status{font-size:14px}
+.actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.actions a{margin-left:8px}
+.panes{display:grid;grid-template-columns:56fr 44fr;gap:16px;margin-top:10px}
+figure{min-width:0}
+figcaption.row{min-height:34px;margin-bottom:7px}
+.small button{font-size:14px;min-height:30px;padding:3px 10px}
+footer{border-top:1px solid var(--line);margin-top:18px;padding-top:14px}
+kbd{color:var(--text);border:1px solid #455575;padding:1px 5px;border-radius:4px}
+@media(max-width:980px){
+ main{width:96%}
+ .strip,.panes{gap:7px}
+ .tools{gap:9px 22px}
+ button{font-size:14px;padding:5px 9px}
+ .card .caption{padding:5px 6px}
+ .number{font-size:16px}
+ .sub,.group>span,footer,.status{font-size:13px}
+}
+@media(max-width:720px){
+ main{width:94%;padding-top:16px}
+ .strip{grid-template-columns:repeat(5,minmax(132px,1fr));overflow-x:auto;padding:4px;margin:6px -4px 0;scroll-padding:4px}
+ .panes{grid-template-columns:1fr;gap:12px}
+ .row{gap:6px 10px}
+ .actions a{font-size:14px}
+ .tools{gap:8px}
+ .detail{margin-top:12px}
+}
+</style>
+</head>
+<body data-backdrop="dark">
+<main>
+  <header>
+    <div>
+      <p class="brand mono">ASTRA　/　ATTACK 03　/　S1</p>
+      <h1>提剑 · 右手翻掌</h1>
+    </div>
+    <div class="tools">
+      <div role="group" class="group" aria-label="查看版本">
+        <span>版本</span>
+        <button type="button" data-layer="master" aria-pressed="true">精修母稿</button>
+        <button type="button" data-layer="game" aria-pressed="false">游戏版</button>
+        <button type="button" data-layer="source" aria-pressed="false">视频原帧</button>
+      </div>
+      <div role="group" class="group" aria-label="透明图底色">
+        <span>底色</span>
+        <button type="button" data-bg="dark" aria-pressed="true">深色</button>
+        <button type="button" data-bg="light" aria-pressed="false">浅色</button>
+        <button type="button" data-bg="grid" aria-pressed="false">棋盘格</button>
+      </div>
+    </div>
+  </header>
+  <section aria-labelledby="stripTitle">
+    <div class="row">
+      <h2 id="stripTitle">五帧对照</h2>
+      <p class="sub legend"><span id="summary"></span><span>点击一帧放大，或按 <kbd>←</kbd> <kbd>→</kbd> 切换</span></p>
+    </div>
+    <div class="strip" id="strip" role="group" aria-label="选择源帧"></div>
+  </section>
+  <section class="detail" aria-labelledby="detailTitle">
+    <div class="row">
+      <div class="focusTitle" aria-live="polite" aria-atomic="true">
+        <h2 id="detailTitle" class="number mono"></h2>
+        <span id="status" class="status"></span>
+        <span class="sub" id="time"></span>
+      </div>
+      <div class="actions">
+        <button type="button" id="prev" aria-keyshortcuts="ArrowLeft">← 上一帧</button>
+        <button type="button" id="next" aria-keyshortcuts="ArrowRight">下一帧 →</button>
+        <a id="open" target="_blank" rel="noopener">打开完整 PNG ↗</a>
+      </div>
+    </div>
+    <div class="panes">
+      <figure>
+        <figcaption class="row">
+          <h3>持剑手与护手</h3>
+          <div class="group small" role="group" aria-label="手部取景">
+            <button type="button" data-hand="arm" aria-pressed="true">手臂与吊坠</button>
+            <button type="button" data-hand="fist" aria-pressed="false">放大指节</button>
+          </div>
+        </figcaption>
+        <a class="viewport" id="hand" target="_blank" rel="noopener"><img alt=""></a>
+      </figure>
+      <figure>
+        <figcaption class="row">
+          <h3>姿势与轮廓</h3>
+          <div class="group small" role="group" aria-label="人物取景">
+            <button type="button" data-body="whole" aria-pressed="true">全身</button>
+            <button type="button" data-body="hair" aria-pressed="false">呆毛与角</button>
+          </div>
+        </figcaption>
+        <a class="viewport" id="body" target="_blank" rel="noopener"><img alt=""></a>
+      </figure>
+    </div>
+  </section>
+  <footer>各帧按相同脚点和比例取景。原视频保留灰底，精修稿收近肘腕，给剑尖留出空间。点击任一放大图可查看当前版本的完整 PNG。</footer>
+  <noscript>请启用 JavaScript 查看本地图片。</noscript>
+</main>
+<script>
+'use strict';
+const shot = '../../../../../shots/attack_3/v001/';
+const frames = ['0035','0036','0037','0038','0039'];
+const fresh = new Set(['0036','0038']);
+const artwork = (f, size) => shot + 'paint/S1/v002/canvas/astra_S1_src_' + f + '_v001_' + size + '.png';
+const ratio = 2048 / 1440;
+const layers = {
+  master:{ title:'精修母稿', note:'2048 × 1536 · 透明母稿', x:0, w:2048, url:f=>artwork(f,'2048x1536') },
+  game:{ title:'游戏版', note:'1024 × 768 · 透明游戏版', x:0, w:2048, url:f=>artwork(f,'1024x768') },
+  source:{ title:'视频原帧', note:'1920 × 1080 · 视频灰底原帧', x:-240*ratio, w:1920*ratio, url:f=>shot+'raw/s01_t01/src_'+f+'.png' }
+};
+// Viewports in the 2048 master coordinate system. Negative left margin keeps the source tip visible.
+const areas = {
+  strip:{ title:'翻掌', x:431, y:532, w:416, h:260 },
+  arm:{ title:'手臂与吊坠', x:393, y:512, w:476, h:280 },
+  fist:{ title:'指节与握柄', x:467, y:556, w:280, h:165 },
+  whole:{ title:'全身', x:-68, y:232, w:1500, h:1150 },
+  hair:{ title:'呆毛与角', x:742, y:248, w:287, h:220 }
+};
+const get = id => document.getElementById(id);
+const state = { layer:'master', hand:'arm', body:'whole', bg:'dark', index:1 };
+const strip = get('strip');
+const statusText = frame => fresh.has(frame) ? '新补' : '已认可';
+const cards = frames.map((frame,index) => {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'card';
+  button.dataset.frame = frame;
+  button.setAttribute('aria-label','查看 '+frame+' · '+statusText(frame));
+  const caption = document.createElement('span');
+  caption.className = 'caption';
+  const number = document.createElement('span');
+  number.className = 'mono number';
+  number.textContent = frame;
+  const status = document.createElement('span');
+  status.className = fresh.has(frame) ? 'status fresh' : 'status';
+  status.textContent = statusText(frame);
+  caption.append(number,status);
+  const crop = document.createElement('span');
+  crop.className = 'viewport';
+  crop.append(document.createElement('img'));
+  button.append(caption,crop);
+  button.addEventListener('click',()=>select(index));
+  strip.append(button);
+  return button;
+});
+for(const img of document.images){
+  img.addEventListener('error',()=>img.parentElement.classList.add('failed'));
+  img.addEventListener('load',()=>img.parentElement.classList.remove('failed'));
+}
+function display(view, area, frame){
+  const layer = layers[state.layer];
+  const img = view.querySelector('img');
+  const url = layer.url(frame);
+  view.style.aspectRatio = area.w+' / '+area.h;
+  if(view.tagName==='A'){
+    view.href = url;
+    view.title = '打开 '+frame+' '+layer.title+'完整图片';
+  }
+  img.alt = frame+' '+layer.title+' · '+area.title;
+  img.style.width = (100*layer.w/area.w)+'%';
+  img.style.left = (100*(layer.x-area.x)/area.w)+'%';
+  img.style.top = (-100*area.y/area.h)+'%';
+  if(img.getAttribute('src')!==url) img.src = url;
+}
+function refreshFocus(){
+  const frame = frames[state.index];
+  get('detailTitle').textContent = frame;
+  get('status').textContent = statusText(frame);
+  get('status').classList.toggle('fresh',fresh.has(frame));
+  get('time').textContent = '原片 '+(Number(frame)/24).toFixed(3)+' 秒';
+  get('prev').disabled = state.index===0;
+  get('next').disabled = state.index===frames.length-1;
+  get('open').href = layers[state.layer].url(frame);
+  for(const id of ['hand','body']) display(get(id),areas[state[id]],frame);
+  cards.forEach((button,i)=>button.setAttribute('aria-pressed',String(state.index===i)));
+}
+function select(index){
+  state.index = Math.max(0,Math.min(frames.length-1,index));
+  refreshFocus();
+  const card = cards[state.index];
+  const dx = card.getBoundingClientRect().left-strip.getBoundingClientRect().left;
+  if(dx<0) strip.scrollLeft+=dx;
+  else if(dx+card.offsetWidth>strip.clientWidth) strip.scrollLeft+=dx+card.offsetWidth-strip.clientWidth;
+}
+function refreshLayer(){
+  const source = state.layer==='source';
+  get('summary').textContent = layers[state.layer].note;
+  for(const button of document.querySelectorAll('[data-bg]')) button.disabled=source;
+  cards.forEach((card,i)=>display(card.querySelector('.viewport'),areas.strip,frames[i]));
+  refreshFocus();
+}
+for(const key of ['layer','hand','body','bg']){
+  const choices = document.querySelectorAll('button[data-'+key+']');
+  for(const button of choices) button.addEventListener('click',()=>{
+    state[key]=button.dataset[key];
+    for(const item of choices) item.setAttribute('aria-pressed',String(item===button));
+    if(key==='bg') document.body.dataset.backdrop=state.bg;
+    else if(key==='layer') refreshLayer();
+    else refreshFocus();
+  });
+}
+get('prev').addEventListener('click',()=>select(state.index-1));
+get('next').addEventListener('click',()=>select(state.index+1));
+document.addEventListener('keydown',event=>{
+  if(event.defaultPrevented||event.ctrlKey||event.metaKey||event.altKey) return;
+  if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) return;
+  event.preventDefault();
+  if(event.repeat) return;
+  const index = event.key==='Home' ? 0 : event.key==='End' ? frames.length-1 :
+    state.index + (event.key==='ArrowLeft' ? -1 : 1);
+  select(index);
+  if(cards.includes(document.activeElement)) cards[state.index].focus({preventScroll:true});
+});
+refreshLayer();
+</script>
+</body>
+</html>

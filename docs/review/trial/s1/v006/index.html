@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Astra · S1 提剑 · 0000 至 0071 逐帧审查</title>
+<style>
+:root{color-scheme:dark;--base:#101623;--line:#35445c;--text:#f2f6ff;--sub:#bdcce1;--mint:#9fe6d8;--gold:#ffda9e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--text);font:15px/1.5 "Microsoft YaHei UI",system-ui,sans-serif;--back:#293247;--ink:#f2f6ff}
+body[data-backdrop=light]{--back:#f6f5ef;--ink:#1e273b}
+body[data-backdrop=grid]{--back:conic-gradient(#aebacb 25%,#e0e6ee 0 50%,#aebacb 0 75%,#e0e6ee 0) 0 0/22px 22px;--ink:#11192c}
+main{width:min(95%,1640px);margin:auto;padding:16px 0 26px}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(22px,2.3vw,32px);line-height:1.3;letter-spacing:.02em}
+h2{font-size:18px}
+h3{font-size:16px}
+.mono,kbd{font-family:Consolas,"Courier New",monospace;font-variant-numeric:tabular-nums}
+.brand{color:var(--mint);font-size:13px;letter-spacing:.12em;font-weight:700;margin-bottom:5px}
+header,.row,.group,.tools,.focusTitle,.legend{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header,.row{justify-content:space-between}
+header{padding-bottom:13px;border-bottom:1px solid var(--line);gap:14px}
+.tools{gap:12px 26px}
+.group{gap:4px}
+.group>span{margin-right:5px}
+.sub,.group>span,footer{font-size:14px;color:var(--sub)}
+button,a{font:inherit;cursor:pointer}
+button{color:var(--text);background:#1b2538;padding:5px 12px;min-height:34px;border:1px solid #42516a;border-radius:6px}
+button:enabled:hover{border-color:var(--mint)}
+button[aria-pressed=true]{background:var(--mint);color:#12283a;border-color:var(--mint);font-weight:600}
+button:disabled{opacity:.42;cursor:default}
+button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+a{color:var(--mint);text-underline-offset:4px}
+a:hover{color:white}
+section{margin-top:13px}
+nav{margin-top:13px}
+.jumps{display:flex;flex-wrap:wrap;gap:6px}
+.jumps button{font-size:13px;padding:3px 9px;min-height:28px;line-height:1.4}
+.jumps .mono{color:var(--mint);margin-left:6px;font-size:13px}
+.jumps [aria-current]{border-color:var(--mint);background:#1b3c43}
+.ruler,.jump{display:flex;align-items:center;gap:10px}
+.ruler{margin-top:10px}
+.ruler .mono{color:var(--sub);font-size:14px}
+#scrub{flex:1;min-width:0;height:22px;accent-color:var(--mint);cursor:pointer;margin:0}
+.jump{gap:4px}
+.jump label{font-size:14px;color:var(--sub);margin:0 4px 0 10px}
+.jump input{width:67px;padding:4px 8px;background:#172134;border:1px solid #465777;border-radius:6px;font:16px/20px Consolas,monospace;letter-spacing:.09em;text-align:center;color:var(--text)}
+.jump button{min-height:30px;padding:3px 11px;font-size:14px}
+input:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+#sectionName{color:var(--mint)}
+@media(max-width:660px){
+ .jumps{flex-wrap:nowrap;overflow-x:auto;padding:4px;white-space:nowrap}
+ .jump label,.ruler>span{display:none}
+ .jump input{width:60px}
+}
+.legend{gap:0 15px}
+.strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:9px;margin-top:10px}
+.card{display:block;min-width:0;padding:0;border:2px solid transparent;background:#1b2538;text-align:left;border-radius:8px}
+.card[aria-pressed=true]{background:#1b3c43;color:var(--text);border-color:var(--mint);font-weight:400}
+.card .caption{display:flex;align-items:center;justify-content:space-between;gap:3px;padding:5px 10px}
+.number{font-size:18px;font-weight:700;letter-spacing:.035em}
+.card[aria-pressed=true] .number{color:var(--mint)}
+.status{font-size:13px;color:var(--sub)}
+.fresh{color:var(--gold)}
+.viewport{display:block;position:relative;overflow:hidden;background:var(--back);color:var(--ink);border-radius:6px}
+.card .viewport{border-radius:0 0 6px 6px}
+.viewport img{display:block;position:absolute;max-width:none;height:auto;user-select:none}
+.viewport.failed img{display:none}
+.viewport.failed::after{content:"未能载入图片";position:absolute;inset:0;display:grid;place-items:center;font-size:13px}
+.detail{border-top:1px solid var(--line);padding-top:11px;margin-top:15px}
+.focusTitle .number{font-size:21px;color:var(--mint)}
+.focusTitle .status{font-size:14px}
+.actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.actions a{margin-left:8px}
+.panes{display:grid;grid-template-columns:56fr 44fr;gap:16px;margin-top:10px}
+figure{min-width:0}
+figcaption.row{min-height:34px;margin-bottom:7px}
+.small button{font-size:14px;min-height:30px;padding:3px 10px}
+footer{border-top:1px solid var(--line);margin-top:18px;padding-top:14px}
+kbd{color:var(--text);border:1px solid #455575;padding:1px 5px;border-radius:4px}
+@media(min-width:1000px){
+ .panes:has(button[data-hand="fist"][aria-pressed="true"]){grid-template-columns:45fr 55fr}
+ .panes:has(button[data-hand="drop"][aria-pressed="true"]){grid-template-columns:48fr 52fr}
+}
+@media(max-width:980px){
+ main{width:96%}
+ .strip,.panes{gap:7px}
+ .tools{gap:9px 22px}
+ button{font-size:14px;padding:5px 9px}
+ .card .caption{padding:5px 6px}
+ .number{font-size:16px}
+ .sub,.group>span,footer,.status{font-size:13px}
+}
+@media(max-width:890px){
+ .strip{grid-template-columns:repeat(7,minmax(128px,1fr));overflow-x:auto;padding:4px;margin:6px -4px 0;scroll-padding:4px}
+}
+@media(max-width:720px){
+ main{width:94%;padding-top:16px}
+ .panes{grid-template-columns:1fr;gap:12px}
+ .row{gap:6px 10px}
+ .actions a{font-size:14px}
+ .tools{gap:8px}
+ .detail{margin-top:12px}
+}
+</style>
+</head>
+<body data-backdrop="dark">
+<main>
+  <header>
+    <div>
+      <p class="brand mono">ASTRA　/　ATTACK 03　/　S1</p>
+      <h1>提剑 · 72 帧静态审查</h1>
+    </div>
+    <div class="tools">
+      <div role="group" class="group" aria-label="查看版本">
+        <span>版本</span>
+        <button type="button" data-layer="master" aria-pressed="true">精修母稿</button>
+        <button type="button" data-layer="game" aria-pressed="false">游戏版</button>
+        <button type="button" data-layer="source" aria-pressed="false">视频原帧</button>
+      </div>
+      <div role="group" class="group" aria-label="透明图底色">
+        <span>底色</span>
+        <button type="button" data-bg="dark" aria-pressed="true">深色</button>
+        <button type="button" data-bg="light" aria-pressed="false">浅色</button>
+        <button type="button" data-bg="grid" aria-pressed="false">棋盘格</button>
+      </div>
+    </div>
+  </header>
+  <nav aria-label="帧号与动作段落">
+    <div class="jumps" id="jumps"></div>
+    <div class="ruler">
+      <span class="mono">0000</span>
+      <input id="scrub" type="range" min="0" max="71" step="1" value="33" aria-label="选择源帧">
+      <span class="mono">0071</span>
+      <form id="jump" class="jump">
+        <label for="frameInput">帧号</label>
+        <input id="frameInput" class="mono" type="text" inputmode="numeric" autocomplete="off" aria-label="输入帧号" maxlength="4" required pattern="[0-9]{1,4}" value="0033" title="输入 0000 至 0071 的帧号">
+        <button type="submit">跳转</button>
+      </form>
+    </div>
+  </nav>
+  <section aria-labelledby="stripTitle">
+    <div class="row">
+      <div class="group small" role="group" aria-label="相邻帧对照区域">
+        <h2 id="stripTitle" style="margin-right:10px">相邻帧</h2>
+        <button type="button" data-strip="strip" aria-pressed="true">腕指</button>
+        <button type="button" data-strip="eyes" aria-pressed="false">眼睑</button>
+        <button type="button" data-strip="drop" aria-pressed="false">蓝坠</button>
+        <button type="button" data-strip="hair" aria-pressed="false">呆毛与角</button>
+        <button type="button" data-strip="whole" aria-pressed="false">全身</button>
+      </div>
+      <p class="sub legend"><span id="summary"></span><span>点击一帧放大，或按 <kbd>←</kbd> <kbd>→</kbd> 切换</span></p>
+    </div>
+    <div class="strip" id="strip" role="group" aria-label="选择源帧"></div>
+  </section>
+  <section class="detail" aria-labelledby="detailTitle">
+    <div class="row">
+      <div class="focusTitle" aria-live="polite" aria-atomic="true">
+        <h2 id="detailTitle" class="number mono"></h2>
+        <span id="status" class="status"></span>
+        <span id="sectionName"></span>
+        <span class="sub" id="time"></span>
+      </div>
+      <div class="actions">
+        <button type="button" id="prev" aria-keyshortcuts="ArrowLeft">← 上一帧</button>
+        <button type="button" id="next" aria-keyshortcuts="ArrowRight">下一帧 →</button>
+        <a id="open" target="_blank" rel="noopener">打开完整 PNG ↗</a>
+      </div>
+    </div>
+    <div class="panes">
+      <figure>
+        <figcaption class="row">
+          <h3>手腕与握柄</h3>
+          <div class="group small" role="group" aria-label="手部取景">
+            <button type="button" data-hand="arm" aria-pressed="true">手臂与吊坠</button>
+            <button type="button" data-hand="fist" aria-pressed="false">放大指节</button>
+            <button type="button" data-hand="drop" aria-pressed="false">蓝坠</button>
+          </div>
+        </figcaption>
+        <a class="viewport" id="hand" target="_blank" rel="noopener"><img alt=""></a>
+      </figure>
+      <figure>
+        <figcaption class="row">
+          <h3>姿势与轮廓</h3>
+          <div class="group small" role="group" aria-label="人物取景">
+            <button type="button" data-body="whole" aria-pressed="true">全身</button>
+            <button type="button" data-body="eyes" aria-pressed="false">眼睑</button>
+            <button type="button" data-body="hair" aria-pressed="false">呆毛与角</button>
+          </div>
+        </figcaption>
+        <a class="viewport" id="body" target="_blank" rel="noopener"><img alt=""></a>
+      </figure>
+    </div>
+  </section>
+  <footer>首尾对照 A 与 K04 补绘，0034～0040 已认可。手部局部随握剑位置取景，全身视图固定脚点并保留完整剑尖。点击大图可打开 PNG。按 Home 或 End 直达首尾，Page Up 和 Page Down 可切换段落。</footer>
+  <noscript>请启用 JavaScript 查看本地图片。</noscript>
+</main>
+<script>
+'use strict';
+const shot = '../../../../../shots/attack_3/v001/';
+const frames = Array.from({length:72},(_,i)=>String(i).padStart(4,'0'));
+const segments = [[0,'待机'],[12,'提腕'],[24,'前伸'],[32,'眨眼'],[37,'翻掌'],[43,'再眨眼'],[48,'上提'],[58,'定势'],[71,'终点']];
+const artwork = (f, size) => shot + 'paint/S1/v004/canvas/astra_S1_src_' + f + '_v001_' + size + '.png';
+const ratio = 2048 / 1440;
+const layers = {
+  master:{ title:'精修母稿', note:'2048 × 1536 · 透明母稿', x:0, w:2048, url:f=>artwork(f,'2048x1536') },
+  game:{ title:'游戏版', note:'1024 × 768 · 透明游戏版', x:0, w:2048, url:f=>artwork(f,'1024x768') },
+  source:{ title:'视频原帧', note:'1920 × 1080 · 视频灰底原帧', x:-240*ratio, w:1920*ratio, url:f=>shot+'raw/s01_t01/src_'+f+'.png' }
+};
+
+// All crops share master units. Source coordinates are estimated from the measured tip and blade angle.
+const sourceG = [
+  [648,849,-45.16], [648,849,-45.17], [648,849,-45.19], [648,848,-45.2], [649,849,-45.1], [648,850,-44.96], [648,850,-44.97], [647,850,-44.97],
+  [647,851,-44.72], [647,850,-44.76], [646,851,-44.69], [648,850,-44.57], [647,849,-44.34], [645,849,-43.89], [642,847,-43.48], [641,848,-42.75],
+  [636,843,-42.29], [633,845,-41.38], [628,842,-40.15], [623,839,-38.87], [617,832,-37.54], [612,831,-35.52], [601,826,-33.92], [593,817,-32.2],
+  [586,806,-29.95], [578,802,-27.28], [570,790,-24.92], [563,782,-21.84], [555,772,-19.14], [549,760,-16.21], [540,748,-13.32], [535,736,-10.36],
+  [530,716,-7.81], [525,709,-4.19], [519,692,-1.58], [518,677,1.24], [516,650,2.98], [513,640,5.54], [515,628,7.58], [516,613,8.64],
+  [522,595,9.25], [525,587,10.29], [528,572,10.77], [534,563,11.77], [537,554,13.77], [541,547,15.42], [545,542,17.5], [546,539,19.76],
+  [552,530,20.83], [557,527,22.34], [561,517,23.12], [565,518,24.68], [568,514,25.59], [570,509,26.52], [572,507,27.26], [577,510,28.14],
+  [576,507,28.73], [579,504,29.02], [580,505,29.44], [580,505,29.56], [582,503,29.61], [581,501,29.65], [583,503,29.66], [583,503,29.66],
+  [582,504,29.74], [583,504,29.73], [583,503,29.68], [583,503,29.71], [583,505,29.7], [582,505,29.75], [582,504,29.76], [582,506,29.79]
+];
+const masterG = [
+  [650,850], [650,850], [650,851], [650,851], [650,851], [650,851], [650,851], [650,851],
+  [649,851], [649,851], [648,850], [647,850], [646,849], [645,848], [643,847], [640,846],
+  [637,844], [634,842], [630,839], [625,836], [621,832], [617,827], [614,821], [611,815],
+  [608,807], [607,800], [606,791], [606,782], [606,772], [608,761], [611,749], [613,735],
+  [614,722], [613,708], [610,693], [606,677], [603,661], [601,644], [600,628], [600,613],
+  [603,599], [605,586], [606,574], [604,562], [602,553], [599,545], [597,538], [594,533],
+  [591,528], [588,523], [586,519], [584,515], [582,512], [581,510], [581,508], [580,506],
+  [580,505], [580,504], [580,503], [580,503], [580,502], [580,502], [580,502], [580,502],
+  [580,503], [581,503], [580,503], [580,503], [580,503], [580,503], [580,503], [580,503]
+];
+function viewport(mode, index){
+  const [x,y] = state.layer==='source' ? sourceG[index] : masterG[index];
+  const angle = sourceG[index][2] * Math.PI/180;
+  const yTop = y - Math.min(220,Math.max(96,100+(y-500)*0.5));
+  const areas = {
+    strip:{ title:'翻掌', x:x-154, y:yTop, w:454, h:320 },
+    arm:{ title:'手臂与吊坠', x:x-203, y:yTop, w:540, h:320 },
+    fist:{ title:'握柄与指节', x:x-105, y:yTop, w:342, h:320 },
+    drop:{ title:'蓝坠与挂点', x:x+153*Math.cos(angle)-150, y:y+153*Math.sin(angle)-82, w:300, h:245 },
+    eyes:{ title:'眼睑与视线', x:839, y:365, w:157, h:120 },
+    whole:{ title:'全身', x:-76, y:152, w:1620, h:1242 },
+    hair:{ title:'呆毛与角', x:742, y:248, w:287, h:220 }
+  };
+  return areas[mode];
+}
+const get = id => document.getElementById(id);
+const state = { layer:'master', hand:'arm', body:'whole', strip:'strip', bg:'dark', index:33 };
+const strip = get('strip');
+const statusText = index => {
+  if(state.layer==='source') return '原帧';
+  if(index===0) return '首帧';
+  if(index===71) return '尾帧';
+  return index>=34&&index<=40 ? '已认可' : '新补';
+};
+const jumps = segments.map(([index,title])=>{
+  const btn = document.createElement('button');
+  btn.type='button';
+  btn.dataset.jump=frames[index];
+  const num = document.createElement('span');
+  num.className='mono';
+  num.textContent=frames[index];
+  btn.textContent=title;
+  btn.append(num);
+  btn.addEventListener('click',()=>select(index));
+  get('jumps').append(btn);
+  return btn;
+});
+// Only the current seven frames and the two large inspection windows need image elements.
+const cards = Array.from({length:7},()=>{
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'card';
+  const caption = document.createElement('span');
+  caption.className = 'caption';
+  const number = document.createElement('span');
+  number.className = 'mono number';
+  const status = document.createElement('span');
+  status.className = 'status';
+  caption.append(number,status);
+  const crop = document.createElement('span');
+  crop.className = 'viewport';
+  crop.append(document.createElement('img'));
+  button.append(caption,crop);
+  button.addEventListener('click',()=>select(Number(button.dataset.frame)));
+  strip.append(button);
+  return button;
+});
+for(const img of document.images){
+  img.addEventListener('error',()=>img.parentElement.classList.add('failed'));
+  img.addEventListener('load',()=>img.parentElement.classList.remove('failed'));
+}
+function display(view, area, frame){
+  const layer = layers[state.layer];
+  const img = view.querySelector('img');
+  const url = layer.url(frame);
+  view.style.aspectRatio = area.w+' / '+area.h;
+  if(view.tagName==='A'){
+    view.href = url;
+    view.title = '打开 '+frame+' '+layer.title+'完整图片';
+  }
+  img.alt = frame+' '+layer.title+' · '+area.title;
+  img.style.width = (100*layer.w/area.w)+'%';
+  img.style.left = (100*(layer.x-area.x)/area.w)+'%';
+  img.style.top = (-100*area.y/area.h)+'%';
+  if(img.getAttribute('src')!==url) img.src = url;
+}
+
+const scrub = get('scrub'), field = get('frameInput');
+function segmentIndex(){
+  return segments.findLastIndex(segment=>state.index>=segment[0]);
+}
+function refreshFocus(){
+  const frame = frames[state.index];
+  const label = statusText(state.index);
+  const section = segmentIndex();
+  get('detailTitle').textContent = frame;
+  get('status').textContent = label;
+  get('status').classList.toggle('fresh',label==='新补');
+  get('time').textContent = '原片 '+(state.index/24).toFixed(3)+' 秒';
+  get('sectionName').textContent=segments[section][1];
+  get('prev').disabled = state.index===0;
+  get('next').disabled = state.index===frames.length-1;
+  get('open').href = layers[state.layer].url(frame);
+  for(const id of ['hand','body']) display(get(id),viewport(state[id],state.index),frame);
+  jumps.forEach((button,i)=>{
+    if(section===i) button.setAttribute('aria-current','true');
+    else button.removeAttribute('aria-current');
+  });
+  field.value=frame;
+  field.setCustomValidity('');
+  scrub.value=String(state.index);
+  scrub.setAttribute('aria-valuetext','源帧 '+frame+'，'+segments[section][1]);
+}
+function refreshLayer(){
+  get('summary').textContent = layers[state.layer].note;
+  for(const button of document.querySelectorAll('[data-bg]')) button.disabled=state.layer==='source';
+  const start = Math.min(frames.length-cards.length,Math.max(0,state.index-3));
+  cards.forEach((card,i)=>{
+    const index = start+i, frame = frames[index], label = statusText(index);
+    card.dataset.frame = frame;
+    card.querySelector('.number').textContent = frame;
+    const status = card.querySelector('.status');
+    status.textContent = label;
+    status.classList.toggle('fresh',label==='新补');
+    card.setAttribute('aria-label','查看 '+frame+' · '+label);
+    card.setAttribute('aria-pressed',String(index===state.index));
+    display(card.querySelector('.viewport'),viewport(state.strip,index),frame);
+  });
+  refreshFocus();
+}
+function select(index){
+  if(!Number.isInteger(index)) return;
+  const fromStrip=cards.includes(document.activeElement);
+  state.index = Math.max(0,Math.min(frames.length-1,index));
+  refreshLayer();
+  const card = cards.find(c=>c.dataset.frame===frames[state.index]);
+  const dx = card.getBoundingClientRect().left-strip.getBoundingClientRect().left;
+  if(dx<0) strip.scrollLeft+=dx;
+  else if(dx+card.offsetWidth>strip.clientWidth) strip.scrollLeft+=dx+card.offsetWidth-strip.clientWidth;
+  if(fromStrip) card.focus({preventScroll:true});
+}
+for(const key of ['layer','strip','hand','body','bg']){
+  const choices = document.querySelectorAll('button[data-'+key+']');
+  for(const button of choices) button.addEventListener('click',()=>{
+    state[key]=button.dataset[key];
+    for(const item of choices) item.setAttribute('aria-pressed',String(item===button));
+    if(key==='bg') document.body.dataset.backdrop=state.bg;
+    else if(key==='layer'||key==='strip') refreshLayer();
+    else refreshFocus();
+  });
+}
+get('prev').addEventListener('click',()=>select(state.index-1));
+get('next').addEventListener('click',()=>select(state.index+1));
+
+field.addEventListener('input',()=>field.setCustomValidity(''));
+field.addEventListener('focus',()=>field.select());
+get('jump').addEventListener('submit',event=>{
+  event.preventDefault();
+  const next = Number(field.value);
+  if(!/^[0-9]{1,4}$/.test(field.value)||next>=frames.length){
+    field.setCustomValidity('请输入 0000 到 0071 之间的帧号。');
+    field.reportValidity();
+    return;
+  }
+  select(next);
+  field.blur();
+});
+scrub.addEventListener('input',()=>select(Number(scrub.value)));
+document.addEventListener('keydown',event=>{
+  if(event.defaultPrevented||event.ctrlKey||event.metaKey||event.altKey||event.target===field) return;
+  const section=segmentIndex();
+  const keys = {
+    Home:0,End:frames.length-1,
+    ArrowLeft:state.index-1,ArrowRight:state.index+1,
+    PageUp:segments[Math.max(0,section-1)][0],
+    PageDown:segments[Math.min(segments.length-1,section+1)][0]
+  };
+  if(!Object.hasOwn(keys,event.key)) return;
+  event.preventDefault();
+  if(!event.repeat)select(keys[event.key]);
+});
+select(state.index);
+</script>
+</body>
+</html>

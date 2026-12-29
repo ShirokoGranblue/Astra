@@ -1,0 +1,658 @@
+{
+  "source": {
+    "file": "refs/masters/A/v004/astra_idle_A_v004.png",
+    "sha256": "2f1bece538b06f6e8d3cdc70e2cddb2253c721e23693d852edd5e01c3356f5ca",
+    "size": [
+      1254,
+      1254
+    ],
+    "scale": 1,
+    "P": [
+      776.75,
+      1241.5
+    ],
+    "points": {
+      "P": [
+        776.75,
+        1241.5
+      ],
+      "R": [
+        619.0,
+        1245.5
+      ],
+      "L": [
+        934.5,
+        1237.5
+      ],
+      "heel_L": [
+        862.0,
+        1230.5
+      ],
+      "toe_L": [
+        973.5,
+        1225.5
+      ],
+      "crown": [
+        766.5,
+        73.5
+      ],
+      "chin": [
+        807.5,
+        230.5
+      ],
+      "horn_R": [
+        659.5,
+        7.5
+      ],
+      "wing_R": [
+        252.5,
+        605.5
+      ],
+      "wing_L": [
+        1105.5,
+        583.5
+      ],
+      "tail_tip": [
+        978.5,
+        1147.5
+      ],
+      "tail_edge": [
+        1223.5,
+        903.5
+      ],
+      "fist_R": [
+        531.5,
+        626.5
+      ],
+      "hand_L": [
+        1010.5,
+        625.5
+      ],
+      "G": [
+        490.2,
+        665.5
+      ],
+      "T": [
+        33.5,
+        1118.5
+      ],
+      "M": [
+        617.0,
+        542.7
+      ],
+      "star": [
+        623.5,
+        606.5
+      ],
+      "gem": [
+        623.5,
+        635.5
+      ]
+    },
+    "contacts": {
+      "R": {
+        "row": 1245,
+        "span": [
+          614,
+          623
+        ],
+        "center": [
+          619.0,
+          1245.5
+        ]
+      },
+      "L": {
+        "row": 1237,
+        "span": [
+          912,
+          956
+        ],
+        "center": [
+          934.5,
+          1237.5
+        ]
+      },
+      "heel_L": {
+        "row": 1230,
+        "span": [
+          860,
+          863
+        ],
+        "center": [
+          862.0,
+          1230.5
+        ]
+      }
+    },
+    "measured_mid": [
+      776.75,
+      1241.5
+    ],
+    "alpha": {
+      "1": {
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "components": 3501,
+        "isolated": 61861,
+        "max_isolated": 2
+      },
+      "8": {
+        "margins": [
+          32,
+          3,
+          30,
+          8
+        ],
+        "components": 77,
+        "isolated": 117,
+        "max_isolated": 15
+      },
+      "16": {
+        "margins": [
+          32,
+          4,
+          30,
+          8
+        ],
+        "components": 2,
+        "isolated": 1,
+        "max_isolated": 20
+      },
+      "32": {
+        "margins": [
+          33,
+          5,
+          30,
+          8
+        ],
+        "components": 1,
+        "isolated": 0,
+        "max_isolated": 0
+      },
+      "64": {
+        "margins": [
+          33,
+          5,
+          30,
+          8
+        ],
+        "components": 1,
+        "isolated": 0,
+        "max_isolated": 0
+      },
+      "128": {
+        "margins": [
+          33,
+          5,
+          30,
+          8
+        ],
+        "components": 1,
+        "isolated": 0,
+        "max_isolated": 0
+      },
+      "200": {
+        "margins": [
+          34,
+          6,
+          31,
+          9
+        ],
+        "components": 1,
+        "isolated": 0,
+        "max_isolated": 0
+      }
+    },
+    "alpha_mass_source_units": 617423.21,
+    "far_max": 7,
+    "far_at_least_8": 0,
+    "interior_median": 253.0,
+    "interior_p01": 251.0,
+    "chain_weakest_row_peak": 135,
+    "chain_coverage_width": 4.25
+  },
+  "master": {
+    "file": "refs/masters/A/v004/canvas/v001/astra_idle_A_v004_2048x1536.png",
+    "sha256": "a309f48892902f5d94a8b0b2288623b36756dc054c6e31a140475b5d28c43267",
+    "size": [
+      2048,
+      1536
+    ],
+    "scale": 0.8561643835616438,
+    "P": [
+      896.0,
+      1344.0
+    ],
+    "points": {
+      "P": [
+        896.0,
+        1344.0
+      ],
+      "R": [
+        760.9401,
+        1347.4247
+      ],
+      "L": [
+        1031.0599,
+        1340.5753
+      ],
+      "heel_L": [
+        968.988,
+        1334.5822
+      ],
+      "toe_L": [
+        1064.4503,
+        1330.3014
+      ],
+      "crown": [
+        887.2243,
+        344.0
+      ],
+      "chin": [
+        922.3271,
+        478.4178
+      ],
+      "horn_R": [
+        795.6147,
+        287.4932
+      ],
+      "wing_R": [
+        447.1558,
+        799.4795
+      ],
+      "wing_L": [
+        1177.464,
+        780.6438
+      ],
+      "tail_tip": [
+        1068.7312,
+        1263.5205
+      ],
+      "tail_edge": [
+        1278.4914,
+        1054.6164
+      ],
+      "fist_R": [
+        686.0257,
+        817.4589
+      ],
+      "hand_L": [
+        1096.1284,
+        816.6027
+      ],
+      "G": [
+        650.6661,
+        850.8493
+      ],
+      "T": [
+        259.6558,
+        1238.6918
+      ],
+      "M": [
+        759.2277,
+        745.7123
+      ],
+      "star": [
+        764.7928,
+        800.3356
+      ],
+      "gem": [
+        764.7928,
+        825.1644
+      ]
+    },
+    "contacts": {
+      "R": {
+        "row": 1347,
+        "span": [
+          759,
+          762
+        ],
+        "center": [
+          761.0,
+          1347.5
+        ]
+      },
+      "L": {
+        "row": 1340,
+        "span": [
+          1011,
+          1050
+        ],
+        "center": [
+          1031.0,
+          1340.5
+        ]
+      },
+      "heel_L": {
+        "row": 1334,
+        "span": [
+          967,
+          970
+        ],
+        "center": [
+          969.0,
+          1334.5
+        ]
+      }
+    },
+    "measured_mid": [
+      896.0,
+      1344.0
+    ],
+    "error_in_game_px": [
+      1.3463,
+      1.3463
+    ],
+    "alpha": {
+      "1": {
+        "margins": [
+          231,
+          281,
+          743,
+          181
+        ],
+        "components": 1956,
+        "isolated": 47578,
+        "max_isolated": 2
+      },
+      "8": {
+        "margins": [
+          258,
+          284,
+          769,
+          188
+        ],
+        "components": 1,
+        "isolated": 0,
+        "max_isolated": 0
+      },
+      "16": {
+        "margins": [
+          259,
+          285,
+          769,
+          188
+        ],
+        "components": 1,
+        "isolated": 0,
+        "max_isolated": 0
+      },
+      "32": {
+        "margins": [
+          259,
+          285,
+          769,
+          188
+        ],
+        "components": 1,
+        "isolated": 0,
+        "max_isolated": 0
+      },
+      "64": {
+        "margins": [
+          259,
+          285,
+          769,
+          188
+        ],
+        "components": 1,
+        "isolated": 0,
+        "max_isolated": 0
+      },
+      "128": {
+        "margins": [
+          260,
+          285,
+          769,
+          188
+        ],
+        "components": 1,
+        "isolated": 0,
+        "max_isolated": 0
+      },
+      "200": {
+        "margins": [
+          261,
+          286,
+          770,
+          189
+        ],
+        "components": 1,
+        "isolated": 0,
+        "max_isolated": 0
+      }
+    },
+    "alpha_mass_source_units": 617419.98,
+    "far_max": 6,
+    "far_at_least_8": 0,
+    "interior_median": 253.0,
+    "interior_p01": 252.0,
+    "chain_weakest_row_peak": 146,
+    "chain_coverage_width": 3.65
+  },
+  "game": {
+    "file": "refs/masters/A/v004/canvas/v001/astra_idle_A_v004_1024x768.png",
+    "sha256": "18a5a3cb312b1fe6ebf12b3f6a0cc17ba37851035d094a9e73239c81f793001a",
+    "size": [
+      1024,
+      768
+    ],
+    "scale": 0.4280821917808219,
+    "P": [
+      448.0,
+      672.0
+    ],
+    "points": {
+      "P": [
+        448.0,
+        672.0
+      ],
+      "R": [
+        380.47,
+        673.7123
+      ],
+      "L": [
+        515.53,
+        670.2877
+      ],
+      "heel_L": [
+        484.494,
+        667.2911
+      ],
+      "toe_L": [
+        532.2252,
+        665.1507
+      ],
+      "crown": [
+        443.6122,
+        172.0
+      ],
+      "chin": [
+        461.1635,
+        239.2089
+      ],
+      "horn_R": [
+        397.8074,
+        143.7466
+      ],
+      "wing_R": [
+        223.5779,
+        399.7397
+      ],
+      "wing_L": [
+        588.732,
+        390.3219
+      ],
+      "tail_tip": [
+        534.3656,
+        631.7603
+      ],
+      "tail_edge": [
+        639.2457,
+        527.3082
+      ],
+      "fist_R": [
+        343.0128,
+        408.7295
+      ],
+      "hand_L": [
+        548.0642,
+        408.3014
+      ],
+      "G": [
+        325.333,
+        425.4247
+      ],
+      "T": [
+        129.8279,
+        619.3459
+      ],
+      "M": [
+        379.6139,
+        372.8562
+      ],
+      "star": [
+        382.3964,
+        400.1678
+      ],
+      "gem": [
+        382.3964,
+        412.5822
+      ]
+    },
+    "contacts": {
+      "R": {
+        "row": 673,
+        "span": [
+          376,
+          384
+        ],
+        "center": [
+          380.5,
+          673.5
+        ]
+      },
+      "L": {
+        "row": 670,
+        "span": [
+          508,
+          521
+        ],
+        "center": [
+          515.0,
+          670.5
+        ]
+      },
+      "heel_L": {
+        "row": 666,
+        "span": [
+          482,
+          486
+        ],
+        "center": [
+          484.5,
+          666.5
+        ]
+      }
+    },
+    "measured_mid": [
+      447.75,
+      672.0
+    ],
+    "error_in_game_px": [
+      1.5811,
+      1.8028
+    ],
+    "alpha": {
+      "1": {
+        "margins": [
+          115,
+          140,
+          372,
+          91
+        ],
+        "components": 205,
+        "isolated": 11502,
+        "max_isolated": 2
+      },
+      "8": {
+        "margins": [
+          129,
+          142,
+          384,
+          94
+        ],
+        "components": 1,
+        "isolated": 0,
+        "max_isolated": 0
+      },
+      "16": {
+        "margins": [
+          129,
+          142,
+          384,
+          94
+        ],
+        "components": 1,
+        "isolated": 0,
+        "max_isolated": 0
+      },
+      "32": {
+        "margins": [
+          129,
+          142,
+          384,
+          94
+        ],
+        "components": 1,
+        "isolated": 0,
+        "max_isolated": 0
+      },
+      "64": {
+        "margins": [
+          130,
+          142,
+          384,
+          94
+        ],
+        "components": 1,
+        "isolated": 0,
+        "max_isolated": 0
+      },
+      "128": {
+        "margins": [
+          130,
+          143,
+          385,
+          94
+        ],
+        "components": 1,
+        "isolated": 0,
+        "max_isolated": 0
+      },
+      "200": {
+        "margins": [
+          131,
+          143,
+          385,
+          95
+        ],
+        "components": 2,
+        "isolated": 46,
+        "max_isolated": 249
+      }
+    },
+    "alpha_mass_source_units": 617414.16,
+    "far_max": 3,
+    "far_at_least_8": 0,
+    "interior_median": 253.0,
+    "interior_p01": 252.0,
+    "chain_weakest_row_peak": 168,
+    "chain_coverage_width": 1.72
+  }
+}

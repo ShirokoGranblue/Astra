@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astra · K04 v011 与 K07 v009</title>
+<style>
+*{box-sizing:border-box}body{--ink:#f2f4ff;--txt:#bfcae1;--mint:#99e7d8;--gold:#ffd497;--line:#354059;--stage:#293247;background:#101520;color:var(--ink);font:16px/1.6 "Microsoft YaHei UI","Microsoft YaHei",system-ui,sans-serif;margin:0}main{max-width:1440px;width:96%;margin:auto;padding:12px 0 38px}section{padding:21px 8px 23px;border-top:1px solid var(--line)}section:first-child{border:0}h1,h2,h3,p{margin:0}h1{font-size:31px;letter-spacing:1px}h2{font-size:24px}h3{font-size:18px}p,small{color:var(--txt);font-size:15px}a{color:var(--mint);text-underline-offset:4px}a:hover{color:white}header,nav,.bar,.cap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 16px}header{margin-bottom:15px}nav{gap:10px 20px;justify-content:flex-start;padding-top:12px}b,code,.kicker,em{font:600 14px/1.55 Consolas,"Microsoft YaHei",monospace;color:var(--mint)}.kicker{color:var(--gold);letter-spacing:2px;font-size:14px}em{font-weight:500;color:var(--gold)}.cols{display:grid;gap:15px;grid-template-columns:repeat(2,minmax(0,1fr))}.three{grid-template-columns:repeat(3,minmax(0,1fr))}article{background:#1b2333;overflow:hidden;border-radius:12px;border:1px solid var(--line)}.key{border-color:#7ecac1}.cap{padding:10px 17px;gap:3px 10px}.cap b{margin-right:9px}.cap small{font-size:14px}article p{padding:11px 17px;font-size:15px}svg{display:block;width:100%;background:var(--stage)}.bar{margin:0 0 12px;justify-content:flex-start}.bar label{cursor:pointer}.bar input{accent-color:var(--mint)}button,select{background:#222b40;color:#e1ebff;padding:6px 13px;border:1px solid #465571;cursor:pointer;border-radius:7px;font:inherit;font-size:14px}button[aria-pressed=true]{background:var(--mint);color:#142b36;border-color:var(--mint)}.hidden{display:none}.tag{border-radius:6px;background:#1e3141;padding:5px 12px;color:var(--mint);font-size:14px}.note{margin:14px 0 0;font-size:15px}.marks{stroke:#90e6d8;stroke-width:.8;fill:none}.trace{stroke:#ffbd83;stroke-width:1;stroke-dasharray:5 4;fill:none}.label{font:12px Consolas;fill:#a5eddf}footer{padding:18px 8px;border-top:1px solid var(--line)}#stage{max-width:1080px;margin:auto}#stage svg{width:100%}#feet svg{max-height:270px}.pale .marks{stroke:#216957}.pale .label{fill:#216957}.pale .trace{stroke:#a34e18}details{margin:15px 0}summary{cursor:pointer;color:var(--mint);margin-bottom:12px}#test svg{max-height:425px}
+@media(max-width:760px){.cols,.three{grid-template-columns:1fr}h1{font-size:24px}h2{font-size:20px}.cap{padding:9px 12px}small,.note,p,article p{font-size:14px}section{padding:17px 3px}.bar{gap:8px}.kicker{font-size:12px}header{align-items:flex-start}}
+#compare .cols{gap:12px} .v{font-size:14px;margin-right:9px;color:var(--mint)}.numbers{display:flex;flex-wrap:wrap;align-items:center;gap:8px 30px;padding:12px 0 0;color:var(--txt);font-size:15px}.numbers b{font-size:16px;margin-left:6px} .compare-slider{display:flex;gap:12px;flex-wrap:wrap;align-items:center} #slide{width:min(440px,95%);accent-color:var(--mint)}.pad{padding:12px 16px}#zoom{max-width:1030px;margin:12px auto 0}#zoom svg{width:100%}#test .cols{max-width:1210px;margin:auto}.num{color:var(--gold);font-family:Consolas,monospace;font-weight:bold}.nav{display:flex;flex-wrap:wrap;gap:10px 25px;align-items:center;font-size:15px;padding:0 0 12px}#grip .cap{padding:10px 16px}#grip article p{min-height:64px}button:hover{border-color:var(--mint)}
+.arrow{stroke:#ff936f;fill:none;stroke-width:3;stroke-linecap:round}.arctxt{font:600 14px "Microsoft YaHei";fill:#ffc097}.pale .arctxt{fill:#943c10}.pale .arrow{stroke:#af4d2e}#test .cols{max-width:1380px}#test .cols svg{max-height:352px}#layout .cols svg{aspect-ratio:1.6}#plate{max-width:990px;margin:auto}#plate svg{background:var(--stage)}#close .cols{grid-template-columns:1fr 1fr}@media(max-width:760px){#close .cols{grid-template-columns:1fr}#test .cols{max-width:420px}} .rack{display:grid;gap:10px}.rack article{display:grid;grid-template-columns:212px 1fr;align-items:center}.racklabel{padding:10px 17px}.racklabel h3{font-size:16px;margin-bottom:9px}.racklabel p{font:15px/1.7 Consolas,"Microsoft YaHei",monospace;padding:0}.racklabel em{font-size:16px}#face .cols{gap:12px}#face article>div[data-img]{background:var(--stage)}#face svg{max-height:300px} @media(max-width:760px){.rack article{grid-template-columns:1fr}.racklabel h3{margin:0}.racklabel p{display:none}} </style>
+<main><section id="compare"><header><div><div class="kicker">ASTRA　/　ATTACK 03　/　K04 → K07</div><h1>右肩蓄力 → 斜上切入</h1></div><small>两帧等比例　 /　 统一地面　 /　 静稿待审</small></header>
+<div class="cols"><article class="key"><div class="cap"><h3><b>K04　v011</b>右肩蓄力</h3><small>只修发顶与龙角</small></div><div data-img="B" data-box="10 79 726 628" data-ground></div></article>
+<article class="key"><div class="cap"><h3><b>K07　v009</b>斜上切入</h3><small>修正发顶、刃宽与护手比例</small></div><div data-img="K" data-box="127 79 726 628" data-ground></div></article></div></section><nav class="nav"><a href="../../../../../shots/attack_3/v001/keys/candidates/K04/v011/canvas/v001/astra_attack_3_K04_v011_2048x1536.png">K04 透明原画</a><a href="../../../../../shots/attack_3/v001/keys/candidates/K07/v009/canvas/v001/astra_attack_3_K07_v009_2048x1536.png">K07 透明原画</a><a href="#face">角与发卷</a><a href="#swords">等比例剑身</a><a href="#zoomsection">拖动对比</a><a href="#layout">出剑方向</a><a href="CHECK.md">检查记录</a></nav><div class="bar"><span>底色</span><button data-bg="#293247" aria-pressed="true">蓝灰</button><button data-bg="#101012" aria-pressed="false">近黑</button><button data-bg="#88888d" aria-pressed="false">中灰</button><button data-bg="#fafafa" aria-pressed="false">白色</button></div>
+<section id="swords"><header><h2>同一倍率看剑宽</h2><small>统一以剑尖向右陈列　 /　 读数折算至 1024 画布</small></header><div class="rack"><article><div class="racklabel"><h3><b>K04　v011</b>　上一帧</h3><p>中段宽　<em>10.16 px</em><br>护手宽　40.92 px<br>剑　长　274.21 px</p></div><svg viewBox="-46 -33 335 66" xmlns="http://www.w3.org/2000/svg"><g transform="rotate(29.49) scale(-1 1) translate(-290.68 -251.28)"><image href="../../../../../shots/attack_3/v001/keys/candidates/K04/v011/canvas/v001/astra_attack_3_K04_v011_2048x1536.png" width="1024" height="768"/></g><path d="M137 -31v19 M137 12v19 M274 -31v19 M274 12v19" class="marks" opacity=".66"/></svg></article><article><div class="racklabel"><h3><b>K07　v007</b>　修改前</h3><p>中段宽　<em>13.73 px</em><br>护手宽　55.21 px<br>剑　长　273.92 px</p></div><svg viewBox="-46 -33 335 66" xmlns="http://www.w3.org/2000/svg"><g transform="rotate(30.43)  translate(-588.84 -338.83)"><image href="../../../../../shots/attack_3/v001/keys/candidates/K07/v007/canvas/v001/astra_attack_3_K07_v007_2048x1536.png" width="1024" height="768"/></g><path d="M137 -31v19 M137 12v19 M274 -31v19 M274 12v19" class="marks" opacity=".66"/></svg></article><article class="key"><div class="racklabel"><h3><b>K07　v009</b>　修正版</h3><p>中段宽　<em>10.15 px</em><br>护手宽　40.31 px<br>剑　长　274.09 px</p></div><svg viewBox="-46 -33 335 66" xmlns="http://www.w3.org/2000/svg"><g transform="rotate(30.22)  translate(-588.12 -338.1)"><image href="../../../../../shots/attack_3/v001/keys/candidates/K07/v009/canvas/v001/astra_attack_3_K07_v009_2048x1536.png" width="1024" height="768"/></g><path d="M137 -31v19 M137 12v19 M274 -31v19 M274 12v19" class="marks" opacity=".66"/></svg></article></div><p class="note">青色短线标出中段和剑尖。仅本图将 K04 左右翻转后转平，三把剑均保留原倍率。其余全身与局部图保留画面原方向。</p></section><section id="close"><header><div><h2>K07　剑身与护手</h2></div><small>右手单持，剑尖位置不变</small></header>
+<div class="cols"><article><div class="cap"><h3><b>v007</b>修改前</h3><small>剑身中段偏宽</small></div><div data-img="P" data-box="490 170 360 256" ></div></article>
+<article class="key"><div class="cap"><h3><b>v009</b>修正版</h3><small>收窄剑身和护手</small></div><div data-img="K" data-box="490 170 360 256" ></div></article></div></section><section id="grip"><header><div><h2>护手与握柄</h2></div><small>银白刃面、蓝石和金纹均保留在下侧</small></header>
+<div class="cols"><article><div class="cap"><h3><b>v007</b>修改前</h3><small>护手横跨约 55 px</small></div><div data-img="P" data-box="501 286 157 137" ></div></article>
+<article class="key"><div class="cap"><h3><b>v009</b>修正版</h3><small>护手横跨约 40 px</small></div><div data-img="K" data-box="501 286 157 137" ></div></article></div></section><section id="layout"><header><div><h2>刃口朝向　Astra 的左下方</h2></div><small>青色标出剑尖方向，橙色标出转刃与落刀方向</small></header>
+<div class="cols"><article class="key"><div class="cap"><h3><b>01</b>绕剑轴翻转</h3><small>亮面与金纹在下侧</small></div><div data-img="K" data-box="507 171 352 220" data-arc="roll"></div></article>
+<article class="key"><div class="cap"><h3><b>02</b>向对侧切入</h3><small>剑尖 ↗　刃口 ↘</small></div><div data-img="K" data-box="507 171 352 220" data-arc="cut"></div></article></div><p class="note">剑轴在画面中的仰角约 30.2°，下刃向画面右下切入。单帧无法精确测定绕轴角。箭头只用于说明。</p></section><section id="face"><header><div><h2>龙角与发卷　两帧对照</h2></div><small>两帧共用同一份头顶修稿　 /　 发梢与远角间距约 11 px</small></header>
+<div class="cols"><article><div class="cap"><h3><b>K04　v010</b>修改前</h3><small>发卷连到远角</small></div><div data-img="D" data-box="376 126 133 83" ></div></article>
+<article class="key"><div class="cap"><h3><b>K04　v011</b>修正版</h3><small>发梢收尖，远角独立</small></div><div data-img="B" data-box="376 126 133 83" ></div></article>
+<article><div class="cap"><h3><b>K07　v007</b>修改前</h3><small>发卷连到远角</small></div><div data-img="P" data-box="401 142 133 83" ></div></article>
+<article class="key"><div class="cap"><h3><b>K07　v009</b>修正版</h3><small>沿用同一角形和发卷</small></div><div data-img="K" data-box="401 142 133 83" ></div></article></div></section><section id="feet"><header><h2>靴底与地面</h2><small>实测按 1024 × 768 画布，P = (448, 672)</small></header><div class="cols"><article><div class="cap"><h3><b>A</b>待机基准</h3><small>右前掌 · 左前掌 · 后跟</small></div><div data-img="A" data-box="326 571 235 127" data-ground ></div></article>
+<article class="key"><div class="cap"><h3><b>K07</b>对位后</h3><small>与 A 最大相差 1 px</small></div><div data-img="K" data-box="326 571 235 127" data-ground ></div></article></div><p class="note">沿用 v004 的双靴位置。对比 K04，右前掌向左 1 px，左前掌向左 1 px、上移 1 px。</p></section>
+<section id="test"><header><h2>小尺寸下的动作轮廓</h2><small>统一机位与地面　 /　 桌面预览按站高约 275 px 排版</small></header><div class="cols three"><article><div class="cap"><h3><b>A</b>待机</h3><small>基准</small></div><div data-img="A" data-box="26 83 838 640" data-ground ></div></article>
+<article><div class="cap"><h3><b>K04</b>蓄力</h3><small>v011</small></div><div data-img="B" data-box="26 83 838 640" data-ground ></div></article>
+<article class="key"><div class="cap"><h3><b>K07</b>切入</h3><small>v009</small></div><div data-img="K" data-box="26 83 838 640" data-ground ></div></article></div></section>
+<section id="zoomsection">
+<header><h2>拖动分界线检查变化</h2><small>左侧为参照，右侧为精修稿</small></header>
+<div class="bar">
+<label>参照 <select id="base"><option value="D">K04 · v010 原选稿</option><option value="B">K04 · v011</option><option value="P" selected>K07 · v007</option><option value="A">待机 A</option></select></label>
+<label>精修 <select id="version"><option value="K">K07 · v009</option><option value="B">K04 · v011</option><option value="small">K07 · 1024</option></select></label>
+<label>取景 <select id="crop"><option value="0 0 1024 768">整幅</option><option value="148 124 720 585">全身</option><option value="495 170 350 254">整剑</option><option value="478 268 186 157" selected>握剑手</option><option value="365 113 171 140">两帧发顶</option><option value="389 122 157 166">脸部</option><option value="331 579 239 111">脚位</option></select></label>
+<label><input type="checkbox" id="ruler" checked> 地面与安全框</label></div>
+<div class="compare-slider"><button id="before">只看参照</button><input aria-label="对比分界线" type="range" min="0" max="100" value="35" id="slide"><button id="after">只看精修</button><button id="middle">左右对比</button></div>
+<article id="zoom"></article>
+</section>
+<section id="single"><header><h2>完整画布</h2><small>静稿 · 透明底</small></header><article id="plate"><div data-img="K" data-box="0 0 1024 768"></div></article></section>
+<footer><p>当前评审 K04 v011 与 K07 v009。原选稿 K04 v010 仍在正式帧位，待审版本单独保存。</p><nav><a href="CHECK.md">检查记录</a><a href="points.csv">测量表</a><a href="images.csv">素材散列</a><a href="../../k04/v003/index.html">K04 对照</a><a href="../../v008/index.html">历史构图</a></nav></footer></main>
+<script>
+const $=s=>document.querySelector(s)
+const src={"A":"../../../../../refs/masters/A/v004/canvas/v001/astra_idle_A_v004_2048x1536.png","B":"../../../../../shots/attack_3/v001/keys/candidates/K04/v011/canvas/v001/astra_attack_3_K04_v011_2048x1536.png","D":"../../../../../shots/attack_3/v001/keys/K04.png","P":"../../../../../shots/attack_3/v001/keys/candidates/K07/v007/canvas/v001/astra_attack_3_K07_v007_2048x1536.png","K":"../../../../../shots/attack_3/v001/keys/candidates/K07/v009/canvas/v001/astra_attack_3_K07_v009_2048x1536.png","small":"../../../../../shots/attack_3/v001/keys/candidates/K07/v009/canvas/v001/astra_attack_3_K07_v009_1024x768.png","Bsmall":"../../../../../shots/attack_3/v001/keys/candidates/K04/v011/canvas/v001/astra_attack_3_K04_v011_1024x768.png"}
+const img=id=>'<image href="'+src[id]+'" width="1024" height="768"/>'
+const svg=(box,body)=>'<svg viewBox="'+box+'" xmlns="http://www.w3.org/2000/svg">'+body+'</svg>'
+const axis='<path class="marks" d="M0 672H1024M448 666v12" opacity=".76"/>'
+document.querySelectorAll('[data-img]').forEach(el=>{
+ let d=el.dataset,body=img(d.img)
+ if('ground' in d)body=axis+body
+ if(d.arc==='roll'){
+  body+='<path class="arrow" d="M704 305 C669 290 650 235 678 222 Q707 209 722 265 M709 256 L722 265 725 249"/>'
+ }else if(d.arc==='cut'){
+  body+='<path class="marks" stroke-dasharray="5 4" stroke-width="1.5" d="M640 287 L790 199 M780 198 L790 199 L786 209"/><circle class="marks" cx="824.5" cy="199.5" r="6"/>'
+  body+='<path class="arrow" d="M689 292 Q703 324 744 353 M727 352 L744 353 738 337"/>'
+ }
+ el.innerHTML=svg(d.box,body)
+})
+function move(){
+ const [x,y,w,h]=$('#crop').value.split(' ').map(Number),at=x+w*Number($('#slide').value)/100
+ $('#lhs').setAttribute('width',at)
+ $('#rhs').setAttribute('x',at)
+ $('#divider').setAttribute('d','M'+at+' '+y+'v'+h)
+ $('#divider').style.display=at<=x||at>=x+w?'none':''
+}
+function view(){
+ const box=$('#crop').value
+ const clips='<defs><clipPath id="left"><rect id="lhs" height="768"/></clipPath><clipPath id="right"><rect id="rhs" height="768" width="1024"/></clipPath></defs>'
+ const layers='<g clip-path="url(#left)">'+img($('#base').value)+'</g><g clip-path="url(#right)">'+img($('#version').value)+'</g>'
+ const guides=$('#ruler').checked?axis+'<rect x="24" y="24" width="976" height="720" stroke-dasharray="5 5" class="marks" opacity=".6"/>':''
+ $('#zoom').innerHTML=svg(box,clips+layers+guides+'<path id="divider" vector-effect="non-scaling-stroke" stroke="#ffb75d" stroke-width="1.4"/>')
+ move()
+}
+document.querySelectorAll('select,#ruler').forEach(el=>el.onchange=view)
+$('#slide').oninput=move
+for(let [id,pos] of [['before',100],['after',0],['middle',50]])$('#'+id).onclick=()=>{$('#slide').value=pos;move()}
+document.querySelectorAll('[data-bg]').forEach(btn=>btn.onclick=()=>{
+ document.body.style.setProperty('--stage',btn.dataset.bg)
+ document.body.classList.toggle('pale',btn.dataset.bg==='#fafafa')
+ document.querySelectorAll('[data-bg]').forEach(el=>el.setAttribute('aria-pressed',String(btn===el)))
+})
+view()
+</script></html>

@@ -1,0 +1,36 @@
+[
+  {
+    "key": "K05v2",
+    "file": "shots/idle/v001/keys/candidates/K05/v002/astra_idle_K05_v002_imagegen.png",
+    "dx": -1,
+    "dy": -2,
+    "sha": "07ee15695a24357916444de528950ff30419400b1d1f84c6f8150cde51478c28",
+    "source": "A_2048 + K05_2048"
+  },
+  {
+    "key": "B5",
+    "file": "refs/masters/B/v005/astra_low_health_B_v005_imagegen.png",
+    "dx": 3,
+    "dy": -3,
+    "sha": "4dca8af01b4f6c8ee5f40d2e955beb3cd5e0c5ba8d329ff4e999d94a330217ae",
+    "source": "B4_2048 + A_2048"
+  },
+  {
+    "key": "B6",
+    "file": "refs/masters/B/v006/astra_low_health_B_v006_imagegen.png",
+    "dx": 2,
+    "dy": -4,
+    "sha": "510b20b1c951b0df24848264180ff70e24414c0d26b7b0b5074d3b6558570d88",
+    "source": "B5_1448",
+    "review_only": true
+  },
+  {
+    "key": "B7",
+    "file": "refs/masters/B/v007/astra_low_health_B_v007_imagegen.png",
+    "dx": 2,
+    "dy": -4,
+    "sha": "38a57f0bcfd463a6dfc559b8a9a1dc94d875a64b033f23e410deb9ad93933db7",
+    "source": "B5_1448 + B6_1448",
+    "review_only": true
+  }
+]

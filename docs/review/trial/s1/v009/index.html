@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astra · S1 提剑 · 右臂配色 v003</title>
+<style>
+:root{color-scheme:dark;--bg:#101623;--panel:#182235;--line:#33435e;--sub:#b6c7de;--text:#f1f6ff;--mint:#9fe6d8;--gold:#ffda9e;--rail:284px;--gap:18px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 "Microsoft YaHei UI",system-ui,sans-serif}
+[hidden]{display:none!important}
+h1,h2,p{margin:0}
+h1{font-size:clamp(21px,2vw,29px);letter-spacing:.035em;line-height:1.24}
+h2{font-size:15px;font-weight:600}
+.mono,kbd,time,input,#sourceFrame{font-family:Consolas,"Courier New",monospace;font-variant-numeric:tabular-nums}
+main{width:min(95vw,1440px,calc(max(400px,100vh - 232px) * 4 / 3 + var(--rail) + var(--gap)));margin:0 auto;padding:18px 0}
+header,.row,.modes,.group,.timeline,.controls,.steps,.jump{display:flex;align-items:center;gap:8px}
+header,.row,.controls{justify-content:space-between}
+header{margin-bottom:16px}
+.brand{font-size:12px;font-weight:700;color:var(--mint);letter-spacing:.14em;padding-bottom:4px}
+button,a{cursor:pointer;font:inherit}
+button,input[type=text]{border:1px solid #405371;border-radius:7px;background:#202d44;color:var(--text);min-height:35px;padding:6px 13px}
+button{white-space:nowrap}
+button:enabled:hover{border-color:var(--mint);color:var(--mint)}
+button:disabled{opacity:.4;cursor:default}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+a{color:var(--mint);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+.modes{gap:3px;border:1px solid var(--line);border-radius:10px;background:#131d2e;padding:4px}
+.modes button{background:transparent;color:var(--sub);border:0;min-width:94px;font-size:14px}
+.modes button[aria-pressed=true],#play{background:var(--mint);border-color:var(--mint);color:#102b31;font-weight:600}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) var(--rail);gap:var(--gap)}
+.stage{position:relative;aspect-ratio:4/3;border-radius:9px;overflow:hidden;background:#202b40}
+video{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:contain;cursor:pointer}
+#error{position:absolute;inset:0;display:grid;align-content:center;justify-items:center;background:#182235;padding:18px;text-align:center;color:var(--gold)}
+.timeline{padding:12px 0 10px;gap:12px}
+time{font-size:14px;line-height:20px}
+#duration{color:var(--sub)}
+#scrub{height:22px;min-width:0;margin:0;flex:1;cursor:pointer;accent-color:var(--mint)}
+.controls button{min-height:37px}
+#play{min-width:92px}
+#play:hover{background:#b4f5e8}
+.rail{border-radius:10px;border:1px solid var(--line);background:var(--panel);padding:2px 18px;display:flex;flex-direction:column}
+.rail section,.rail footer{padding:16px 0}
+.rail section+section,.rail footer{border-top:1px solid var(--line)}
+.sub,.hint{color:var(--sub);font-size:13px}
+#sourceFrame{font-size:46px;line-height:1.2;letter-spacing:.025em;font-weight:600;color:var(--mint)}
+#phase{color:var(--gold);font-size:15px;font-weight:600}
+.readout{margin:4px 0 11px}
+.jump{justify-content:space-between;font-size:14px;color:var(--sub)}
+.jump .group{gap:4px}
+.jump input,.jump button{min-height:31px;padding:3px 8px}
+.jump input{width:57px;text-align:center;font-size:15px}
+.jump button{font-size:13px}
+#cycle{color:var(--mint);font-size:14px}
+#rounds{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-top:8px}
+#rounds button{padding:3px 4px;font-size:13px;min-height:29px}
+#rounds [aria-pressed=true],#points [aria-current]{background:#1d3b44;color:var(--mint);border-color:#6ebdaf}
+#points{display:grid;gap:6px;margin-top:10px}
+#points button{padding:7px 10px;display:flex;justify-content:space-between;align-items:center;font-size:14px}
+#points .mono{color:var(--sub);font-size:13px}
+#points [aria-current] .mono{color:var(--mint)}
+.rail footer{margin-top:auto}
+#meta{color:var(--sub);font-size:13px;line-height:1.9;margin-bottom:8px}
+.hint{margin-top:14px}
+kbd{padding:1px 5px;color:var(--text);background:#192337;border:1px solid #445675;border-radius:4px}
+@media(max-height:780px) and (min-width:861px){
+ main{padding:12px 0;width:min(95vw,calc(max(400px,100vh - 206px) * 4 / 3 + var(--rail) + var(--gap)))}
+ header{margin-bottom:12px}
+ .rail section,.rail footer{padding:11px 0}
+ .timeline{padding:9px 0}
+ .hint{margin-top:10px}
+ #sourceFrame{font-size:38px}
+ #points button{padding:5px 9px;min-height:33px}
+}
+@media(max-width:1024px){:root{--rail:254px;--gap:12px}.rail{padding:2px 13px}}
+@media(max-width:860px){
+ main{width:min(94vw,720px);padding:12px 0}
+ .layout{grid-template-columns:1fr}
+ .rail{display:grid;grid-template-columns:1fr 1fr;column-gap:20px}
+ .rail section,.rail footer{padding:11px 0}
+ .rail section+section{border:0}
+ #locations{grid-column:2;grid-row:1 / 3}
+ .rail footer{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+ #meta{margin:0}
+ #sourceFrame{font-size:36px}
+ .modes button{padding:5px 9px;min-width:64px}
+ .hint{display:none}
+}
+@media(max-width:560px){
+ header,.controls{flex-wrap:wrap}
+ header{margin-bottom:10px}
+ .brand{font-size:11px}
+ .controls button{padding:5px 9px;font-size:14px}
+ .group,.steps{gap:5px}
+ #play{min-width:70px}
+ .rail{display:block}
+ .rail section+section{border-top:1px solid var(--line)}
+ #points{grid-template-columns:repeat(2,1fr)}
+ #points button{display:grid;justify-items:start;gap:2px;padding:5px 8px}
+ .timeline{padding:9px 0}
+}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <div class="brand mono">ASTRA　/　ATTACK 03　/　S1　/　v003</div>
+      <h1>提剑 · 右臂配色</h1>
+    </div>
+    <div class="modes" role="group" aria-label="预览版本">
+      <button type="button" data-mode="compare" aria-pressed="true">配色对照</button>
+      <button type="button" data-mode="original" aria-pressed="false">全身原速</button>
+      <button type="button" data-mode="battle" aria-pressed="false">战斗节奏</button>
+    </div>
+  </header>
+  <div class="layout">
+    <div>
+      <div class="stage">
+        <video id="player" playsinline muted preload="auto" aria-label="S1 提剑预览"></video>
+        <p id="error" role="alert" hidden>未能读取视频，请检查 MP4 路径或使用本地播放器打开。</p>
+      </div>
+      <div class="timeline">
+        <time id="time">0.000</time>
+        <input id="scrub" type="range" min="0" max="71" step="1" value="0" aria-label="视频帧进度">
+        <time id="duration">3.000 s</time>
+      </div>
+      <div class="controls">
+        <div class="group">
+          <button type="button" id="play" aria-keyshortcuts="Space">▶ 播放</button>
+          <button type="button" id="replay">重播</button>
+        </div>
+        <div class="steps">
+          <button type="button" id="prev" aria-keyshortcuts="ArrowLeft">← 上一帧</button>
+          <button type="button" id="next" aria-keyshortcuts="ArrowRight">下一帧 →</button>
+        </div>
+      </div>
+    </div>
+    <aside class="rail" aria-label="帧信息与定位">
+      <section>
+        <div class="row">
+          <h2>对应源帧</h2>
+          <span class="sub" id="count"></span>
+        </div>
+        <div class="row readout">
+          <span id="sourceFrame">0000</span>
+          <span id="phase"></span>
+        </div>
+        <form class="jump" id="jump">
+          <label for="frameInput">视频帧号</label>
+          <div class="group">
+            <input type="text" id="frameInput" value="0000" inputmode="numeric" autocomplete="off" required maxlength="4" pattern="[0-9]{1,4}">
+            <button type="submit">定位</button>
+          </div>
+        </form>
+      </section>
+      <section id="roundPanel" hidden>
+        <div class="row"><h2>回放轮次</h2><span id="cycle"></span></div>
+        <div id="rounds" role="group" aria-label="跳至该轮起点">
+          <button type="button" data-round="1">第 1 轮</button>
+          <button type="button" data-round="2">第 2 轮</button>
+          <button type="button" data-round="3">第 3 轮</button>
+        </div>
+      </section>
+      <section id="locations">
+        <h2 id="locationTitle">关键位置</h2>
+        <div id="points"></div>
+      </section>
+      <footer>
+        <p id="meta" class="mono"></p>
+        <a id="open" target="_blank" rel="noopener">打开 MP4 ↗</a>
+      </footer>
+    </aside>
+  </div>
+  <p class="hint"><kbd>Space</kbd> 播放或暂停　 <kbd>←</kbd> <kbd>→</kbd> 逐帧　 <kbd>Home</kbd> <kbd>End</kbd> 首尾　 ·　视频帧号从 0000 开始</p>
+  <noscript>请启用 JavaScript 以查看本地预览。</noscript>
+</main>
+<script>
+'use strict';
+const media = '../../../../../shots/attack_3/v001/review/s01_motion_v003/';
+const versions = {
+  compare:{file:'arm-compare.mp4', fps:24, length:108, size:'1440 × 1080'},
+  original:{file:'original.mp4', fps:24, length:72, size:'2048 × 1536'},
+  battle:{file:'battle.mp4', fps:48, length:216, size:'1024 × 768'}
+};
+const lifts = [0,14,19,23,26,28,30,32,34,37,40,44,48,53,71,71];
+const originals = [[33,'起始参照'],[36,'翻掌前'],[37,'翻掌'],[38,'袖口 · 前'],[39,'手套 · 前'],[40,'手套 · 后'],[41,'末端参照']];
+const closeups = [[12,'袖口 · 0034'],[15,'肘部 · 0037'],[16,'翻掌 · 0038'],[17,'手套 · 0039'],[18,'手套 · 0040']];
+const phases = [[0,'准备停留'],[24,'提剑'],[38,'高位 K04'],[40,'观察停留']];
+const $ = id => document.getElementById(id);
+const player = $('player'), scrub = $('scrub'), field = $('frameInput');
+const modes = document.querySelectorAll('[data-mode]');
+const rounds = document.querySelectorAll('[data-round]');
+const pad = value => String(value).padStart(4,'0');
+let version = versions.original, battle = false, compare = false, period = 0, current = 0;
+let pending = null, watch = null, revision = 0;
+function info(index){
+  if(compare){
+    const local=index%period, source=Math.min(47,28+Math.max(0,local-6));
+    const phase=local<6||local>=26?'停留':source<35||source>40?'提剑':'翻掌';
+    return {source,phase,round:Math.floor(index/period)};
+  }
+  if(!battle){
+    const phase = index<12 ? '准备' : index<35 ? '提剑' : index<41 ? '翻掌' : index<59 ? '提剑' : '高位 K04';
+    return {source:index, phase, round:0};
+  }
+  const local = index%72;
+  const source = local<24 ? 0 : local<40 ? lifts[local-24] : 71;
+  const phase = phases[local<24 ? 0 : local<38 ? 1 : local<40 ? 2 : 3][1];
+  return {source, phase, round:Math.floor(index/72)};
+}
+function paint(value, ended=false){
+  current = Math.max(0,Math.min(version.length-1,value));
+  const {source,phase,round} = info(current);
+  $('sourceFrame').textContent = pad(source);
+  $('phase').textContent = phase;
+  $('time').textContent = ((ended ? version.length : current)/version.fps).toFixed(3);
+  scrub.value = current;
+  scrub.setAttribute('aria-valuetext','视频帧 '+pad(current)+'，源帧 '+pad(source));
+  if(document.activeElement!==field) field.value=pad(current);
+  $('prev').disabled=current===0;
+  $('next').disabled=current===version.length-1;
+  $('cycle').textContent=period ? '第 '+(round+1)+' / 3 轮' : '';
+  if(period) rounds.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===round)));
+  for(const b of $('points').children){
+    const local = Number(b.dataset.frame);
+    const active = battle ? b.firstElementChild.textContent===phase : local===current-round*period;
+    if(active) b.setAttribute('aria-current','true');
+    else b.removeAttribute('aria-current');
+    if(period) b.lastElementChild.textContent=pad(round*period+local);
+  }
+}
+function points(){
+  $('points').replaceChildren();
+  for(const [index,title] of battle ? phases : compare ? closeups : originals){
+    const b = document.createElement('button');
+    b.type='button';
+    b.dataset.frame=index;
+    const label=document.createElement('span'), number=document.createElement('span');
+    number.className='mono';
+    label.textContent=title;
+    number.textContent=pad(index);
+    b.append(label,number);
+    b.addEventListener('click',()=>seek(info(current).round*period+index));
+    $('points').append(b);
+  }
+}
+function stopWatch(){
+  if(watch!==null){ player.cancelVideoFrameCallback(watch); watch=null; }
+}
+function track(){
+  if(!player.requestVideoFrameCallback || watch!==null || player.paused || player.ended) return;
+  const epoch=revision;
+  watch=player.requestVideoFrameCallback((_,metadata)=>{
+    watch=null;
+    if(epoch!==revision||player.paused) return;
+    if(!player.seeking) paint(Math.round(metadata.mediaTime*version.fps));
+    track();
+  });
+}
+function updatePlay(){
+  $('play').textContent=player.paused||player.ended ? '▶ 播放' : 'Ⅱ 暂停';
+  if(player.paused||player.ended) stopWatch();
+  else track();
+}
+function seek(index){
+  player.pause();
+  stopWatch();
+  paint(index);
+  // Seek a fraction inside the frame so timestamp rounding cannot select its predecessor.
+  const position = current===0 ? 0 : (current+.10)/version.fps;
+  if(player.readyState>=1) player.currentTime=position;
+  else pending=position;
+}
+async function start(){
+  const epoch=revision;
+  try { await player.play(); }
+  catch(error){
+    if(epoch===revision&&error.name!=='AbortError') $('error').hidden=false;
+  }
+}
+function toggle(){
+  if(!player.paused){player.pause();return;}
+  if(player.ended||current===version.length-1) seek(0);
+  start();
+}
+function loadMode(key){
+  revision++;
+  player.pause();
+  stopWatch();
+  pending=null;
+  version=versions[key];
+  battle=key==='battle';
+  compare=key==='compare';
+  period=compare?36:battle?72:0;
+  for(const b of modes) b.setAttribute('aria-pressed',String(b.dataset.mode===key));
+  $('roundPanel').hidden=!period;
+  $('locationTitle').textContent=period ? '本轮定位' : '关键位置';
+  $('count').textContent=version.length+' 帧';
+  $('meta').textContent=version.size+'　·　'+version.fps+' fps';
+  $('duration').textContent=(version.length/version.fps).toFixed(3)+' s';
+  scrub.max=version.length-1;
+  field.title='输入 0000 至 '+pad(version.length-1);
+  field.setCustomValidity('');
+  points();
+  paint(0);
+  $('open').href=media+version.file;
+  $('error').hidden=true;
+  player.src=media+version.file;
+  player.load();
+  updatePlay();
+}
+player.addEventListener('loadedmetadata',()=>{
+  if(pending!==null){ player.currentTime=pending; pending=null; }
+});
+player.addEventListener('seeked',()=>{
+  if(player.paused&&!player.seeking) paint(Math.floor(player.currentTime*version.fps+.0001),player.ended);
+});
+player.addEventListener('timeupdate',()=>{
+  if(!player.requestVideoFrameCallback&&!player.paused&&!player.seeking)
+    paint(Math.floor(player.currentTime*version.fps+.0001));
+});
+player.addEventListener('play',updatePlay);
+player.addEventListener('pause',updatePlay);
+player.addEventListener('ended',()=>{updatePlay();paint(version.length-1,true);});
+player.addEventListener('error',()=>{if(player.error) $('error').hidden=false;});
+for(const b of modes) b.addEventListener('click',()=>{
+  if(version!==versions[b.dataset.mode]) loadMode(b.dataset.mode);
+});
+for(const b of rounds) b.addEventListener('click',()=>seek((Number(b.dataset.round)-1)*period));
+$('play').addEventListener('click',toggle);
+player.addEventListener('click',toggle);
+$('replay').addEventListener('click',()=>{seek(0);start();});
+$('prev').addEventListener('click',()=>seek(current-1));
+$('next').addEventListener('click',()=>seek(current+1));
+scrub.addEventListener('input',()=>seek(Number(scrub.value)));
+field.addEventListener('input',()=>field.setCustomValidity(''));
+field.addEventListener('focus',()=>{player.pause();field.select();});
+$('jump').addEventListener('submit',event=>{
+  event.preventDefault();
+  const value=Number(field.value);
+  if(!/^[0-9]{1,4}$/.test(field.value)||value>=version.length){
+    field.setCustomValidity('请输入 0000 至 '+pad(version.length-1)+' 之间的帧号。');
+    field.reportValidity();
+    return;
+  }
+  field.blur();
+  seek(value);
+});
+document.addEventListener('keydown',event=>{
+  if(event.defaultPrevented||event.ctrlKey||event.metaKey||event.altKey||event.target===field)return;
+  if(![' ','ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;
+  event.preventDefault();
+  if(event.repeat)return;
+  if(event.key===' ')toggle();
+  else if(event.key==='Home')seek(0);
+  else if(event.key==='End')seek(version.length-1);
+  else seek(current+(event.key==='ArrowLeft'?-1:1));
+});
+loadMode('compare');
+</script>
+</body>
+</html>

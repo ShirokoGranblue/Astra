@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Astra · S2 单手斜劈试片</title>
+<style>
+*{box-sizing:border-box}body{background:#101521;color:#edf2ff;font:16px/1.65 "Microsoft YaHei UI",system-ui,sans-serif;margin:0}
+main{max-width:1412px;padding:26px 3% 54px;margin:auto}h1,h2,p{margin:0}h1{font-size:clamp(23px,2.4vw,32px)}h2{font-size:20px}
+a{color:#a2ebdc;text-underline-offset:4px}p,small{color:#bbc7db;font-size:15px}b{color:#ffd299}header,nav,.line,.keys{display:flex;gap:10px 16px;align-items:center;flex-wrap:wrap}
+header,.line{justify-content:space-between}header{margin-bottom:18px}.eyebrow,output{font:600 15px/1.7 Consolas,"Microsoft YaHei",monospace;letter-spacing:1px;color:#9de7d7}
+section{border-top:1px solid #36425b;padding:20px 0}figure{margin:0}img,video{width:100%;display:block}video{background:#151e30;aspect-ratio:40/27}
+.grid{display:grid;grid-template-columns:minmax(0,2.44fr) minmax(300px,1fr);gap:20px}aside{padding:18px 20px;border:1px solid #35415a;background:#1b2436;border-radius:10px}
+aside p{margin:7px 0 16px}nav{gap:9px 18px;font-size:15px;margin-top:12px}button{font:inherit;font-size:15px;color:#edf2ff;border:1px solid #475575;background:#212c42;padding:6px 12px;border-radius:7px;cursor:pointer}button:hover{border-color:#a2ebdc}button[aria-pressed=true]{color:#101521;background:#9de7d7;border-color:#9de7d7}button:disabled{opacity:.42;cursor:default}
+button:focus-visible,input:focus-visible{outline:3px solid #ffd299;outline-offset:3px}.keys{gap:8px}.wide{width:100%;text-align:left;display:flex;justify-content:space-between;padding:10px 13px}
+#screen{position:relative;background:#808080;display:grid;place-items:center;aspect-ratio:16/9;margin-top:12px;overflow:hidden}
+#guides{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.track{display:flex;align-items:center;gap:12px;margin:12px 0}input{accent-color:#9de7d7}input[type=range]{min-width:50px;flex:1}.track button{min-width:44px}
+label{color:#c2cee1;font-size:14px}.scan{margin-top:12px}.hint{color:#ffdbab;font-size:15px}details{border-top:1px solid #36425b;padding:14px 0}summary{cursor:pointer;color:#c7d6ea;font-weight:bold}details img{margin-top:14px}.report{color:#ffd299;font-size:15px}
+@media(max-width:900px){.grid{grid-template-columns:1fr;gap:10px}aside{padding:14px}aside p{margin-bottom:10px}main{padding:18px 3%}.line{gap:8px}.eyebrow,output{font-size:14px}}
+</style>
+<main>
+<header><div><div class="eyebrow">ASTRA　/　ATTACK 03　/　S2　·　T02</div><h1>单手斜劈　起势到切入</h1></div><b>节奏测试　·　005、006 待补</b></header>
+<div class="grid">
+<figure><video aria-label="S2 原片、常速、半速与逐张复核" preload="auto" controls muted playsinline src="../../../../../shots/attack_3/v001/review/s02_t02_v001/review.mp4"></video>
+<nav><a href="../../../../../shots/attack_3/v001/review/s02_t02_v001/source.mp4">原片静音版</a><a href="../../../../../shots/attack_3/v001/review/s02_t02_v001/source_half.mp4">原片半速</a><a href="../../../../../shots/attack_3/v001/review/s02_t02_v001/normal.mp4">试播常速</a><a href="../../../../../shots/attack_3/v001/review/s02_t02_v001/half.mp4">试播半速</a><a href="../../../../../shots/attack_3/v001/review/s02_t02_v001/contact.png">四帧接触表</a></nav></figure>
+<aside><h2>对照播放</h2><p>点击下方章节跳转。试播放在两个端点之间，前后各加 0.75 秒停留。独立视频保留实际拍数。</p>
+<div class="keys">
+<button class="wide" data-at="0"><span>原片　72 帧</span><span>0.00 s</span></button>
+<button class="wide" data-at="72"><span>试播　常速</span><span>3.00 s</span></button>
+<button class="wide" data-at="113"><span>试播　半速</span><span>4.71 s</span></button>
+<button class="wide" data-at="159"><span>逐张　四个姿势</span><span>6.63 s</span></button>
+</div><p class="report" id="error" role="status"></p>
+<h2>缺失的动作</h2><p>手腕先抬高，接着右臂突然伸直。两姿之间少了肩肘前送、前臂内旋和剑尖越顶。</p>
+</aside></div>
+<section class="grid scan">
+<div>
+<div class="line"><div class="keys"><button id="trial" aria-pressed="true">试播 4 张</button><button id="source" aria-pressed="false">原片 72 帧</button></div>
+<label><input id="ruler" type="checkbox" checked> 安全边与地面</label><output id="readout"></output></div>
+<div id="screen"><img id="frame" alt="当前检查帧">
+<svg id="guides" viewBox="0 0 1280 720" aria-hidden="true"><rect x="182.5" y="22.5" width="915" height="675" stroke="#ffe0a6" stroke-dasharray="8 7" fill="none" stroke-width="1.5"/><path d="M160 630H1120M580 618V642" fill="none" stroke-width="1.5" stroke="#8cffe5"/><g fill="#142638" font-family="Consolas,monospace" font-size="20"><text x="30" y="36">24 px</text><text x="30" y="636">y = 672</text></g></svg></div>
+<div class="track"><button id="prev" aria-label="上一张">←</button><input id="slider" type="range" min="0" max="3" value="1" aria-label="查看帧序号"><button id="next" aria-label="下一张">→</button></div>
+<p class="hint" id="caption" aria-live="polite"></p></div>
+<aside><h2>直接定位原片</h2><p>帧号从 0000 起。用左右键逐张查看，或拖动滑块。</p>
+<div class="keys">
+<button data-frame="7">0007　抬腕</button><button data-frame="13">0013　截尖</button>
+<button data-frame="21">0021　高举</button><button data-frame="25">0025　回转</button>
+<button data-frame="33">0033　剑光</button><button data-frame="47">0047　拖尾</button>
+<button data-frame="48">0048　前伸</button><button data-frame="71">0071　末帧</button></div>
+<p>虚线对应 1024 画布内缩 24 px。绿线穿过双脚基准中点，两只靴底允许有透视高差。</p>
+<h2>测量结果</h2><p>005 到 006 的剑尖横移约 647 px，护手中心移动约 320 px。两张中间帧只用于试播。左前掌相对 A 最大估差 2.34 px，需用透明稿复核。</p></aside>
+</section>
+<details open><summary>面部、握剑和脚底</summary><img src="../../../../../shots/attack_3/v001/review/s02_t02_v001/details.png" alt="四张局部图，比较眼神、月牙护手和晶坠形状"></details>
+<details><summary>原片中的出框、回环与剑光</summary><img loading="lazy" src="../../../../../shots/attack_3/v001/review/s02_t02_v001/faults.png" alt="六张问题帧的上半身及剑尖"></details>
+<nav><a href="CHECK.md">复核记录</a><a href="../../../../../shots/attack_3/v001/pick/s02_t02_v001/selection.csv">试播映射</a><a href="frame_index.csv">72 帧测量表</a><a href="../../../../../shots/attack_3/v001/pick/attack_3_v004_key_selection.csv">选帧表 v004</a></nav>
+</main>
+<script>
+const $=id=>document.getElementById(id), video=document.querySelector('video')
+const pick='../../../../../shots/attack_3/v001/pick/s02_t02_v001/', raw='../../../../../shots/attack_3/v001/raw/s02_t02/src_'
+const labels=['004　K04 v013，起势，掌心向上。','005　试放 0007。剑尖完整，手腕反向上抬，眼睛接近闭合。','006　试放 0048。右臂接近伸直，护手变形，晶坠失去清晰轮廓。','007　K07 v012，手背向外，工作终帧停 2 拍。']
+const sourceNote=n=>n<=8?'蓄力后又抬剑。0008 的尖端仅余约 23 个导出像素。':n<=18?'画面最高行有剑身或尖端，未留安全边。':n<=22?'剑尖回到框内，拳仍在头顶上方。':n<=47?'反向绕剑，白色剑光与人物合在一层。':'剑光消失，右臂已经前伸，只剩接近终点的动作。'
+let isRaw=false
+const position=[1,7]
+function show(mode,i){
+ isRaw=mode
+ const idx=Number(mode),max=mode?71:3,n=Math.min(max,Math.max(0,i))
+ position[idx]=n
+ $('trial').setAttribute('aria-pressed',!mode)
+ $('source').setAttribute('aria-pressed',mode)
+ $('slider').max=max
+ $('slider').value=n
+ $('prev').disabled=n===0
+ $('next').disabled=n===max
+ const id=mode?String(n).padStart(4,'0'):'00'+(n+4)
+ $('frame').style.width=mode?'100%':'75%'
+ $('frame').src=(mode?raw:pick)+id+'.png'
+ $('frame').alt=(mode?'源帧 ':'试播 ')+id
+ $('readout').textContent=id+(mode?'  /  '+(n/24).toFixed(3)+' s':'  /  第 '+(n+7)+' 拍')
+ $('caption').textContent=mode?sourceNote(n):labels[n]
+ for(const btn of document.querySelectorAll('[data-frame]')) btn.setAttribute('aria-pressed',mode&&+btn.dataset.frame===n)
+}
+for(const btn of document.querySelectorAll('[data-at]'))btn.onclick=async()=>{
+ $('error').textContent=''
+ try{video.currentTime=+btn.dataset.at/24;await video.play()}catch{ $('error').textContent='请用视频自带的播放按钮，或打开下方独立视频。' }
+}
+for(const btn of document.querySelectorAll('[data-frame]'))btn.onclick=()=>show(true,+btn.dataset.frame)
+$('trial').onclick=()=>show(false,position[0])
+$('source').onclick=()=>show(true,position[1])
+$('slider').oninput=e=>show(isRaw,+e.target.value)
+$('ruler').onchange=e=>$('guides').style.display=e.target.checked?'':'none'
+const step=d=>show(isRaw,position[Number(isRaw)]+d)
+$('prev').onclick=()=>step(-1)
+$('next').onclick=()=>step(1)
+document.addEventListener('keydown',e=>{
+ if(e.target.matches('video,input')||e.altKey||e.ctrlKey||e.metaKey)return
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();step(e.key==='ArrowRight'?1:-1)}
+})
+show(false,1)
+</script>
+</html>

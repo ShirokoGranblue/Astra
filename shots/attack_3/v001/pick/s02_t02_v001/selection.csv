@@ -1,0 +1,5 @@
+clip,out_index,source,src_index,ticks,repair,notes
+attack_3,004,keys/flow/S2/v001/S2_01_start_K04_v013.png,,1,no,K04 v013 selected - preview from padded input
+attack_3,005,s02_t02,0007,1,yes,timing only - wrist rises and eyes close - replace
+attack_3,006,s02_t02,0048,1,yes,timing only - arm extended too early and guard changes - replace
+attack_3,007,keys/flow/S2/v001/S2_02_end_K07_v012.png,,2,no,K07 v012 review - preview from padded input

@@ -1,0 +1,4 @@
+folder,path,width,height,channels,bits,sha256,status
+refs,refs/masters/A/v005/takes/01.png,1254,1254,4,8,e41f047fe174035ddddf2e0cb1c1cf5ab4d1757c9b0aa68870ec8f092c1e624a,intermediate-01
+refs,refs/masters/A/v005/takes/02.png,1254,1254,4,8,2f1bece538b06f6e8d3cdc70e2cddb2253c721e23693d852edd5e01c3356f5ca,intermediate-02
+refs,refs/masters/A/v005/astra_idle_A_v005_imagegen.png,1254,1254,4,8,f560395fcbc804e9df5a5f5281353eecce351421b581622772b2debb644cbdee,candidate

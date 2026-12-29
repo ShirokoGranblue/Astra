@@ -1,0 +1,3 @@
+folder,path,width,height,channels,bits,sha256,status
+refs,refs/masters/A/v002/astra_idle_A_v002_imagegen.png,1448,1086,4,8,421d14101fdce2b34cb2aaa8087f043cd595881d952a4c080376b454d81e1552,candidate
+refs,refs/masters/A/v003/astra_idle_A_v003_imagegen.png,1448,1086,4,8,2dbb0b508c06bc695f89469510e7391a02dc0b3c69f5284091bb247f985f9692,candidate

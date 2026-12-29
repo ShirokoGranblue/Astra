@@ -1,0 +1,9 @@
+id,path,width,height,sha256
+v011_2048,shots/attack_3/v001/keys/candidates/K04/v011/canvas/v001/astra_attack_3_K04_v011_2048x1536.png,2048,1536,1c40b50d883ac4a49a372b8f7850ee9cb299a281286a863754661a484617a9ea
+v013_2048,shots/attack_3/v001/keys/candidates/K04/v013/canvas/v001/astra_attack_3_K04_v013_2048x1536.png,2048,1536,cb0f9c0dc7a3caaa59bb0c26b59fa2c2c56249c7b8eebcec7a6d7d370012c713
+v011_1024,shots/attack_3/v001/keys/candidates/K04/v011/canvas/v001/astra_attack_3_K04_v011_1024x768.png,1024,768,675571f185998589d24e3eb52fbcfa1f741486bd18b346e3303d5ccaaf97b0fe
+v013_1024,shots/attack_3/v001/keys/candidates/K04/v013/canvas/v001/astra_attack_3_K04_v013_1024x768.png,1024,768,99e7d1fcf8037dfe91d6c7b2797c18bb4deea8322ccb7bf79d742d71df85bf83
+input,shots/attack_3/v001/keys/candidates/K04/reference/v011-right-hand.png,1400,1050,8fe53e5cce6e73148ba96b7f6f09656bacd7b0da9eb71ff8e37de1006dfb34d9
+edit,shots/attack_3/v001/keys/candidates/K04/v013/astra_attack_3_K04_v013_imagegen.png,1448,1086,73113247333fb8ae4aae76db8f776decf4e9fbcb4c8c4e91a8084d956fa77fa6
+compare,docs/review/trial/k04/v004/compare.png,1440,548,84eb083cf08e576472db5cfd61f04fb7c64dd4fc986f3a9db34646dc1d5aad57
+full,docs/review/trial/k04/v004/full.png,1024,768,243d658c6e5660e09946f1400441763db59a2af6caa3e0e8126f530964f5df92
