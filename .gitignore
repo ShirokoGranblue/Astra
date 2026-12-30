@@ -13,3 +13,10 @@ node_modules/
 /src/**/bin/
 /tools/**/obj/
 /tools/**/bin/
+
+# Image assets (keep local)
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[wW][eE][bB][pP]
+*.[sS][vV][gG]
