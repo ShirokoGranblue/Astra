@@ -8,6 +8,7 @@ using MegaCrit.Sts2.Core.Hooks;
 using MegaCrit.Sts2.Core.Modding;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Characters;
+using MegaCrit.Sts2.Core.Nodes;
 using MegaCrit.Sts2.Core.Nodes.Combat;
 using MegaCrit.Sts2.Core.Nodes.Rooms;
 
@@ -17,7 +18,7 @@ namespace Astra;
 [HarmonyPatch]
 public static class AstraEvents
 {
-    private const string Owner = "Astra.Visuals.v001";
+    private const string Owner = "Astra.Visuals";
     private static bool initialized;
     private static bool observe;
     private static bool tracing;
@@ -34,7 +35,7 @@ public static class AstraEvents
             if (!observe) AstraMount.Load();
             patcher.PatchAll(typeof(AstraEvents).Assembly);
             initialized = true;
-            GD.Print($"[Astra] v001 {(observe ? "observe" : "ready")} local Ironclad");
+            GD.Print($"[Astra] v0.1.1 {(observe ? "observe" : "ready")} local Ironclad");
         }
         catch (Exception ex)
         {
@@ -76,6 +77,18 @@ public static class AstraEvents
 
     [HarmonyPrefix, HarmonyPatch(typeof(NCreature), nameof(NCreature._ExitTree))]
     private static void Exit(NCreature __instance) => Guard(() => Detach(__instance));
+
+    [HarmonyPostfix, HarmonyPatch(typeof(NGame), nameof(NGame._Input), typeof(InputEvent))]
+    private static void Input(NGame __instance, InputEvent __0)
+    {
+        if (Actors.Count == 0 || __0 is not InputEventKey { CtrlPressed: true, Pressed: true, Echo: false } key)
+            return;
+        Guard(() =>
+        {
+            if (__instance.GetViewport().GuiGetFocusOwner() is LineEdit or TextEdit) return;
+            foreach (var actor in Actors.Values) actor.Resize(key);
+        });
+    }
 
     [HarmonyPrefix, HarmonyPatch(typeof(NCreature), nameof(NCreature.StartDeathAnim), typeof(bool))]
     private static void Die(NCreature __instance) => Guard(() =>

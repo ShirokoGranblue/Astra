@@ -1,5 +1,16 @@
 # Astra 多线程交接
 
+## 当前交接 · 2026-12-30
+
+**已完成待机和斜劈的游戏接入。下一步从[剩余 16 招](ACTION_THREADS.md)选择一个 ID，复制开工提示。** 先并行制作 D 组七招，每个线程先出关键姿势、首尾 PNG 和提示词，待用户回片再拆帧。下文 12 月 29 日的 S2 等待状态留作历史记录。
+
+1. 读[动作标准](ACTION_PRODUCTION.md)、[手册](Astra-Flow-v1.1.md)对应动作和[视频流程](VIDEO_FRAME_WORKFLOW.md)。每招的握法、是否离地及出口单列。手册的图位与起拍是初排。
+2. 画风对齐待机 A v004 和新版三视图。常规待机出入点按[引擎帧表](review/trial/godot/v001/sources.csv)中的 `source_png`、`sha256_1024` 锁定。待机 v003 作为运动参考，实装外观来自[衔接 v002](../shots/idle_attack_3/v002/review/CHECK.md)。
+3. 只在本动作未占用的版本、条次或分段写文件。在 `docs/review/trial/<动作ID>/<分段>/vNNN/CHECK.md` 记录版本、证据和遗留项。整招用 `full`。不要从其他线程正在变的输出取端点。
+4. 汇总线程统一修改全局表、处理跨招衔接、打包及 GitHub。当前[实机包](review/trial/runtime/v002/CHECK.md)只接入两招。其他线程不安装、不提交公共源文件，不把审片速度写进全局控制器。
+
+## 旧交接 · 单手斜劈分段
+
 **2026-12-29 · 用户已通过 S1 K00～K04（组版 v009）。本线程接 S2 K04→K07，等待用户提供新视频。** 已备好 [Flow 输入 v002](../shots/attack_3/v001/keys/flow/S2/v002/)，未代提交。S3、S4 由其他线程分接。
 
 [项目规范](../AGENTS.md) · [制作手册入口](Astra-Combat-Animation-Guide.md)及[正文](Astra-Flow-v1.1.md) · [进度](PROGRESS.md) · [决策与手册例外](DECISIONS.md) · [素材清单](ASSET_LIST.md) · [问题记录](ISSUES.md)

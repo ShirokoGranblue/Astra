@@ -17,6 +17,11 @@ internal sealed class AstraMount : IDisposable
     private readonly Node2D visual;
     private readonly AnimatedSprite2D body;
     private readonly AstraDirector director;
+    private readonly float baseScale;
+    private int percent;
+    private CanvasLayer? overlay;
+    private Label? message;
+    private ulong hideAt;
     private (string Clip, int Index) last;
     private bool disposed;
 
@@ -65,7 +70,9 @@ internal sealed class AstraMount : IDisposable
         {
             body = visual.GetNode<AnimatedSprite2D>("Body");
             body.Pause();
-            visual.Scale = Vector2.One * (height / 530f);
+            baseScale = height / 530f;
+            percent = AstraScale.Read();
+            visual.Scale = Vector2.One * (baseScale * (percent / 100f));
             visual.ZIndex = original.ZIndex;
             Draw();
             host.AddChild(visual);
@@ -74,7 +81,7 @@ internal sealed class AstraMount : IDisposable
             if (original.GetParent() == host) host.MoveChild(visual, original.GetIndex() + 1);
             original.Visible = false;
             tree.ProcessFrame += Update;
-            AstraEvents.Trace($"mounted scale={visual.Scale.X:F3} position={visual.GlobalPosition}");
+            AstraEvents.Trace($"mounted scale={visual.Scale.X:F3} position={visual.GlobalPosition} percent={percent}");
         }
         catch
         {
@@ -82,6 +89,45 @@ internal sealed class AstraMount : IDisposable
             visual.QueueFree();
             throw;
         }
+    }
+
+    internal void Resize(InputEventKey key)
+    {
+        if (disposed || !owner.CanProcess() || !visual.IsVisibleInTree() ||
+            AstraScale.Adjust(key, percent) is not int next) return;
+        bool changed = next != percent;
+        percent = next;
+        visual.Scale = Vector2.One * (baseScale * (percent / 100f));
+        bool saved = !changed || AstraScale.Save(percent);
+        if (overlay == null)
+        {
+            overlay = new CanvasLayer { Name = "AstraScaleHint", Layer = 90 };
+            owner.AddChild(overlay);
+            var panel = new PanelContainer { MouseFilter = Control.MouseFilterEnum.Ignore };
+            panel.AddThemeStyleboxOverride("panel", new StyleBoxFlat {
+                BgColor = new Color("16172eed"), BorderColor = new Color("e2bd86"),
+                BorderWidthBottom = 2, BorderWidthTop = 2,
+                CornerRadiusTopLeft = 8, CornerRadiusTopRight = 8,
+                CornerRadiusBottomLeft = 8, CornerRadiusBottomRight = 8
+            });
+            overlay.AddChild(panel);
+            panel.SetAnchorsPreset(Control.LayoutPreset.CenterTop);
+            panel.OffsetLeft = -136;
+            panel.OffsetRight = 136;
+            panel.OffsetTop = 102;
+            panel.OffsetBottom = 154;
+            message = new Label {
+                HorizontalAlignment = HorizontalAlignment.Center, VerticalAlignment = VerticalAlignment.Center,
+                MouseFilter = Control.MouseFilterEnum.Ignore
+            };
+            message.AddThemeFontSizeOverride("font_size", 26);
+            message.AddThemeColorOverride("font_color", new Color("ffe4b5"));
+            panel.AddChild(message);
+        }
+        message!.Text = $"Astra   {percent}%" + (saved ? "" : "  *");
+        overlay.Visible = true;
+        hideAt = Time.GetTicksMsec() + 1300;
+        AstraEvents.Trace($"size percent={percent} saved={saved} anchor={visual.GlobalPosition}");
     }
 
     internal void Play(CardPlay play)
@@ -113,6 +159,7 @@ internal sealed class AstraMount : IDisposable
                 AstraEvents.Detach(owner);
                 return;
             }
+            if (overlay is { Visible: true } && Time.GetTicksMsec() >= hideAt) overlay.Visible = false;
             if (!owner.CanProcess()) return;
             director.Advance(owner.GetProcessDeltaTime());
             Draw();
@@ -129,6 +176,7 @@ internal sealed class AstraMount : IDisposable
         if (disposed) return;
         disposed = true;
         tree.ProcessFrame -= Update;
+        if (GodotObject.IsInstanceValid(overlay)) overlay!.QueueFree();
         if (GodotObject.IsInstanceValid(original)) original.Visible = visible;
         if (GodotObject.IsInstanceValid(visual))
         {

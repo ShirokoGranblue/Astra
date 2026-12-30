@@ -1,5 +1,11 @@
 # Astra 制作进度
 
+## 2026-12-30 · 阶段 C 已接入，准备阶段 D
+
+- 用户已认可常规待机与单手斜劈的实机效果。[待机 v003](../shots/idle/v001/review/s01_body_v003/CHECK.md)和[组版 v014](../shots/attack_3/v001/review/s01_s04_v014/CHECK.md)经[起手 v002](../shots/idle_attack_3/v002/review/CHECK.md)、[回剑 v003](../shots/idle_attack_3/v003/review/CHECK.md)统一造型。[Godot 试片](review/trial/godot/v001/CHECK.md)使用 207 张透明原画。
+- [v0.1.0 实机](review/trial/runtime/v001/CHECK.md)两场 14 次攻击请求，主斩在 154–287 ms 内触发。多击只起手一次。v0.1.1 新增[战斗缩放与保存](review/trial/runtime/v002/CHECK.md)，动作用图和战斗结算未改。
+- 下一批按[线程任务表](ACTION_THREADS.md)准备 `attack_1`、`attack_2`、`heavy_1`、`block_1`、`cast_1`、`hurt_1`、`die`。其余 9 招另排。下列分段进度为历史快照，不再执行旧的待收片步骤。
+
 ## 2026-12-29 · 第四阶段，单手斜劈分段交接
 
 **S1 K00～K04 已通过。本线程进入 S2 起斩至切入，等待用户提供新视频。** 2026-12-29 用户验收 S1 最新组版 v009。保留原始图稿与旧审片的来源记录。S2 本次只准备 Flow 输入，未提交生成。S3、S4 由其他线程分接。见[分工与验收](HANDOFF.md)。

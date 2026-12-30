@@ -1,4 +1,15 @@
-# 素材清单 · 第四阶段，单手斜劈
+# Astra 素材清单
+
+## 2026-12-30 · 并行制作只读基线
+
+| 内容 | 取用依据 |
+| --- | --- |
+| 角色、剑、站姿 | [三视图](../refs/cel/v001/)、[无鞘剑 v004](../refs/cel/weapon/v004/)、[待机 A v004](../refs/masters/A/v004/canvas/v001/)、[低血 B v005](../refs/masters/B/v005/canvas/v001/) |
+| 运动与造型 | [待机 v003](../shots/idle/v001/review/s01_body_v003/CHECK.md)、[斜劈 v014](../shots/attack_3/v001/review/s01_s04_v014/CHECK.md)、[衔接起手 v002](../shots/idle_attack_3/v002/review/CHECK.md)、[收势 v003](../shots/idle_attack_3/v003/review/CHECK.md) |
+| 正在播放的帧 | [207 行清单与 SHA-256](review/trial/godot/v001/sources.csv)。衔接 v002 的 96 张待机和 24 张起手，v014 的 69 张斜劈，衔接 v003 的 11 张斜劈和 7 张收势 |
+| 预览与包 | [Godot](../lab/project.godot)、[实机 v001](review/trial/runtime/v001/CHECK.md)、[缩放 v002](review/trial/runtime/v002/CHECK.md)、[安装包](../dist/runtime_v002/Astra-v0.1.1.zip) |
+
+## 归档 · 单手斜劈分段
 
 ### 2026-12-29 · S1 通过，S2 等待新原片
 

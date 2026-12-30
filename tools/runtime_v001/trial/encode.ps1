@@ -56,4 +56,4 @@ $table = for ($j=0;$j -lt $count;$j++) {
     $f = $rows[$indices[$j]]
     [pscustomobject]@{output=$j; source=$f.index; time_us=$f.us; clip=$f.clip; cel=$f.cel}
 }
-$table | Export-Csv -NoTypeInformation -LiteralPath ([IO.Path]::ChangeExtension($Destination,'.csv'))
+$table | Export-Csv -LiteralPath ([IO.Path]::ChangeExtension($Destination,'.csv'))

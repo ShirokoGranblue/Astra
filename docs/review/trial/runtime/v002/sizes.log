@@ -1,0 +1,135 @@
+ASTRA 6513 assets validated=207
+[Astra] v0.1.1 ready local Ironclad
+ASTRA_DRIVER 6987 init
+ASTRA_DRIVER 10188 waiting menu
+ASTRA_DRIVER 16279 waiting menu
+ASTRA_DRIVER 21434 menu ready
+ASTRA_DRIVER 24022 new singleplayer run shouldSave=false
+ASTRA_DRIVER 30697 started room=MapRoom
+ASTRA_DRIVER 31394 enter monster
+ASTRA 31694 enter node=783160461112 bounds=(242, 278) position=(-121, -278) body=Visuals parent=Ironclad scale=(1, 1)
+ASTRA 31697 mounted scale=0.525 position=(960, 540) percent=100
+ASTRA_DRIVER 32429 room entered
+ASTRA_DRIVER 32430 waiting actionable turn
+ASTRA_FILM 1280x720 Rgb8
+ASTRA_SIZE start percent=100 local=(0, 0) floor=(0, 0) bounds=(-121, -278), (242, 278) hint=
+ASTRA_SIZE plain percent=100 local=(0, 0) floor=(0, 0) bounds=(-121, -278), (242, 278) hint=
+ASTRA 38131 size percent=95 saved=True anchor=(480, 740)
+ASTRA 38132 size percent=90 saved=True anchor=(480, 740)
+ASTRA 38133 size percent=85 saved=True anchor=(480, 740)
+ASTRA 38140 size percent=80 saved=True anchor=(480, 740)
+ASTRA 38147 size percent=75 saved=True anchor=(480, 740)
+ASTRA 38152 size percent=70 saved=True anchor=(480, 740)
+ASTRA 38153 size percent=70 saved=True anchor=(480, 740)
+ASTRA 38153 size percent=70 saved=True anchor=(480, 740)
+ASTRA_SIZE min percent=70 local=(0, 0) floor=(0, 0) bounds=(-121, -278), (242, 278) hint=True
+ASTRA 38833 size percent=100 saved=True anchor=(480, 740)
+ASTRA_SIZE reset percent=100 local=(0, 0) floor=(0, 0) bounds=(-121, -278), (242, 278) hint=True
+ASTRA 39593 size percent=105 saved=True anchor=(480, 740)
+ASTRA 39594 size percent=110 saved=True anchor=(480, 740)
+ASTRA 39603 size percent=115 saved=True anchor=(480, 740)
+ASTRA 39609 size percent=120 saved=True anchor=(480, 740)
+ASTRA 39629 size percent=125 saved=True anchor=(480, 740)
+ASTRA 39635 size percent=130 saved=True anchor=(480, 740)
+ASTRA 39641 size percent=135 saved=True anchor=(480, 740)
+ASTRA 39647 size percent=140 saved=True anchor=(480, 740)
+ASTRA 39654 size percent=145 saved=True anchor=(480, 740)
+ASTRA 39660 size percent=150 saved=True anchor=(480, 740)
+ASTRA 39660 size percent=150 saved=True anchor=(480, 740)
+ASTRA 39660 size percent=150 saved=True anchor=(480, 740)
+ASTRA_SIZE max percent=150 local=(0, 0) floor=(0, 0) bounds=(-121, -278), (242, 278) hint=True
+ASTRA 40346 size percent=145 saved=True anchor=(480, 740)
+ASTRA_SIZE step percent=145 local=(0, 0) floor=(0, 0) bounds=(-121, -278), (242, 278) hint=True
+ASTRA 41073 size percent=100 saved=True anchor=(480, 740)
+ASTRA 41074 size percent=105 saved=True anchor=(480, 740)
+ASTRA 41075 size percent=110 saved=True anchor=(480, 740)
+ASTRA 41076 size percent=115 saved=True anchor=(480, 740)
+ASTRA 41076 size percent=120 saved=True anchor=(480, 740)
+ASTRA_SIZE saved percent=120 local=(0, 0) floor=(0, 0) bounds=(-121, -278), (242, 278) hint=True
+ASTRA_SIZE PASS
+ASTRA_DRIVER 42914 turn=1 hp=80 energy=3 hand=StrikeIronclad,StrikeIronclad,StrikeIronclad,DefendIronclad,DefendIronclad
+ASTRA_DRIVER 42915 request StrikeIronclad
+ASTRA 42952 play type=Attack card=CARD.STRIKE_IRONCLAD play=34925244
+ASTRA 42953 swing pending=False
+ASTRA 42961 trigger Attack
+ASTRA_DRIVER 42966 enqueued=True
+ASTRA_DRIVER 43070 enemy1 hp=44->38
+ASTRA 43078 damage card=CARD.STRIKE_IRONCLAD
+ASTRA 43109 contact attack_3/030
+ASTRA_DRIVER 43235 request StrikeIronclad
+ASTRA_DRIVER 43236 enqueued=True
+ASTRA_DRIVER 43307 played StrikeIronclad
+ASTRA 43311 play type=Attack card=CARD.STRIKE_IRONCLAD play=12005734
+ASTRA 43311 swing pending=True
+ASTRA 43312 trigger Attack
+ASTRA_DRIVER 43443 enemy1 hp=38->32
+ASTRA 43444 damage card=CARD.STRIKE_IRONCLAD
+ASTRA 43481 contact attack_3/030
+ASTRA_DRIVER 43575 request StrikeIronclad
+ASTRA_DRIVER 43576 enqueued=True
+ASTRA_DRIVER 43667 played StrikeIronclad
+ASTRA 43670 play type=Attack card=CARD.STRIKE_IRONCLAD play=29730401
+ASTRA 43670 swing pending=True
+ASTRA 43671 trigger Attack
+ASTRA_DRIVER 43801 enemy1 hp=32->26
+ASTRA 43802 damage card=CARD.STRIKE_IRONCLAD
+ASTRA 43841 contact attack_3/030
+ASTRA_DRIVER 44025 played StrikeIronclad
+ASTRA_DRIVER 45847 end turn
+ASTRA_DRIVER 45863 waiting actionable turn
+ASTRA_DRIVER 47462 ironclad hp=80->68
+ASTRA 47463 trigger Hit
+ASTRA 47463 received
+ASTRA_FILM frames=662
+ASTRA_DRIVER 51243 turn=2 hp=68 energy=3 hand=DefendIronclad,DefendIronclad,StrikeIronclad,StrikeIronclad,Bash,TwinStrike
+ASTRA_DRIVER 51243 request TwinStrike
+ASTRA 51246 play type=Attack card=CARD.TWIN_STRIKE play=66513616
+ASTRA 51246 swing pending=False
+ASTRA 51247 trigger Attack
+ASTRA_DRIVER 51248 enqueued=True
+ASTRA 51409 contact attack_3/030
+ASTRA_DRIVER 51411 enemy1 hp=26->21
+ASTRA 51412 damage card=CARD.TWIN_STRIKE
+ASTRA 51627 trigger Attack
+ASTRA_DRIVER 51794 enemy1 hp=21->16
+ASTRA 51795 damage card=CARD.TWIN_STRIKE
+ASTRA_DRIVER 52017 played TwinStrike
+ASTRA_DRIVER 52110 request Bash
+ASTRA 52115 play type=Attack card=CARD.BASH play=8887229
+ASTRA 52115 swing pending=False
+ASTRA 52117 trigger Attack
+ASTRA_DRIVER 52117 enqueued=True
+ASTRA 52276 contact attack_3/030
+ASTRA_DRIVER 52278 enemy1 hp=16->8
+ASTRA 52280 damage card=CARD.BASH
+ASTRA_DRIVER 52768 played Bash
+ASTRA_DRIVER 54943 end turn
+ASTRA_DRIVER 54944 waiting actionable turn
+ASTRA_DRIVER 56574 ironclad hp=68->62
+ASTRA 56575 trigger Hit
+ASTRA 56575 received
+ASTRA_DRIVER 56797 enemy1 block=0->5
+ASTRA_DRIVER 61490 turn=3 hp=62 energy=3 hand=StrikeIronclad,DefendIronclad,DefendIronclad,DefendIronclad,Bash
+ASTRA_DRIVER 61490 request Bash
+ASTRA 61494 play type=Attack card=CARD.BASH play=33841890
+ASTRA 61494 swing pending=False
+ASTRA 61495 trigger Attack
+ASTRA_DRIVER 61495 enqueued=True
+ASTRA 61656 contact attack_3/030
+ASTRA_DRIVER 61658 enemy1 block=5->0
+ASTRA_DRIVER 61658 enemy1 hp=8->1
+ASTRA 61659 damage card=CARD.BASH
+ASTRA_DRIVER 62147 played Bash
+ASTRA_DRIVER 62358 request StrikeIronclad
+ASTRA 62361 play type=Attack card=CARD.STRIKE_IRONCLAD play=606584
+ASTRA 62361 swing pending=False
+ASTRA 62361 trigger Attack
+ASTRA_DRIVER 62361 enqueued=True
+ASTRA 62523 contact attack_3/030
+ASTRA_DRIVER 62524 enemy1 hp=1->0
+ASTRA 62526 damage card=CARD.STRIKE_IRONCLAD
+ASTRA_DRIVER 62529 enemy1 died
+ASTRA_DRIVER 62539 played StrikeIronclad
+ASTRA_DRIVER 62571 ironclad hp=62->68
+ASTRA_DRIVER 64641 done hp=68
+ASTRA 82978 detached

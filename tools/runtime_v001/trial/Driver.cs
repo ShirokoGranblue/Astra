@@ -85,6 +85,8 @@ public static class Driver {
                     foreach(var enemy in player.Creature.CombatState!.Enemies)Watch(enemy,"enemy"+(++n));
                 }
                 await Wait(i==0 ? 3.05 : 1.75);
+                if (i == 0 && Allowed() && OS.GetCmdlineArgs().Contains("--astra-scale-test"))
+                    await ScaleTrial.Run(player, Wait);
                 if (i == 1 && Allowed() && OS.GetCmdlineArgs().Contains("--astra-twin")) {
                     // Test-only combat hand. This never touches the run deck.
                     var twin = player.Creature.CombatState!.CreateCard<TwinStrike>(player);

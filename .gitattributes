@@ -1,4 +1,5 @@
 # Keep reproducible inputs and review tables stable across Windows checkouts.
+AGENTS.md whitespace=cr-at-eol
 lab/** text=auto eol=lf
 lab/Start_Astra.cmd text eol=crlf
 lab/**/*.png binary
@@ -10,3 +11,4 @@ src/runtime_v001/** text=auto eol=lf
 tools/runtime_v001/** text=auto eol=lf
 tools/godot_pilot_v001/** text=auto eol=lf
 dist/runtime_v002/*.zip binary
+dist/runtime_v002/SHA256SUMS.txt text eol=lf

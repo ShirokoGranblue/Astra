@@ -1,5 +1,7 @@
 /build/
 /output/
+/dist/runtime_v001/
+/dist/runtime_v002/Astra/
 /.temp/
 /docs/review/trial/**/*.zip
 __pycache__/

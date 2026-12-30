@@ -40,11 +40,10 @@
 
 ## 复核
 
-从项目根目录运行以下命令。第一条在本机核对版本、编译和复验现有 PCK，去掉 `-ReusePack` 可用本地 Godot 重建。两条均不会安装或启动游戏。
+这是 v0.1.0 的归档，源码对应提交 `a7244fc`。保有本机旧包时可在当前仓库复核其历史证据。当前源代码和构建脚本已更新到 [v0.1.1](../v002/CHECK.md)。
 
 ```powershell
-pwsh -NoProfile -File tools/runtime_v001/build.ps1 -ReusePack
-pwsh -NoProfile -File tools/runtime_v001/tests/evidence.ps1
+pwsh -NoProfile -File tools/runtime_v001/tests/evidence.ps1 -Version v001
 ```
 
 [测试驱动源码](../../../../../tools/runtime_v001/trial/Driver.cs)与[录像采样](../../../../../tools/runtime_v001/trial/Recorder.cs)单独存放，仅在专用测试数据目录和明确的测试参数下运行。下一阶段由用户验收决定，未启动新动作制作。

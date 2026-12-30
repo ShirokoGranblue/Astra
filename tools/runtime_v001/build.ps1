@@ -7,7 +7,7 @@ param(
 $ErrorActionPreference = 'Stop'
 $root = (Resolve-Path (Join-Path $PSScriptRoot '../..')).Path
 $work = Join-Path $root 'output/runtime_v001'
-$out = Join-Path $root 'dist/runtime_v001/Astra'
+$out = Join-Path $root 'dist/runtime_v002/Astra'
 $data = Join-Path $Game 'data_sts2_windows_x86_64'
 $release = Get-Content (Join-Path $Game 'release_info.json') -Raw | ConvertFrom-Json
 $baseline = Get-Content (Join-Path $root 'versions.txt')
@@ -38,10 +38,27 @@ $manifest = Get-Content -Raw "$out/Astra.json" | ConvertFrom-Json
 if ($manifest.id -ne 'Astra' -or !$manifest.has_dll -or !$manifest.has_pck -or $manifest.affects_gameplay -ne $false) {
     throw 'Bad manifest'
 }
+if ([Text.Encoding]::UTF8.GetString([IO.File]::ReadAllBytes("$out/Astra.dll")) -match '(?i)[a-z]:[/\\]Users[/\\]') {
+    throw 'Astra.dll includes a local debugging path.'
+}
 $summary = foreach ($file in $names) {
     $hash = Get-FileHash -LiteralPath "$out/$file"
     "$($hash.Hash)  $file"
 }
 $summary | Set-Content "$out/../SHA256SUMS.txt" -Encoding ascii
+$archive = Join-Path (Split-Path $out) "Astra-v$($manifest.version).zip"
+$temp = Join-Path $work "Astra-$([guid]::NewGuid()).zip"
+[IO.Compression.ZipFile]::CreateFromDirectory($out, $temp, [IO.Compression.CompressionLevel]::Optimal, $true)
+$zip = [IO.Compression.ZipFile]::OpenRead($temp)
+try {
+    if ($zip.Entries.Count -ne 3) { throw 'Unexpected file count' }
+    foreach ($entry in $zip.Entries) {
+        if ($entry.FullName -notmatch '^Astra/Astra\.(dll|json|pck)$') { throw 'Unexpected archive path' }
+        $stream = $entry.Open()
+        try { $hash = (Get-FileHash -InputStream $stream).Hash } finally { $stream.Dispose() }
+        if ("$hash  $($entry.Name)" -notin $summary) { throw 'Archive copy mismatch' }
+    }
+} finally { $zip.Dispose() }
+[IO.File]::Move($temp, $archive, $true)
 $summary
 Write-Host "Verified local trial for $($release.version) at $out"

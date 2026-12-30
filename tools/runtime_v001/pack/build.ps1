@@ -5,7 +5,7 @@ param([string]$Godot, [switch]$VerifyOnly)
 $ErrorActionPreference = 'Stop'
 $root = (Resolve-Path (Join-Path $PSScriptRoot '../../..')).Path
 $work = Join-Path $root 'output/runtime_v001/pack'
-$package = Join-Path $root 'dist/runtime_v001/Astra/Astra.pck'
+$package = Join-Path $root 'dist/runtime_v002/Astra/Astra.pck'
 $lab = Join-Path $root 'lab/mods/Astra'
 if (!$Godot) {
     $Godot = Join-Path $root 'output/godot_pilot_v001/editor/Godot_v4.5.1-stable_mono_win64/Godot_v4.5.1-stable_mono_win64_console.exe'
