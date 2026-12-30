@@ -1,0 +1,12 @@
+# Keep reproducible inputs and review tables stable across Windows checkouts.
+lab/** text=auto eol=lf
+lab/Start_Astra.cmd text eol=crlf
+lab/**/*.png binary
+shots/idle_attack_3/v002/** text=auto eol=lf
+shots/idle_attack_3/v003/** text=auto eol=lf
+docs/review/trial/runtime/** text=auto eol=lf
+docs/review/trial/godot/** text=auto eol=lf
+src/runtime_v001/** text=auto eol=lf
+tools/runtime_v001/** text=auto eol=lf
+tools/godot_pilot_v001/** text=auto eol=lf
+dist/runtime_v002/*.zip binary

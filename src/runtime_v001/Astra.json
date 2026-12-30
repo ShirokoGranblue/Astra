@@ -1,0 +1,12 @@
+{
+  "id": "Astra",
+  "name": "Astra · 铁甲战士",
+  "author": "Astra",
+  "version": "0.1.0",
+  "description": "本机铁甲战士战斗外观试用版，包含待机和单手斜劈。保留原游戏出牌和伤害逻辑。",
+  "has_pck": true,
+  "has_dll": true,
+  "affects_gameplay": false,
+  "dependencies": [],
+  "min_game_version": "0.115.0"
+}

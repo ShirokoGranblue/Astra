@@ -1,0 +1,34 @@
+{
+  "after": {
+    "buffer": 10002112,
+    "texture": 656409088,
+    "video": 675853280
+  },
+  "before": {
+    "buffer": 7873276,
+    "texture": 4194304,
+    "video": 13382548
+  },
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "failures": 0,
+  "frame_p50_ms": 5.471,
+  "frame_p95_ms": 17.508,
+  "load_ms": 1710,
+  "loaded": {
+    "buffer": 10001872,
+    "texture": 656278016,
+    "video": 675721968
+  },
+  "renderer": "mobile",
+  "run_seconds": 6.962457,
+  "step_count": 921,
+  "wall_hits_ms": [
+    377.353,
+    378.934,
+    378.093,
+    366.613,
+    379.314,
+    374.277,
+    368.323
+  ]
+}

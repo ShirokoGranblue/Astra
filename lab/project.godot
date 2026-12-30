@@ -1,0 +1,23 @@
+; Astra animation lab. Independent of the installed game.
+config_version=5
+
+[application]
+config/name="Astra • 动画试片"
+run/main_scene="res://Preview.tscn"
+config/features=PackedStringArray("4.5", "Mobile")
+boot_splash/bg_color=Color(0.043, 0.065, 0.127, 1)
+boot_splash/show_image=false
+run/max_fps=144
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+window/vsync/vsync_mode=1
+
+[rendering]
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
+textures/default_filters/use_nearest_mipmap_filter=false
+environment/defaults/default_clear_color=Color(0.043,0.065,0.127,1)

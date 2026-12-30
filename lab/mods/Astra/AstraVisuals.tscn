@@ -1,0 +1,20 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="SpriteFrames" path="res://mods/Astra/AstraFrames.tres" id="1_frames"]
+
+[node name="AstraVisuals" type="Node2D"]
+
+[node name="Shadow" type="Sprite2D" parent="."]
+
+[node name="FxBack" type="Node2D" parent="."]
+
+[node name="Body" type="AnimatedSprite2D" parent="."]
+texture_filter = 2
+position = Vector2(-448, -672)
+sprite_frames = ExtResource("1_frames")
+animation = &"idle"
+centered = false
+
+[node name="FxFront" type="Node2D" parent="."]
+
+[node name="Debug" type="Node2D" parent="."]

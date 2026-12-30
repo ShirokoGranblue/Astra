@@ -1,0 +1,93 @@
+{
+  "1024": {
+    "replayed_A001": "421bfb1a5e90c4be42f71778ca2705c84c18fdf5a3cbded8537738edae34e6dd",
+    "replayed_idle_097": "b77ce516eda3b72f81fc1a315d64624189417d9bf6d2206c953a932b671f12b5",
+    "idle_unique": 96
+  },
+  "2048": {
+    "replayed_A001": "a9bcc573ffb6fd02b68aa532ba53154de49211721ee24c497021526abf0138f3",
+    "replayed_idle_097": "2eefcfb7d03f64e36cde29f948b28d89c29c5e73bb0fa5ed1daa78bdb60d0a6f",
+    "idle_unique": 96
+  },
+  "idle_master_range": {
+    "head": [
+      1.897,
+      7.077
+    ],
+    "body.buckle": [
+      1.923,
+      6.44
+    ],
+    "rig.ahoge": [
+      11.219,
+      10.222
+    ],
+    "rig.hair_end": [
+      34.742,
+      14.882
+    ],
+    "rig.skirt_l_tip": [
+      58.121,
+      34.376
+    ],
+    "rig.tail_tip": [
+      83.074,
+      42.055
+    ],
+    "rig.wing_l": [
+      29.466,
+      58.363
+    ],
+    "rig.wing_r": [
+      26.549,
+      57.817
+    ],
+    "blade.fist": [
+      9.149,
+      12.291
+    ],
+    "blade.tip": [
+      20.821,
+      24.269
+    ],
+    "far.leftHand": [
+      23.982,
+      13.125
+    ]
+  },
+  "head": {
+    "old": 16.6091,
+    "new": 0.922,
+    "reduction": 94.45
+  },
+  "armor": {
+    "old": 19.4207,
+    "new": 1.1338,
+    "reduction": 94.16
+  },
+  "hair": {
+    "old": 31.2833,
+    "new": 2.7705,
+    "reduction": 91.14
+  },
+  "belt_skirt": {
+    "old": 23.0515,
+    "new": 2.7516,
+    "reduction": 88.06
+  },
+  "wing": {
+    "old": 6.9855,
+    "new": 1.3712,
+    "reduction": 80.37
+  },
+  "cloak": {
+    "old": 26.1094,
+    "new": 3.6257,
+    "reduction": 86.11
+  },
+  "full": {
+    "old": 5.8762,
+    "new": 2.1422,
+    "reduction": 63.55
+  }
+}

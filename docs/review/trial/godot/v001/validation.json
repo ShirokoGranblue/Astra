@@ -1,0 +1,37 @@
+{
+  "source": {
+    "textures": 207,
+    "crop_bounds": [
+      27,
+      27,
+      848,
+      675
+    ],
+    "phase_distribution": {
+      "1": 30,
+      "79": 28,
+      "32": 19,
+      "56": 19
+    }
+  },
+  "captured": {
+    "exposures": 840,
+    "main_contacts": [
+      419,
+      584,
+      681
+    ]
+  },
+  "normal": {
+    "fps": 96,
+    "frames": 840,
+    "seconds": 8.75,
+    "max_stage_mae": 3.0202
+  },
+  "half": {
+    "fps": 48,
+    "frames": 840,
+    "seconds": 17.5,
+    "max_stage_mae": 2.9024
+  }
+}
