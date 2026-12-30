@@ -1,0 +1,964 @@
+{
+  "1024": {
+    "width": 1024,
+    "count": 96,
+    "unique_pixels": 96,
+    "reference": {
+      "R_x": 380.5,
+      "R_y": 673.5,
+      "L_x": 515.0,
+      "L_y": 670.5,
+      "heel_L_x": 484.5,
+      "heel_L_y": 666.5,
+      "crown_y": 172.0,
+      "chin_y": 239,
+      "head_height": 67.0,
+      "head_units": 7.46269,
+      "R_calf_width": 21.5,
+      "L_calf_width": 20.5,
+      "tip_x": 130.5,
+      "tip_y": 618.5,
+      "guard_x": 325.1761,
+      "guard_y": 425.5282,
+      "blade_len": 274.1111,
+      "tip_clear": 53.5,
+      "blade_axis_samples": 300
+    },
+    "reference_sha256": "18a5a3cb312b1fe6ebf12b3f6a0cc17ba37851035d094a9e73239c81f793001a",
+    "median_rgba_mae": 0.4739393,
+    "unique_file_sha256": 96,
+    "unique_pixel_sha256": 96,
+    "range": {
+      "frame": [
+        1,
+        96
+      ],
+      "source": [
+        0,
+        95
+      ],
+      "pts": [
+        0.0,
+        3.958333
+      ],
+      "from_frame": [
+        1,
+        96
+      ],
+      "max_alpha": [
+        255,
+        255
+      ],
+      "components1": [
+        1,
+        1
+      ],
+      "island_pixels1": [
+        0,
+        0
+      ],
+      "min_margin1": [
+        93,
+        93
+      ],
+      "components8": [
+        1,
+        1
+      ],
+      "island_pixels8": [
+        0,
+        0
+      ],
+      "left": [
+        130,
+        130
+      ],
+      "top": [
+        140,
+        143
+      ],
+      "right": [
+        357,
+        377
+      ],
+      "bottom": [
+        93,
+        93
+      ],
+      "min_margin8": [
+        93,
+        93
+      ],
+      "R_x": [
+        380.5,
+        380.5
+      ],
+      "R_y": [
+        673.5,
+        673.5
+      ],
+      "L_x": [
+        515.0,
+        515.0
+      ],
+      "L_y": [
+        670.5,
+        670.5
+      ],
+      "heel_L_x": [
+        484.5,
+        484.5
+      ],
+      "heel_L_y": [
+        666.5,
+        666.5
+      ],
+      "crown_y": [
+        170.0,
+        173.0
+      ],
+      "chin_y": [
+        237,
+        240
+      ],
+      "head_height": [
+        66.0,
+        67.0
+      ],
+      "head_units": [
+        7.44776,
+        7.59091
+      ],
+      "R_calf_width": [
+        22.5,
+        22.5
+      ],
+      "L_calf_width": [
+        22.0,
+        22.0
+      ],
+      "tip_x": [
+        132.5,
+        132.5
+      ],
+      "tip_y": [
+        616.5,
+        616.5
+      ],
+      "guard_x": [
+        325.1393,
+        325.1393
+      ],
+      "guard_y": [
+        425.4016,
+        425.4016
+      ],
+      "blade_len": [
+        271.3457,
+        271.3457
+      ],
+      "tip_clear": [
+        55.5,
+        55.5
+      ],
+      "blade_axis_samples": [
+        300,
+        300
+      ],
+      "rgb_mae": [
+        0.2155423,
+        0.9068019
+      ],
+      "alpha_mae": [
+        0.1141065,
+        0.5801646
+      ],
+      "rgba_mae": [
+        0.1912845,
+        0.8250777
+      ],
+      "hair_mae": [
+        1.29943,
+        6.227491
+      ],
+      "face_mae": [
+        0.120347,
+        0.578474
+      ],
+      "chest_mae": [
+        0.10008,
+        0.976418
+      ],
+      "wing_left_mae": [
+        0.063848,
+        4.272508
+      ],
+      "wing_right_mae": [
+        0.059249,
+        3.600694
+      ],
+      "tail_mae": [
+        0.616341,
+        3.358774
+      ],
+      "lining_mae": [
+        0.528798,
+        4.957982
+      ],
+      "cape_mae": [
+        1.209891,
+        6.563808
+      ],
+      "speed_over_median": [
+        0.40361,
+        1.74089
+      ],
+      "rank_fastest": [
+        1,
+        96
+      ],
+      "motion_cos": [
+        0.83295,
+        0.96989
+      ],
+      "R_offset": [
+        0.0,
+        0.0
+      ],
+      "R_step": [
+        0.0,
+        0.0
+      ],
+      "L_offset": [
+        0.0,
+        0.0
+      ],
+      "L_step": [
+        0.0,
+        0.0
+      ],
+      "heel_L_offset": [
+        0.0,
+        0.0
+      ],
+      "heel_L_step": [
+        0.0,
+        0.0
+      ],
+      "tip_offset": [
+        2.82843,
+        2.82843
+      ],
+      "tip_step": [
+        0.0,
+        0.0
+      ],
+      "guard_offset": [
+        0.13184,
+        0.13184
+      ],
+      "guard_step": [
+        0.0,
+        0.0
+      ],
+      "head_delta_pct": [
+        -0.2001,
+        1.7181
+      ]
+    },
+    "seam": [
+      {
+        "from_frame": 93,
+        "frame": 94,
+        "rgb_mae": 0.5222532,
+        "alpha_mae": 0.3160833,
+        "rgba_mae": 0.4707108,
+        "speed_over_median": 0.99319,
+        "rank_fastest": 49,
+        "motion_cos": 0.96619
+      },
+      {
+        "from_frame": 94,
+        "frame": 95,
+        "rgb_mae": 0.5106443,
+        "alpha_mae": 0.3032201,
+        "rgba_mae": 0.4587882,
+        "speed_over_median": 0.96803,
+        "rank_fastest": 52,
+        "motion_cos": 0.96782
+      },
+      {
+        "from_frame": 95,
+        "frame": 96,
+        "rgb_mae": 0.484425,
+        "alpha_mae": 0.2773743,
+        "rgba_mae": 0.4326623,
+        "speed_over_median": 0.91291,
+        "rank_fastest": 58,
+        "motion_cos": 0.96148
+      },
+      {
+        "from_frame": 96,
+        "frame": 1,
+        "rgb_mae": 0.4559428,
+        "alpha_mae": 0.2548625,
+        "rgba_mae": 0.4056727,
+        "speed_over_median": 0.85596,
+        "rank_fastest": 63,
+        "motion_cos": 0.95954
+      },
+      {
+        "from_frame": 1,
+        "frame": 2,
+        "rgb_mae": 0.421858,
+        "alpha_mae": 0.2288284,
+        "rgba_mae": 0.3736006,
+        "speed_over_median": 0.78829,
+        "rank_fastest": 69,
+        "motion_cos": 0.95993
+      },
+      {
+        "from_frame": 2,
+        "frame": 3,
+        "rgb_mae": 0.3769383,
+        "alpha_mae": 0.197595,
+        "rgba_mae": 0.3321025,
+        "speed_over_median": 0.70073,
+        "rank_fastest": 81,
+        "motion_cos": 0.95794
+      },
+      {
+        "from_frame": 3,
+        "frame": 4,
+        "rgb_mae": 0.3242327,
+        "alpha_mae": 0.1627604,
+        "rgba_mae": 0.2838647,
+        "speed_over_median": 0.59895,
+        "rank_fastest": 89,
+        "motion_cos": 0.9508
+      }
+    ],
+    "fastest": [
+      {
+        "from_frame": 47,
+        "frame": 48,
+        "rgb_mae": 0.9068019,
+        "alpha_mae": 0.5799052,
+        "rgba_mae": 0.8250777,
+        "speed_over_median": 1.74089,
+        "rank_fastest": 1,
+        "motion_cos": 0.94936
+      },
+      {
+        "from_frame": 48,
+        "frame": 49,
+        "rgb_mae": 0.9063055,
+        "alpha_mae": 0.5801646,
+        "rgba_mae": 0.8247703,
+        "speed_over_median": 1.74024,
+        "rank_fastest": 2,
+        "motion_cos": 0.9452
+      },
+      {
+        "from_frame": 46,
+        "frame": 47,
+        "rgb_mae": 0.9034916,
+        "alpha_mae": 0.5790482,
+        "rgba_mae": 0.8223807,
+        "speed_over_median": 1.7352,
+        "rank_fastest": 3,
+        "motion_cos": 0.94843
+      },
+      {
+        "from_frame": 45,
+        "frame": 46,
+        "rgb_mae": 0.8862996,
+        "alpha_mae": 0.5689888,
+        "rgba_mae": 0.8069719,
+        "speed_over_median": 1.70269,
+        "rank_fastest": 4,
+        "motion_cos": 0.94874
+      },
+      {
+        "from_frame": 49,
+        "frame": 50,
+        "rgb_mae": 0.8864178,
+        "alpha_mae": 0.5630608,
+        "rgba_mae": 0.8055785,
+        "speed_over_median": 1.69975,
+        "rank_fastest": 5,
+        "motion_cos": 0.94751
+      }
+    ],
+    "slowest": [
+      {
+        "from_frame": 6,
+        "frame": 7,
+        "rgb_mae": 0.2169278,
+        "alpha_mae": 0.1143545,
+        "rgba_mae": 0.1912845,
+        "speed_over_median": 0.40361,
+        "rank_fastest": 96,
+        "motion_cos": 0.86955
+      },
+      {
+        "from_frame": 7,
+        "frame": 8,
+        "rgb_mae": 0.2155423,
+        "alpha_mae": 0.1291148,
+        "rgba_mae": 0.1939354,
+        "speed_over_median": 0.4092,
+        "rank_fastest": 95,
+        "motion_cos": 0.83295
+      },
+      {
+        "from_frame": 5,
+        "frame": 6,
+        "rgb_mae": 0.2370381,
+        "alpha_mae": 0.1141065,
+        "rgba_mae": 0.2063052,
+        "speed_over_median": 0.4353,
+        "rank_fastest": 94,
+        "motion_cos": 0.90368
+      },
+      {
+        "from_frame": 8,
+        "frame": 9,
+        "rgb_mae": 0.2266138,
+        "alpha_mae": 0.1473757,
+        "rgba_mae": 0.2068043,
+        "speed_over_median": 0.43635,
+        "rank_fastest": 93,
+        "motion_cos": 0.85015
+      },
+      {
+        "from_frame": 9,
+        "frame": 10,
+        "rgb_mae": 0.2452571,
+        "alpha_mae": 0.1678327,
+        "rgba_mae": 0.225901,
+        "speed_over_median": 0.47665,
+        "rank_fastest": 92,
+        "motion_cos": 0.88401
+      }
+    ],
+    "review_frames": {
+      "foot_drift": [],
+      "alpha_islands": [],
+      "margins_below_target": [],
+      "sword": [],
+      "head_estimate": [],
+      "identical": []
+    }
+  },
+  "2048": {
+    "width": 2048,
+    "count": 96,
+    "unique_pixels": 96,
+    "reference": {
+      "R_x": 761.0,
+      "R_y": 1347.5,
+      "L_x": 1031.0,
+      "L_y": 1340.5,
+      "heel_L_x": 969.0,
+      "heel_L_y": 1334.5,
+      "crown_y": 345.0,
+      "chin_y": 479,
+      "head_height": 134.0,
+      "head_units": 7.45522,
+      "R_calf_width": 41.5,
+      "L_calf_width": 40.5,
+      "tip_x": 260.5,
+      "tip_y": 1237.5,
+      "guard_x": 650.6289,
+      "guard_y": 850.9111,
+      "blade_len": 549.2281,
+      "tip_clear": 106.5,
+      "blade_axis_samples": 300
+    },
+    "reference_sha256": "a309f48892902f5d94a8b0b2288623b36756dc054c6e31a140475b5d28c43267",
+    "median_rgba_mae": 0.494211,
+    "unique_file_sha256": 96,
+    "unique_pixel_sha256": 96,
+    "range": {
+      "frame": [
+        1,
+        96
+      ],
+      "source": [
+        0,
+        95
+      ],
+      "pts": [
+        0.0,
+        3.958333
+      ],
+      "from_frame": [
+        1,
+        96
+      ],
+      "max_alpha": [
+        255,
+        255
+      ],
+      "components1": [
+        1,
+        1
+      ],
+      "island_pixels1": [
+        0,
+        0
+      ],
+      "min_margin1": [
+        186,
+        186
+      ],
+      "components8": [
+        1,
+        1
+      ],
+      "island_pixels8": [
+        0,
+        0
+      ],
+      "left": [
+        260,
+        260
+      ],
+      "top": [
+        280,
+        286
+      ],
+      "right": [
+        715,
+        755
+      ],
+      "bottom": [
+        187,
+        187
+      ],
+      "min_margin8": [
+        187,
+        187
+      ],
+      "R_x": [
+        761.0,
+        761.0
+      ],
+      "R_y": [
+        1347.5,
+        1347.5
+      ],
+      "L_x": [
+        1031.0,
+        1031.0
+      ],
+      "L_y": [
+        1340.5,
+        1340.5
+      ],
+      "heel_L_x": [
+        969.0,
+        969.0
+      ],
+      "heel_L_y": [
+        1334.5,
+        1334.5
+      ],
+      "crown_y": [
+        341.0,
+        347.0
+      ],
+      "chin_y": [
+        474,
+        480
+      ],
+      "head_height": [
+        132.5,
+        134.0
+      ],
+      "head_units": [
+        7.45522,
+        7.54135
+      ],
+      "R_calf_width": [
+        44.0,
+        44.0
+      ],
+      "L_calf_width": [
+        43.0,
+        44.0
+      ],
+      "tip_x": [
+        262.5,
+        262.5
+      ],
+      "tip_y": [
+        1235.5,
+        1235.5
+      ],
+      "guard_x": [
+        650.1575,
+        650.1575
+      ],
+      "guard_y": [
+        850.8425,
+        850.8425
+      ],
+      "blade_len": [
+        546.1133,
+        546.1133
+      ],
+      "tip_clear": [
+        108.5,
+        108.5
+      ],
+      "blade_axis_samples": [
+        300,
+        300
+      ],
+      "rgb_mae": [
+        0.2300457,
+        0.9423778
+      ],
+      "alpha_mae": [
+        0.1158244,
+        0.5836477
+      ],
+      "rgba_mae": [
+        0.2034858,
+        0.8526953
+      ],
+      "hair_mae": [
+        1.338093,
+        6.37297
+      ],
+      "face_mae": [
+        0.130221,
+        0.656496
+      ],
+      "chest_mae": [
+        0.113779,
+        1.130596
+      ],
+      "wing_left_mae": [
+        0.067244,
+        4.352074
+      ],
+      "wing_right_mae": [
+        0.063599,
+        3.644058
+      ],
+      "tail_mae": [
+        0.666787,
+        3.46825
+      ],
+      "lining_mae": [
+        0.560093,
+        5.021728
+      ],
+      "cape_mae": [
+        1.290266,
+        6.877537
+      ],
+      "speed_over_median": [
+        0.41174,
+        1.72537
+      ],
+      "rank_fastest": [
+        1,
+        96
+      ],
+      "motion_cos": [
+        0.83292,
+        0.9701
+      ],
+      "R_offset": [
+        0.0,
+        0.0
+      ],
+      "R_step": [
+        0.0,
+        0.0
+      ],
+      "L_offset": [
+        0.0,
+        0.0
+      ],
+      "L_step": [
+        0.0,
+        0.0
+      ],
+      "heel_L_offset": [
+        0.0,
+        0.0
+      ],
+      "heel_L_step": [
+        0.0,
+        0.0
+      ],
+      "tip_offset": [
+        2.82843,
+        2.82843
+      ],
+      "tip_step": [
+        0.0,
+        0.0
+      ],
+      "guard_offset": [
+        0.47637,
+        0.47637
+      ],
+      "guard_step": [
+        0.0,
+        0.0
+      ],
+      "head_delta_pct": [
+        0.0,
+        1.1553
+      ]
+    },
+    "seam": [
+      {
+        "from_frame": 93,
+        "frame": 94,
+        "rgb_mae": 0.5489925,
+        "alpha_mae": 0.3193363,
+        "rgba_mae": 0.4915784,
+        "speed_over_median": 0.99467,
+        "rank_fastest": 49,
+        "motion_cos": 0.96624
+      },
+      {
+        "from_frame": 94,
+        "frame": 95,
+        "rgb_mae": 0.5361999,
+        "alpha_mae": 0.305693,
+        "rgba_mae": 0.4785732,
+        "speed_over_median": 0.96836,
+        "rank_fastest": 52,
+        "motion_cos": 0.96821
+      },
+      {
+        "from_frame": 95,
+        "frame": 96,
+        "rgb_mae": 0.5091426,
+        "alpha_mae": 0.2795264,
+        "rgba_mae": 0.4517385,
+        "speed_over_median": 0.91406,
+        "rank_fastest": 58,
+        "motion_cos": 0.96116
+      },
+      {
+        "from_frame": 96,
+        "frame": 1,
+        "rgb_mae": 0.4801544,
+        "alpha_mae": 0.2569828,
+        "rgba_mae": 0.4243615,
+        "speed_over_median": 0.85866,
+        "rank_fastest": 64,
+        "motion_cos": 0.95978
+      },
+      {
+        "from_frame": 1,
+        "frame": 2,
+        "rgb_mae": 0.444524,
+        "alpha_mae": 0.2306747,
+        "rgba_mae": 0.3910617,
+        "speed_over_median": 0.79128,
+        "rank_fastest": 69,
+        "motion_cos": 0.95989
+      },
+      {
+        "from_frame": 2,
+        "frame": 3,
+        "rgb_mae": 0.3980663,
+        "alpha_mae": 0.1994963,
+        "rgba_mae": 0.3484238,
+        "speed_over_median": 0.70501,
+        "rank_fastest": 81,
+        "motion_cos": 0.95809
+      },
+      {
+        "from_frame": 3,
+        "frame": 4,
+        "rgb_mae": 0.3447827,
+        "alpha_mae": 0.1646732,
+        "rgba_mae": 0.2997553,
+        "speed_over_median": 0.60653,
+        "rank_fastest": 89,
+        "motion_cos": 0.95009
+      }
+    ],
+    "fastest": [
+      {
+        "from_frame": 48,
+        "frame": 49,
+        "rgb_mae": 0.9423778,
+        "alpha_mae": 0.5836477,
+        "rgba_mae": 0.8526953,
+        "speed_over_median": 1.72537,
+        "rank_fastest": 1,
+        "motion_cos": 0.94526
+      },
+      {
+        "from_frame": 47,
+        "frame": 48,
+        "rgb_mae": 0.9416979,
+        "alpha_mae": 0.5833499,
+        "rgba_mae": 0.8521109,
+        "speed_over_median": 1.72418,
+        "rank_fastest": 2,
+        "motion_cos": 0.9494
+      },
+      {
+        "from_frame": 46,
+        "frame": 47,
+        "rgb_mae": 0.9385388,
+        "alpha_mae": 0.5831203,
+        "rgba_mae": 0.8496842,
+        "speed_over_median": 1.71927,
+        "rank_fastest": 3,
+        "motion_cos": 0.94852
+      },
+      {
+        "from_frame": 49,
+        "frame": 50,
+        "rgb_mae": 0.9224606,
+        "alpha_mae": 0.5671002,
+        "rgba_mae": 0.8336205,
+        "speed_over_median": 1.68677,
+        "rank_fastest": 4,
+        "motion_cos": 0.94732
+      },
+      {
+        "from_frame": 45,
+        "frame": 46,
+        "rgb_mae": 0.9200983,
+        "alpha_mae": 0.5725578,
+        "rgba_mae": 0.8332132,
+        "speed_over_median": 1.68595,
+        "rank_fastest": 5,
+        "motion_cos": 0.94883
+      }
+    ],
+    "slowest": [
+      {
+        "from_frame": 6,
+        "frame": 7,
+        "rgb_mae": 0.2327063,
+        "alpha_mae": 0.1158244,
+        "rgba_mae": 0.2034858,
+        "speed_over_median": 0.41174,
+        "rank_fastest": 96,
+        "motion_cos": 0.87008
+      },
+      {
+        "from_frame": 7,
+        "frame": 8,
+        "rgb_mae": 0.2300457,
+        "alpha_mae": 0.1307062,
+        "rgba_mae": 0.2052108,
+        "speed_over_median": 0.41523,
+        "rank_fastest": 95,
+        "motion_cos": 0.83292
+      },
+      {
+        "from_frame": 8,
+        "frame": 9,
+        "rgb_mae": 0.2413869,
+        "alpha_mae": 0.1492214,
+        "rgba_mae": 0.2183456,
+        "speed_over_median": 0.44181,
+        "rank_fastest": 94,
+        "motion_cos": 0.84977
+      },
+      {
+        "from_frame": 5,
+        "frame": 6,
+        "rgb_mae": 0.2538675,
+        "alpha_mae": 0.1158803,
+        "rgba_mae": 0.2193707,
+        "speed_over_median": 0.44388,
+        "rank_fastest": 93,
+        "motion_cos": 0.904
+      },
+      {
+        "from_frame": 9,
+        "frame": 10,
+        "rgb_mae": 0.2607081,
+        "alpha_mae": 0.1695995,
+        "rgba_mae": 0.2379309,
+        "speed_over_median": 0.48144,
+        "rank_fastest": 92,
+        "motion_cos": 0.8842
+      }
+    ],
+    "review_frames": {
+      "foot_drift": [],
+      "alpha_islands": [],
+      "margins_below_target": [],
+      "sword": [],
+      "head_estimate": [],
+      "identical": []
+    }
+  },
+  "method": {
+    "units": "Native file pixels. Frame numbers start at 1. Source starts at 0.",
+    "contact": "Midpoint of lowest contiguous alpha >= 128 foreground row per foot.",
+    "anatomy": "Crown and chin estimated from alpha and skin color, calf width from dark stocking cross-section. Inspect visually.",
+    "sword": "Leftmost alpha >= 128 blade tip to centroid of blue stone. 300 coverage samples.",
+    "motion": "Full-canvas 8-bit MAE on premultiplied RGB and alpha from previous to current frame. Rank 1 is fastest. Circular comparison includes 96 to 1.",
+    "motion_cos": "Cosine between two successive 256x192 low-pass difference images, evaluated at from_frame.",
+    "windows_1024": {
+      "hair": [
+        283,
+        223,
+        381,
+        393
+      ],
+      "face": [
+        417,
+        183,
+        495,
+        245
+      ],
+      "chest": [
+        416,
+        256,
+        493,
+        313
+      ],
+      "wing_left": [
+        188,
+        250,
+        281,
+        435
+      ],
+      "wing_right": [
+        552,
+        253,
+        649,
+        426
+      ],
+      "tail": [
+        549,
+        492,
+        726,
+        657
+      ],
+      "lining": [
+        195,
+        539,
+        352,
+        668
+      ],
+      "cape": [
+        508,
+        420,
+        563,
+        579
+      ]
+    }
+  }
+}

@@ -1,0 +1,1420 @@
+{
+  "1024": {
+    "width": 1024,
+    "count": 96,
+    "unique_pixels": 96,
+    "reference": {
+      "R_x": 380.5,
+      "R_y": 673.5,
+      "L_x": 515.0,
+      "L_y": 670.5,
+      "heel_L_x": 484.5,
+      "heel_L_y": 666.5,
+      "crown_y": 172.0,
+      "chin_y": 239,
+      "head_height": 67.0,
+      "head_units": 7.46269,
+      "R_calf_width": 21.5,
+      "L_calf_width": 20.5,
+      "edge_x": 129.5,
+      "edge_y": 619.0,
+      "edge_len": 275.1735,
+      "blade_deg": 135.32453,
+      "stone_x": 457.6364,
+      "stone_y": 272.6818,
+      "tip_x": 130.5,
+      "tip_y": 618.5,
+      "guard_x": 325.1761,
+      "guard_y": 425.5282,
+      "blade_len": 274.1111,
+      "tip_clear": 53.5,
+      "blade_axis_samples": 300
+    },
+    "reference_sha256": "18a5a3cb312b1fe6ebf12b3f6a0cc17ba37851035d094a9e73239c81f793001a",
+    "median_rgba_mae": 0.6536114,
+    "unique_file_sha256": 96,
+    "unique_pixel_sha256": 96,
+    "range": {
+      "frame": [
+        1,
+        96
+      ],
+      "source": [
+        0,
+        95
+      ],
+      "pts": [
+        0.0,
+        3.958333
+      ],
+      "from_frame": [
+        1,
+        96
+      ],
+      "max_alpha": [
+        255,
+        255
+      ],
+      "components1": [
+        1,
+        1
+      ],
+      "island_pixels1": [
+        0,
+        0
+      ],
+      "min_margin1": [
+        93,
+        93
+      ],
+      "components8": [
+        1,
+        1
+      ],
+      "island_pixels8": [
+        0,
+        0
+      ],
+      "left": [
+        120,
+        130
+      ],
+      "top": [
+        142,
+        143
+      ],
+      "right": [
+        357,
+        377
+      ],
+      "bottom": [
+        93,
+        93
+      ],
+      "min_margin8": [
+        93,
+        93
+      ],
+      "R_x": [
+        380.5,
+        380.5
+      ],
+      "R_y": [
+        673.5,
+        673.5
+      ],
+      "L_x": [
+        515.0,
+        515.0
+      ],
+      "L_y": [
+        670.5,
+        670.5
+      ],
+      "heel_L_x": [
+        484.5,
+        484.5
+      ],
+      "heel_L_y": [
+        666.5,
+        666.5
+      ],
+      "crown_y": [
+        170.0,
+        173.0
+      ],
+      "chin_y": [
+        236,
+        239
+      ],
+      "head_height": [
+        65.0,
+        67.0
+      ],
+      "head_units": [
+        7.46269,
+        7.70769
+      ],
+      "R_calf_width": [
+        22.5,
+        22.5
+      ],
+      "L_calf_width": [
+        22.0,
+        22.0
+      ],
+      "edge_x": [
+        120.5,
+        130.5
+      ],
+      "edge_y": [
+        607.0,
+        619.0
+      ],
+      "edge_len": [
+        273.3135,
+        275.0582
+      ],
+      "blade_deg": [
+        135.17177,
+        136.794
+      ],
+      "stone_x": [
+        457.5,
+        458.56
+      ],
+      "stone_y": [
+        269.9082,
+        273.1863
+      ],
+      "tip_x": [
+        122.5,
+        133.5
+      ],
+      "tip_y": [
+        603.5,
+        617.5
+      ],
+      "guard_x": [
+        320.3033,
+        325.3571
+      ],
+      "guard_y": [
+        419.0246,
+        425.6774
+      ],
+      "blade_len": [
+        268.4985,
+        272.2808
+      ],
+      "tip_clear": [
+        54.5,
+        68.5
+      ],
+      "blade_axis_samples": [
+        300,
+        300
+      ],
+      "rgb_mae": [
+        0.2272224,
+        1.1907357
+      ],
+      "alpha_mae": [
+        0.1115087,
+        0.8009008
+      ],
+      "rgba_mae": [
+        0.198294,
+        1.093277
+      ],
+      "hair_mae": [
+        1.41163,
+        6.881122
+      ],
+      "face_mae": [
+        0.172301,
+        1.87133
+      ],
+      "temple_mae": [
+        0.29676,
+        3.084168
+      ],
+      "grip_mae": [
+        1.037326,
+        9.559136
+      ],
+      "free_hand_mae": [
+        1.501,
+        9.776538
+      ],
+      "blade_mae": [
+        0.039095,
+        3.374368
+      ],
+      "chest_mae": [
+        0.135908,
+        2.564992
+      ],
+      "wing_left_mae": [
+        0.063848,
+        4.272508
+      ],
+      "wing_right_mae": [
+        0.046571,
+        4.254022
+      ],
+      "tail_mae": [
+        0.616341,
+        3.359759
+      ],
+      "lining_mae": [
+        0.692725,
+        5.20155
+      ],
+      "cape_mae": [
+        1.15,
+        6.677559
+      ],
+      "speed_over_median": [
+        0.30338,
+        1.67267
+      ],
+      "rank_fastest": [
+        1,
+        96
+      ],
+      "motion_cos": [
+        0.81584,
+        0.97129
+      ],
+      "R_offset": [
+        0.0,
+        0.0
+      ],
+      "R_step": [
+        0.0,
+        0.0
+      ],
+      "L_offset": [
+        0.0,
+        0.0
+      ],
+      "L_step": [
+        0.0,
+        0.0
+      ],
+      "heel_L_offset": [
+        0.0,
+        0.0
+      ],
+      "heel_L_step": [
+        0.0,
+        0.0
+      ],
+      "tip_offset": [
+        2.23607,
+        16.55295
+      ],
+      "tip_step": [
+        0.0,
+        3.20156
+      ],
+      "edge_offset": [
+        0.5,
+        15.0
+      ],
+      "edge_step": [
+        0.0,
+        1.5
+      ],
+      "guard_offset": [
+        0.06999,
+        8.12656
+      ],
+      "guard_step": [
+        0.0,
+        0.71908
+      ],
+      "stone_offset": [
+        0.04903,
+        2.90494
+      ],
+      "stone_step": [
+        0.0,
+        0.49037
+      ],
+      "angle_step": [
+        0.0,
+        0.19381
+      ],
+      "span_error": [
+        0.00475,
+        0.87395
+      ],
+      "span_step": [
+        0.0,
+        1.1358
+      ],
+      "head_step": [
+        0.0,
+        1.0
+      ],
+      "neck_step": [
+        0.0,
+        1.0
+      ],
+      "head_delta_pct": [
+        0.0,
+        3.283
+      ]
+    },
+    "correlation_y": {
+      "crown_y": 0.95264,
+      "chin_y": 0.96457
+    },
+    "median_edge_length": 274.18745,
+    "seam": [
+      {
+        "from_frame": 93,
+        "frame": 94,
+        "rgb_mae": 0.7500691,
+        "alpha_mae": 0.4954007,
+        "rgba_mae": 0.686402,
+        "speed_over_median": 1.05017,
+        "rank_fastest": 43,
+        "motion_cos": 0.96946,
+        "guard_step": 0.42448,
+        "edge_step": 1.0,
+        "angle_step": 0.06054,
+        "span_step": 0.8264,
+        "head_step": 0.0,
+        "stone_step": 0.15958,
+        "neck_step": 0.1595
+      },
+      {
+        "from_frame": 94,
+        "frame": 95,
+        "rgb_mae": 0.7140477,
+        "alpha_mae": 0.4626439,
+        "rgba_mae": 0.6511968,
+        "speed_over_median": 0.99631,
+        "rank_fastest": 50,
+        "motion_cos": 0.96843,
+        "guard_step": 0.46813,
+        "edge_step": 1.5,
+        "angle_step": 0.1278,
+        "span_step": 1.1358,
+        "head_step": 0.0,
+        "stone_step": 0.31883,
+        "neck_step": 0.8409
+      },
+      {
+        "from_frame": 95,
+        "frame": 96,
+        "rgb_mae": 0.6595845,
+        "alpha_mae": 0.4175479,
+        "rgba_mae": 0.5990753,
+        "speed_over_median": 0.91656,
+        "rank_fastest": 55,
+        "motion_cos": 0.96632,
+        "guard_step": 0.34582,
+        "edge_step": 1.0,
+        "angle_step": 0.07621,
+        "span_step": 0.7913,
+        "head_step": 1.0,
+        "stone_step": 0.06234,
+        "neck_step": 0.0588
+      },
+      {
+        "from_frame": 96,
+        "frame": 1,
+        "rgb_mae": 0.6007729,
+        "alpha_mae": 0.3712896,
+        "rgba_mae": 0.543402,
+        "speed_over_median": 0.83138,
+        "rank_fastest": 63,
+        "motion_cos": 0.96347,
+        "guard_step": 0.18921,
+        "edge_step": 0.5,
+        "angle_step": 0.03602,
+        "span_step": 0.3067,
+        "head_step": 0.0,
+        "stone_step": 0.29341,
+        "neck_step": 0.2874
+      },
+      {
+        "from_frame": 1,
+        "frame": 2,
+        "rgb_mae": 0.5313356,
+        "alpha_mae": 0.3208631,
+        "rgba_mae": 0.4787175,
+        "speed_over_median": 0.73242,
+        "rank_fastest": 70,
+        "motion_cos": 0.96201,
+        "guard_step": 0.25014,
+        "edge_step": 0.5,
+        "angle_step": 0.02423,
+        "span_step": 0.2806,
+        "head_step": 0.0,
+        "stone_step": 0.0,
+        "neck_step": 0.0
+      },
+      {
+        "from_frame": 2,
+        "frame": 3,
+        "rgb_mae": 0.4552248,
+        "alpha_mae": 0.2655716,
+        "rgba_mae": 0.4078115,
+        "speed_over_median": 0.62394,
+        "rank_fastest": 84,
+        "motion_cos": 0.95739,
+        "guard_step": 0.14142,
+        "edge_step": 1.0,
+        "angle_step": 0.11754,
+        "span_step": 0.7102,
+        "head_step": 0.0,
+        "stone_step": 0.0,
+        "neck_step": 0.0
+      },
+      {
+        "from_frame": 3,
+        "frame": 4,
+        "rgb_mae": 0.3671769,
+        "alpha_mae": 0.2057482,
+        "rgba_mae": 0.3268197,
+        "speed_over_median": 0.50002,
+        "rank_fastest": 90,
+        "motion_cos": 0.94553,
+        "guard_step": 0.20054,
+        "edge_step": 0.5,
+        "angle_step": 0.03233,
+        "span_step": 0.3549,
+        "head_step": 0.0,
+        "stone_step": 0.0,
+        "neck_step": 0.0
+      }
+    ],
+    "fastest": [
+      {
+        "from_frame": 46,
+        "frame": 47,
+        "rgb_mae": 1.1907357,
+        "alpha_mae": 0.8009008,
+        "rgba_mae": 1.093277,
+        "speed_over_median": 1.67267,
+        "rank_fastest": 1,
+        "motion_cos": 0.95254,
+        "guard_step": 0.49559,
+        "edge_step": 1.41421,
+        "angle_step": 0.19324,
+        "span_step": 0.1084,
+        "head_step": 0.0,
+        "stone_step": 0.0,
+        "neck_step": 0.0
+      },
+      {
+        "from_frame": 47,
+        "frame": 48,
+        "rgb_mae": 1.1816864,
+        "alpha_mae": 0.7930463,
+        "rgba_mae": 1.0845264,
+        "speed_over_median": 1.65928,
+        "rank_fastest": 2,
+        "motion_cos": 0.95292,
+        "guard_step": 0.4822,
+        "edge_step": 1.11803,
+        "angle_step": 0.12104,
+        "span_step": 0.443,
+        "head_step": 0.0,
+        "stone_step": 0.30444,
+        "neck_step": 0.7583
+      },
+      {
+        "from_frame": 45,
+        "frame": 46,
+        "rgb_mae": 1.1797358,
+        "alpha_mae": 0.7914302,
+        "rgba_mae": 1.0826594,
+        "speed_over_median": 1.65643,
+        "rank_fastest": 3,
+        "motion_cos": 0.95272,
+        "guard_step": 0.71908,
+        "edge_step": 1.0,
+        "angle_step": 0.00024,
+        "span_step": 0.6841,
+        "head_step": 0.0,
+        "stone_step": 0.17799,
+        "neck_step": 0.1509
+      },
+      {
+        "from_frame": 48,
+        "frame": 49,
+        "rgb_mae": 1.1645224,
+        "alpha_mae": 0.780791,
+        "rgba_mae": 1.0685895,
+        "speed_over_median": 1.6349,
+        "rank_fastest": 4,
+        "motion_cos": 0.94905,
+        "guard_step": 0.52478,
+        "edge_step": 1.5,
+        "angle_step": 0.11533,
+        "span_step": 1.112,
+        "head_step": 1.0,
+        "stone_step": 0.24168,
+        "neck_step": 0.2108
+      },
+      {
+        "from_frame": 44,
+        "frame": 45,
+        "rgb_mae": 1.1559914,
+        "alpha_mae": 0.7788658,
+        "rgba_mae": 1.06171,
+        "speed_over_median": 1.62438,
+        "rank_fastest": 5,
+        "motion_cos": 0.95483,
+        "guard_step": 0.39569,
+        "edge_step": 1.11803,
+        "angle_step": 0.13846,
+        "span_step": 0.4333,
+        "head_step": 0.0,
+        "stone_step": 0.36844,
+        "neck_step": 0.3171
+      }
+    ],
+    "slowest": [
+      {
+        "from_frame": 5,
+        "frame": 6,
+        "rgb_mae": 0.2272224,
+        "alpha_mae": 0.1115087,
+        "rgba_mae": 0.198294,
+        "speed_over_median": 0.30338,
+        "rank_fastest": 96,
+        "motion_cos": 0.88984,
+        "guard_step": 0.0,
+        "edge_step": 0.0,
+        "angle_step": 0.0,
+        "span_step": 0.0,
+        "head_step": 0.0,
+        "stone_step": 0.0,
+        "neck_step": 0.0
+      },
+      {
+        "from_frame": 6,
+        "frame": 7,
+        "rgb_mae": 0.2305832,
+        "alpha_mae": 0.1293627,
+        "rgba_mae": 0.2052781,
+        "speed_over_median": 0.31407,
+        "rank_fastest": 95,
+        "motion_cos": 0.84841,
+        "guard_step": 0.14102,
+        "edge_step": 0.0,
+        "angle_step": 0.02912,
+        "span_step": 0.0227,
+        "head_step": 0.0,
+        "stone_step": 0.0,
+        "neck_step": 0.0
+      },
+      {
+        "from_frame": 7,
+        "frame": 8,
+        "rgb_mae": 0.2594888,
+        "alpha_mae": 0.1684901,
+        "rgba_mae": 0.2367392,
+        "speed_over_median": 0.3622,
+        "rank_fastest": 94,
+        "motion_cos": 0.81584,
+        "guard_step": 0.08936,
+        "edge_step": 0.0,
+        "angle_step": 0.01857,
+        "span_step": 0.0102,
+        "head_step": 0.0,
+        "stone_step": 0.15402,
+        "neck_step": 0.1012
+      },
+      {
+        "from_frame": 4,
+        "frame": 5,
+        "rgb_mae": 0.285408,
+        "alpha_mae": 0.1513176,
+        "rgba_mae": 0.2518854,
+        "speed_over_median": 0.38537,
+        "rank_fastest": 93,
+        "motion_cos": 0.92455,
+        "guard_step": 0.0,
+        "edge_step": 0.0,
+        "angle_step": 0.0,
+        "span_step": 0.0,
+        "head_step": 0.0,
+        "stone_step": 0.0,
+        "neck_step": 0.0
+      },
+      {
+        "from_frame": 8,
+        "frame": 9,
+        "rgb_mae": 0.2963732,
+        "alpha_mae": 0.2066053,
+        "rgba_mae": 0.2739312,
+        "speed_over_median": 0.4191,
+        "rank_fastest": 92,
+        "motion_cos": 0.86666,
+        "guard_step": 0.14791,
+        "edge_step": 1.11803,
+        "angle_step": 0.19381,
+        "span_step": 0.4257,
+        "head_step": 0.0,
+        "stone_step": 0.07525,
+        "neck_step": 0.0205
+      }
+    ],
+    "review_frames": {
+      "foot_drift": [],
+      "alpha_islands": [],
+      "margins_below_target": [],
+      "sword": [],
+      "sword_length": [],
+      "sword_jump": [],
+      "head_jump": [],
+      "motion_jump": [],
+      "head_estimate": [
+        25,
+        37,
+        74,
+        75,
+        76,
+        80,
+        81,
+        82,
+        83
+      ],
+      "identical": []
+    }
+  },
+  "2048": {
+    "width": 2048,
+    "count": 96,
+    "unique_pixels": 96,
+    "reference": {
+      "R_x": 761.0,
+      "R_y": 1347.5,
+      "L_x": 1031.0,
+      "L_y": 1340.5,
+      "heel_L_x": 969.0,
+      "heel_L_y": 1334.5,
+      "crown_y": 345.0,
+      "chin_y": 479,
+      "head_height": 134.0,
+      "head_units": 7.45522,
+      "R_calf_width": 41.5,
+      "L_calf_width": 40.5,
+      "edge_x": 258.5,
+      "edge_y": 1239.0,
+      "edge_len": 551.7047,
+      "blade_deg": 135.29668,
+      "stone_x": 915.2898,
+      "stone_y": 545.2557,
+      "tip_x": 260.5,
+      "tip_y": 1237.5,
+      "guard_x": 650.6289,
+      "guard_y": 850.9111,
+      "blade_len": 549.2281,
+      "tip_clear": 106.5,
+      "blade_axis_samples": 300
+    },
+    "reference_sha256": "a309f48892902f5d94a8b0b2288623b36756dc054c6e31a140475b5d28c43267",
+    "median_rgba_mae": 0.6836675,
+    "unique_file_sha256": 96,
+    "unique_pixel_sha256": 96,
+    "range": {
+      "frame": [
+        1,
+        96
+      ],
+      "source": [
+        0,
+        95
+      ],
+      "pts": [
+        0.0,
+        3.958333
+      ],
+      "from_frame": [
+        1,
+        96
+      ],
+      "max_alpha": [
+        255,
+        255
+      ],
+      "components1": [
+        1,
+        1
+      ],
+      "island_pixels1": [
+        0,
+        0
+      ],
+      "min_margin1": [
+        186,
+        186
+      ],
+      "components8": [
+        1,
+        1
+      ],
+      "island_pixels8": [
+        0,
+        0
+      ],
+      "left": [
+        240,
+        261
+      ],
+      "top": [
+        284,
+        285
+      ],
+      "right": [
+        715,
+        755
+      ],
+      "bottom": [
+        187,
+        187
+      ],
+      "min_margin8": [
+        187,
+        187
+      ],
+      "R_x": [
+        761.0,
+        761.0
+      ],
+      "R_y": [
+        1347.5,
+        1347.5
+      ],
+      "L_x": [
+        1031.0,
+        1031.0
+      ],
+      "L_y": [
+        1340.5,
+        1340.5
+      ],
+      "heel_L_x": [
+        969.0,
+        969.0
+      ],
+      "heel_L_y": [
+        1334.5,
+        1334.5
+      ],
+      "crown_y": [
+        340.5,
+        346.0
+      ],
+      "chin_y": [
+        472,
+        479
+      ],
+      "head_height": [
+        131.5,
+        133.5
+      ],
+      "head_units": [
+        7.4794,
+        7.63118
+      ],
+      "R_calf_width": [
+        44.0,
+        44.0
+      ],
+      "L_calf_width": [
+        43.0,
+        44.0
+      ],
+      "edge_x": [
+        240.5,
+        261.5
+      ],
+      "edge_y": [
+        1214.0,
+        1238.0
+      ],
+      "edge_len": [
+        548.1362,
+        549.5609
+      ],
+      "blade_deg": [
+        135.16321,
+        136.78943
+      ],
+      "stone_x": [
+        914.8568,
+        916.8779
+      ],
+      "stone_y": [
+        539.7857,
+        546.1948
+      ],
+      "tip_x": [
+        242.5,
+        263.5
+      ],
+      "tip_y": [
+        1211.5,
+        1236.5
+      ],
+      "guard_x": [
+        640.4094,
+        650.6367
+      ],
+      "guard_y": [
+        838.1285,
+        851.4258
+      ],
+      "blade_len": [
+        544.4421,
+        547.5095
+      ],
+      "tip_clear": [
+        107.5,
+        132.5
+      ],
+      "blade_axis_samples": [
+        300,
+        300
+      ],
+      "rgb_mae": [
+        0.2427049,
+        1.2455906
+      ],
+      "alpha_mae": [
+        0.1132822,
+        0.8074579
+      ],
+      "rgba_mae": [
+        0.2103492,
+        1.1360575
+      ],
+      "hair_mae": [
+        1.483358,
+        7.111206
+      ],
+      "face_mae": [
+        0.191274,
+        2.080852
+      ],
+      "temple_mae": [
+        0.329689,
+        3.441814
+      ],
+      "grip_mae": [
+        1.060031,
+        10.439426
+      ],
+      "free_hand_mae": [
+        1.618654,
+        10.231808
+      ],
+      "blade_mae": [
+        0.040032,
+        3.413066
+      ],
+      "chest_mae": [
+        0.146417,
+        2.944449
+      ],
+      "wing_left_mae": [
+        0.067244,
+        4.352074
+      ],
+      "wing_right_mae": [
+        0.050686,
+        4.326303
+      ],
+      "tail_mae": [
+        0.666763,
+        3.469237
+      ],
+      "lining_mae": [
+        0.726195,
+        5.26593
+      ],
+      "cape_mae": [
+        1.223885,
+        6.982697
+      ],
+      "speed_over_median": [
+        0.30768,
+        1.66171
+      ],
+      "rank_fastest": [
+        1,
+        96
+      ],
+      "motion_cos": [
+        0.81703,
+        0.97109
+      ],
+      "R_offset": [
+        0.0,
+        0.0
+      ],
+      "R_step": [
+        0.0,
+        0.0
+      ],
+      "L_offset": [
+        0.0,
+        0.0
+      ],
+      "L_step": [
+        0.0,
+        0.0
+      ],
+      "heel_L_offset": [
+        0.0,
+        0.0
+      ],
+      "heel_L_step": [
+        0.0,
+        0.0
+      ],
+      "tip_offset": [
+        1.41421,
+        31.06445
+      ],
+      "tip_step": [
+        0.0,
+        3.0
+      ],
+      "edge_offset": [
+        2.23607,
+        30.80584
+      ],
+      "edge_step": [
+        0.0,
+        2.5
+      ],
+      "guard_offset": [
+        0.3356,
+        16.34913
+      ],
+      "guard_step": [
+        0.04113,
+        1.13523
+      ],
+      "stone_offset": [
+        0.11815,
+        5.69587
+      ],
+      "stone_step": [
+        0.0,
+        0.53317
+      ],
+      "angle_step": [
+        0.0009,
+        0.14749
+      ],
+      "span_error": [
+        0.01035,
+        0.76345
+      ],
+      "span_step": [
+        0.0001,
+        1.3721
+      ],
+      "head_step": [
+        0.0,
+        1.0
+      ],
+      "neck_step": [
+        0.0,
+        1.0
+      ],
+      "head_delta_pct": [
+        0.3243,
+        2.3602
+      ]
+    },
+    "correlation_y": {
+      "crown_y": 0.99194,
+      "chin_y": 0.99162
+    },
+    "median_edge_length": 548.89965,
+    "seam": [
+      {
+        "from_frame": 93,
+        "frame": 94,
+        "rgb_mae": 0.7926221,
+        "alpha_mae": 0.5010538,
+        "rgba_mae": 0.7197301,
+        "speed_over_median": 1.05275,
+        "rank_fastest": 43,
+        "motion_cos": 0.96956,
+        "guard_step": 0.88571,
+        "edge_step": 1.41421,
+        "angle_step": 0.05703,
+        "span_step": 0.1949,
+        "head_step": 1.0,
+        "stone_step": 0.11424,
+        "neck_step": 0.1064
+      },
+      {
+        "from_frame": 94,
+        "frame": 95,
+        "rgb_mae": 0.7544889,
+        "alpha_mae": 0.4682382,
+        "rgba_mae": 0.6829263,
+        "speed_over_median": 0.99892,
+        "rank_fastest": 49,
+        "motion_cos": 0.96874,
+        "guard_step": 0.70538,
+        "edge_step": 1.80278,
+        "angle_step": 0.11123,
+        "span_step": 0.33,
+        "head_step": 0.0,
+        "stone_step": 0.50105,
+        "neck_step": 0.539
+      },
+      {
+        "from_frame": 95,
+        "frame": 96,
+        "rgb_mae": 0.697018,
+        "alpha_mae": 0.4217513,
+        "rgba_mae": 0.6282013,
+        "speed_over_median": 0.91887,
+        "rank_fastest": 55,
+        "motion_cos": 0.96596,
+        "guard_step": 0.72106,
+        "edge_step": 1.41421,
+        "angle_step": 0.07309,
+        "span_step": 0.1151,
+        "head_step": 0.0,
+        "stone_step": 0.18516,
+        "neck_step": 0.1847
+      },
+      {
+        "from_frame": 96,
+        "frame": 1,
+        "rgb_mae": 0.6356293,
+        "alpha_mae": 0.3753163,
+        "rgba_mae": 0.5705511,
+        "speed_over_median": 0.83454,
+        "rank_fastest": 63,
+        "motion_cos": 0.96355,
+        "guard_step": 0.52723,
+        "edge_step": 1.41421,
+        "angle_step": 0.09309,
+        "span_step": 0.0844,
+        "head_step": 0.0,
+        "stone_step": 0.13273,
+        "neck_step": 0.1321
+      },
+      {
+        "from_frame": 1,
+        "frame": 2,
+        "rgb_mae": 0.5625545,
+        "alpha_mae": 0.3247665,
+        "rgba_mae": 0.5031075,
+        "speed_over_median": 0.7359,
+        "rank_fastest": 70,
+        "motion_cos": 0.96205,
+        "guard_step": 0.52969,
+        "edge_step": 1.0,
+        "angle_step": 0.02188,
+        "span_step": 0.9043,
+        "head_step": 0.0,
+        "stone_step": 0.24477,
+        "neck_step": 0.233
+      },
+      {
+        "from_frame": 2,
+        "frame": 3,
+        "rgb_mae": 0.4819679,
+        "alpha_mae": 0.2690659,
+        "rgba_mae": 0.4287424,
+        "speed_over_median": 0.62712,
+        "rank_fastest": 84,
+        "motion_cos": 0.95713,
+        "guard_step": 0.32841,
+        "edge_step": 1.0,
+        "angle_step": 0.04093,
+        "span_step": 0.7804,
+        "head_step": 0.5,
+        "stone_step": 0.18418,
+        "neck_step": 0.1415
+      },
+      {
+        "from_frame": 3,
+        "frame": 4,
+        "rgb_mae": 0.3902494,
+        "alpha_mae": 0.2086023,
+        "rgba_mae": 0.3448376,
+        "speed_over_median": 0.50439,
+        "rank_fastest": 90,
+        "motion_cos": 0.94522,
+        "guard_step": 0.22917,
+        "edge_step": 0.5,
+        "angle_step": 0.01345,
+        "span_step": 0.387,
+        "head_step": 0.0,
+        "stone_step": 0.0,
+        "neck_step": 0.0
+      }
+    ],
+    "fastest": [
+      {
+        "from_frame": 46,
+        "frame": 47,
+        "rgb_mae": 1.2455906,
+        "alpha_mae": 0.8074579,
+        "rgba_mae": 1.1360575,
+        "speed_over_median": 1.66171,
+        "rank_fastest": 1,
+        "motion_cos": 0.95256,
+        "guard_step": 1.1248,
+        "edge_step": 2.23607,
+        "angle_step": 0.10517,
+        "span_step": 0.6359,
+        "head_step": 0.5,
+        "stone_step": 0.34971,
+        "neck_step": 0.3466
+      },
+      {
+        "from_frame": 47,
+        "frame": 48,
+        "rgb_mae": 1.2368128,
+        "alpha_mae": 0.8002605,
+        "rgba_mae": 1.1276747,
+        "speed_over_median": 1.64945,
+        "rank_fastest": 2,
+        "motion_cos": 0.95305,
+        "guard_step": 1.0416,
+        "edge_step": 2.06155,
+        "angle_step": 0.07836,
+        "span_step": 1.3721,
+        "head_step": 0.5,
+        "stone_step": 0.42874,
+        "neck_step": 0.6167
+      },
+      {
+        "from_frame": 45,
+        "frame": 46,
+        "rgb_mae": 1.2342305,
+        "alpha_mae": 0.7986689,
+        "rgba_mae": 1.1253401,
+        "speed_over_median": 1.64603,
+        "rank_fastest": 3,
+        "motion_cos": 0.95282,
+        "guard_step": 1.10757,
+        "edge_step": 1.80278,
+        "angle_step": 0.07091,
+        "span_step": 0.1523,
+        "head_step": 0.0,
+        "stone_step": 0.45895,
+        "neck_step": 0.6071
+      },
+      {
+        "from_frame": 48,
+        "frame": 49,
+        "rgb_mae": 1.2179784,
+        "alpha_mae": 0.7867463,
+        "rgba_mae": 1.1101704,
+        "speed_over_median": 1.62385,
+        "rank_fastest": 4,
+        "motion_cos": 0.94908,
+        "guard_step": 1.00885,
+        "edge_step": 2.23607,
+        "angle_step": 0.11715,
+        "span_step": 0.6586,
+        "head_step": 0.0,
+        "stone_step": 0.36648,
+        "neck_step": 0.3649
+      },
+      {
+        "from_frame": 44,
+        "frame": 45,
+        "rgb_mae": 1.2105239,
+        "alpha_mae": 0.7849185,
+        "rgba_mae": 1.1041226,
+        "speed_over_median": 1.615,
+        "rank_fastest": 5,
+        "motion_cos": 0.95482,
+        "guard_step": 1.06978,
+        "edge_step": 2.5,
+        "angle_step": 0.14648,
+        "span_step": 0.5139,
+        "head_step": 0.5,
+        "stone_step": 0.49023,
+        "neck_step": 0.4895
+      }
+    ],
+    "slowest": [
+      {
+        "from_frame": 5,
+        "frame": 6,
+        "rgb_mae": 0.2427049,
+        "alpha_mae": 0.1132822,
+        "rgba_mae": 0.2103492,
+        "speed_over_median": 0.30768,
+        "rank_fastest": 96,
+        "motion_cos": 0.8902,
+        "guard_step": 0.05035,
+        "edge_step": 0.0,
+        "angle_step": 0.00526,
+        "span_step": 0.0002,
+        "head_step": 0.5,
+        "stone_step": 0.0,
+        "neck_step": 1.0
+      },
+      {
+        "from_frame": 6,
+        "frame": 7,
+        "rgb_mae": 0.2472981,
+        "alpha_mae": 0.1311267,
+        "rgba_mae": 0.2182553,
+        "speed_over_median": 0.31924,
+        "rank_fastest": 95,
+        "motion_cos": 0.84929,
+        "guard_step": 0.1394,
+        "edge_step": 0.5,
+        "angle_step": 0.02376,
+        "span_step": 0.2957,
+        "head_step": 0.0,
+        "stone_step": 0.15603,
+        "neck_step": 0.1266
+      },
+      {
+        "from_frame": 7,
+        "frame": 8,
+        "rgb_mae": 0.2777089,
+        "alpha_mae": 0.170962,
+        "rgba_mae": 0.2510222,
+        "speed_over_median": 0.36717,
+        "rank_fastest": 94,
+        "motion_cos": 0.81703,
+        "guard_step": 0.25146,
+        "edge_step": 1.11803,
+        "angle_step": 0.0126,
+        "span_step": 0.9567,
+        "head_step": 0.0,
+        "stone_step": 0.26795,
+        "neck_step": 0.2479
+      },
+      {
+        "from_frame": 4,
+        "frame": 5,
+        "rgb_mae": 0.3036642,
+        "alpha_mae": 0.1534011,
+        "rgba_mae": 0.2660984,
+        "speed_over_median": 0.38922,
+        "rank_fastest": 93,
+        "motion_cos": 0.92488,
+        "guard_step": 0.1213,
+        "edge_step": 1.0,
+        "angle_step": 0.06239,
+        "span_step": 0.769,
+        "head_step": 0.0,
+        "stone_step": 0.0,
+        "neck_step": 1.0
+      },
+      {
+        "from_frame": 8,
+        "frame": 9,
+        "rgb_mae": 0.3174642,
+        "alpha_mae": 0.2100112,
+        "rgba_mae": 0.2906009,
+        "speed_over_median": 0.42506,
+        "rank_fastest": 92,
+        "motion_cos": 0.8665,
+        "guard_step": 0.44769,
+        "edge_step": 0.5,
+        "angle_step": 0.00686,
+        "span_step": 0.1995,
+        "head_step": 0.0,
+        "stone_step": 0.04866,
+        "neck_step": 0.0304
+      }
+    ],
+    "review_frames": {
+      "foot_drift": [],
+      "alpha_islands": [],
+      "margins_below_target": [],
+      "sword": [],
+      "sword_length": [],
+      "sword_jump": [],
+      "head_jump": [],
+      "motion_jump": [],
+      "head_estimate": [],
+      "identical": []
+    }
+  },
+  "method": {
+    "units": "Native file pixels. Frame numbers start at 1. Source starts at 0.",
+    "contact": "Midpoint of lowest contiguous alpha >= 128 foreground row per foot.",
+    "anatomy": "Crown and chin estimated from alpha and skin color, calf width from dark stocking cross-section. Inspect visually.",
+    "sword": "Leftmost alpha >= 128 blade tip to centroid of blue stone. 300 coverage samples.",
+    "swing": "Edge is leftmost alpha >= 8. Check projected length relative to the median and reference, and circular steps at edge, guard and blade angle. Angle clockwise from screen right. Flags request visual inspection.",
+    "breath": "stone is the blue chest jewel. Correlate vertical travel of crown and chin with its image centroid. Neck step is absolute change in chin-to-gem height.",
+    "motion": "Full-canvas 8-bit MAE on premultiplied RGB and alpha from previous to current frame. Rank 1 is fastest. Circular comparison includes 96 to 1.",
+    "motion_cos": "Cosine between two successive 256x192 low-pass difference images, evaluated at from_frame.",
+    "windows_1024": {
+      "hair": [
+        283,
+        223,
+        381,
+        393
+      ],
+      "face": [
+        417,
+        183,
+        495,
+        245
+      ],
+      "temple": [
+        421,
+        199,
+        447,
+        272
+      ],
+      "grip": [
+        317,
+        377,
+        365,
+        425
+      ],
+      "free_hand": [
+        525,
+        375,
+        575,
+        440
+      ],
+      "blade": [
+        94,
+        515,
+        220,
+        650
+      ],
+      "chest": [
+        416,
+        256,
+        493,
+        313
+      ],
+      "wing_left": [
+        188,
+        250,
+        281,
+        435
+      ],
+      "wing_right": [
+        552,
+        253,
+        649,
+        426
+      ],
+      "tail": [
+        549,
+        492,
+        726,
+        657
+      ],
+      "lining": [
+        195,
+        539,
+        352,
+        668
+      ],
+      "cape": [
+        508,
+        420,
+        563,
+        579
+      ]
+    }
+  }
+}

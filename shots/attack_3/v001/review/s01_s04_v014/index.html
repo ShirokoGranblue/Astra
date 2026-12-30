@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Astra · 斜劈收尾评审 · S1–S4 · v014</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ccb9ff' d='M16 0L20 12L32 16L20 20L16 32L12 20L0 16L12 12Z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="desk.css">
+  <script defer src="./check/focus.js"></script>
+  <script defer src="desk.js"></script>
+</head>
+<body>
+<main id="app">
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 40 40" width="34" height="34" fill="none" aria-hidden="true">
+      <path d="m20 0 4.9 14.7L40 20l-15.1 5.3L20 40l-4.9-14.7L0 20l15.1-5.3L20 0Z" fill="#dfcdff"/>
+      <path d="m20 8 2.7 9L31 20l-8.3 3L20 32l-2.7-9L9 20l8.3-3Z" fill="#564480"/>
+      <path d="m20 15 3.8 5-3.8 5-3.8-5Z" fill="#ffdfa8"/>
+      <path d="M9 5v8M5 9h8M32 28v6M29 31h6" stroke="#ffdfa8" stroke-width="1.6" stroke-linecap="round"/>
+    </svg><b>ASTRA</b>
+  </div>
+  <span class="divider"></span>
+  <h1>斜劈收尾评审</h1>
+  <span class="cut">S1–S4 · v014</span>
+  <div class="summary">
+    <button id="trial" aria-keyshortcuts="A" title="以 4× 从头播放 v014，再按 A 可立即重播"><i data-i="play"></i>试打一次<kbd aria-hidden="true">A</kbd></button>
+    <span>4× · 96 FPS</span>
+    <a id="oldReview" href="../s01_s04_v013/index.html" target="_blank" rel="noopener" title="独立查看旧版 v013 的全部 87 帧">旧版 v013<i data-i="out"></i></a>
+  </div>
+  <nav>
+    <a class="quiet" id="clip" target="_blank" rel="noopener" title="打开本版合片"><i data-i="video"></i><span>合片</span><i data-i="out"></i></a>
+    <button class="quiet" id="helpOpen" title="快捷键  ?"><i data-i="keyboard"></i><span>快捷键</span></button>
+    <button class="bordered" id="marksOpen" title="查看与导出标记"><i data-i="bookmark"></i>标记列表 <span id="count">0</span></button>
+  </nav>
+</header>
+<section id="work" aria-label="逐帧检查">
+  <section id="viewer" aria-label="原画查看器">
+    <div class="toolbar">
+      <div id="compare" class="choices" aria-label="对照模式">
+        <button data-mode="single" aria-pressed="true" title="单独查看 v014 的 82 帧"><i data-i="single"></i>单版</button>
+        <button data-mode="sync" aria-pressed="false" title="左侧 v013，右侧 v014，按相同播放时间对照。暂停查看各自的同一帧号。"><i data-i="split"></i>新旧同步</button>
+        <button data-mode="prev" aria-pressed="false" title="左侧显示上一帧，右侧显示当前帧"><i data-i="back"></i>前帧对照</button>
+        <button id="followStudy" aria-keyshortcuts="R" title="同步比较两版收剑动作，¼ 速循环 068–081 帧  R"><i data-i="play"></i>收尾对照</button>
+      </div>
+      <div class="spacer"></div>
+      <div class="zoomtools">
+        <button id="less" title="缩小  −" aria-label="缩小"><i data-i="minus"></i></button>
+        <button id="zoomRead" title="原图像素 1∶1 / 适应窗口">适应</button>
+        <button id="more" title="放大  +" aria-label="放大"><i data-i="plus"></i></button>
+        <button id="fit" title="全身 · 适应窗口  0" aria-label="适应窗口"><i data-i="fit"></i></button>
+        <span class="divider"></span>
+        <button id="zen" title="切换专注视图  F" aria-label="专注视图" aria-pressed="false"><i data-i="expand"></i></button>
+      </div>
+    </div>
+    <div id="stage" data-bg="slate">
+      <div class="pane" id="primary">
+        <video id="movie" playsinline muted preload="auto" aria-hidden="true" hidden></video>
+        <canvas id="art" aria-label="当前帧原画，可滚轮缩放及拖动画面"></canvas>
+        <div class="caption" id="artLabel"></div>
+      </div>
+      <div class="pane" id="refPane" hidden>
+        <video id="refMovie" playsinline muted preload="auto" aria-hidden="true" hidden></video>
+        <canvas id="refCanvas" aria-label="对照画面"></canvas>
+        <div class="caption" id="refLabel"></div>
+      </div>
+      <div id="error" role="alert" hidden></div>
+      <div id="busy" hidden>正在读取原画…</div>
+      <div id="toast" role="status" hidden></div>
+    </div>
+  </section>
+  <aside id="inspector" aria-label="当前帧和观察工具">
+    <section id="metadata">
+      <div class="labelrow"><h2>新版帧号</h2><a id="png" target="_blank" rel="noopener">原画 PNG <i data-i="out"></i></a></div>
+      <div class="framerow">
+        <label class="digits"><input id="jump" aria-label="跳转新版帧，0 到 81" inputmode="numeric" maxlength="3" autocomplete="off" title="输入 000–081 后回车"><span>/ 081</span></label>
+        <button class="mark" id="mark" aria-pressed="false" title="标记 / 取消标记  M"><i data-i="bookmark"></i><span>标记</span></button>
+      </div>
+      <div class="origin">
+        <span id="section"></span>
+        <a id="oldPng" title="打开保留下来的 v013 原图，帧号按实际来源显示" target="_blank" rel="noopener">源帧 <span id="oldFrame">000</span></a>
+        <a id="swingVideo" href="./Astra_S1-S4_v014_compare.mp4" target="_blank" rel="noopener" title="打开对比视频">对比视频 <i data-i="out"></i></a>
+      </div>
+      <button id="swingTime" title="跳到主斩 030 帧。时间从动画片头算起。"><span>主斩 · 030</span><b id="swingStamp">0.3125 s</b></button>
+      <button id="editNote" hidden><i data-i="edit"></i><span>添加备注</span></button>
+    </section>
+    <section id="followBox">
+      <div class="labelrow"><h2>切口检查 · ¼ 速</h2><div id="spliceJump"><button data-splice="80" title="跳至切口前的 080 帧">080</button><i data-i="arrow"></i><button data-splice="81" title="跳至新版末帧 081，对应旧版 086">081</button></div></div>
+      <div class="toolgrid" id="followTools">
+        <button id="liftStudy" aria-pressed="false" aria-keyshortcuts="R" title="新旧版同步播放，比较收剑动作，循环 068–081 帧  R">收尾 <span>068–081</span></button>
+        <button id="spliceStudy" aria-pressed="false" aria-keyshortcuts="S" title="新版上一帧与当前帧并排，循环 076–081 帧  S">切口 <span>076–081</span></button>
+      </div>
+    </section>
+    <section id="detailBox">
+      <div class="labelrow"><h2>局部检查</h2><span class="muted">滚轮缩放 · 拖动平移</span></div>
+      <div id="zones" class="toolgrid">
+        <button data-zone="-1" aria-pressed="true">全身</button>
+        <button data-zone="0">头颈</button>
+        <button data-zone="1">胸腰</button>
+        <button data-zone="2">持剑手</button>
+        <button data-zone="3">双腿</button>
+        <button data-zone="4">剑尖</button>
+        <button data-zone="5" title="固定视野观察长发和翼尖">发梢</button>
+        <button data-zone="6" title="固定视野观察裙角和里衬">裙摆</button>
+        <button data-zone="7" title="固定视野观察尾巴与披风">尾尖</button>
+      </div>
+    </section>
+    <section id="seamBox">
+      <div class="labelrow"><h2>接缝检查</h2><span class="muted">半速循环</span></div>
+      <div id="seams" class="toolgrid">
+        <button data-seam="0" title="循环检查合片 006–017">S1<i data-i="arrow"></i>S2</button>
+        <button data-seam="1" title="循环检查合片 025–036">S2<i data-i="arrow"></i>S3</button>
+        <button data-seam="2" title="循环检查合片 027–038">S3<i data-i="arrow"></i>S4</button>
+      </div>
+    </section>
+    <section class="bgcontrols">
+      <label class="guides">脚底基准线 <input type="checkbox" id="guide"><span class="switch"></span></label>
+      <div class="labelrow exports"><a id="full" target="_blank" rel="noopener">本版合片 <i data-i="out"></i></a><a id="half" target="_blank" rel="noopener">半速合片 <i data-i="out"></i></a></div>
+    </section>
+    <div class="tech">2048 × 1536 <span>·</span> 82 帧 <span>·</span> <span id="duration"></span></div>
+  </aside>
+</section>
+<section id="deck" aria-label="逐帧控制">
+  <div class="transport">
+    <div class="clock"><time id="time">00:00.000</time><span class="total" id="total"></span></div>
+    <div class="buttons">
+      <button id="back" title="上一段  PageUp" aria-label="上一段"><i data-i="back"></i></button>
+      <button id="prev" title="上一帧  ←" aria-label="上一帧"><i data-i="prev"></i></button>
+      <button id="play" title="播放 / 暂停  空格" aria-label="播放"><i data-i="play"></i></button>
+      <button id="next" title="下一帧  →" aria-label="下一帧"><i data-i="next"></i></button>
+      <button id="forward" title="下一段  PageDown" aria-label="下一段"><i data-i="forward"></i></button>
+    </div>
+    <div class="playtools">
+      <label class="drop"><select id="speed" aria-label="预览速度" title="调整预览速度">
+        <option value="0.25">¼ 慢放</option><option value="0.5">半速</option><option value="1" selected>正常</option>
+      </select><i data-i="down"></i></label>
+      <label class="drop"><select id="loop" aria-label="播放范围" title="播放范围">
+        <option value="once">单次播放</option><option value="all">全片循环</option><option value="part">本段循环</option><option value="join">接缝循环</option><option value="follow">收尾循环</option><option value="splice">切口循环</option>
+      </select><i data-i="down"></i></label>
+      <span class="divider"></span>
+      <button id="galleryOpen" title="浏览全部 82 帧  G"><i data-i="grid"></i>总览</button>
+    </div>
+  </div>
+  <div id="sections" aria-label="分段快速定位"></div>
+  <div id="ruler">
+    <div id="rail"></div><div id="watch" hidden></div><div id="flags"></div><div id="needle"></div>
+    <input type="range" min="0" max="81" value="0" step="1" id="scrub" aria-label="合片时间轴">
+    <output id="peek" hidden></output>
+  </div>
+  <div id="film" aria-label="相邻帧缩略图"></div>
+</section>
+</main>
+
+<dialog id="gallery">
+  <div class="modalTop"><h2>全部帧 <small>82</small></h2><div id="jumpParts"></div><button data-close title="关闭" aria-label="关闭"><i data-i="x"></i></button></div>
+  <div class="scroll" id="galleryBody"></div>
+</dialog>
+<dialog id="marks">
+  <div class="modalTop"><h2>标记列表</h2><button class="bordered" id="export"><i data-i="save"></i>导出备注</button><button data-close aria-label="关闭"><i data-i="x"></i></button></div>
+  <div class="scroll" id="markList"></div>
+  <p id="storageHint"></p>
+</dialog>
+<dialog id="help">
+  <div class="modalTop"><h2>操作与快捷键</h2><button data-close aria-label="关闭"><i data-i="x"></i></button></div>
+  <div class="scroll">
+    <dl>
+      <dt>上一帧 / 下一帧</dt><dd><kbd>←</kbd><kbd>→</kbd></dd>
+      <dt>前后跳 10 帧</dt><dd><kbd>Shift</kbd> + <kbd>←</kbd><kbd>→</kbd></dd>
+      <dt>片头 / 片尾</dt><dd><kbd>Home</kbd><kbd>End</kbd></dd>
+      <dt>直达 S1 – S4</dt><dd><kbd>1</kbd> – <kbd>4</kbd></dd>
+      <dt>播放 / 暂停</dt><dd><kbd>空格</kbd></dd>
+      <dt>试打一次，从头全身播放</dt><dd><kbd>A</kbd></dd>
+      <dt>放大 / 缩小 / 全身</dt><dd><kbd>+</kbd><kbd>−</kbd><kbd>0</kbd></dd>
+      <dt>前帧对照 / 新旧同步</dt><dd><kbd>C</kbd><kbd>D</kbd></dd>
+      <dt>收尾对照 / 当前特写 / 切口对照</dt><dd><kbd>R</kbd><kbd>W</kbd><kbd>S</kbd></dd>
+      <dt>标记当前帧 / 全部帧</dt><dd><kbd>M</kbd><kbd>G</kbd></dd>
+      <dt>专注视图 / 退出</dt><dd><kbd>F</kbd><kbd>Esc</kbd></dd>
+    </dl>
+    <p>按 A 可从头试打新版。主斩 030 帧从片头起算为 0.3125 秒，实际伤害时刻需在游戏内确认。点击右侧帧号，输入 000–081 并回车定位。</p>
+    <p>按 R 同步比较两版收尾（068–081）。按 S 循环检查新版切口（076–081），左侧显示前一帧。两项均以 ¼ 速播放。按 W 切换到当前区间的取景。</p>
+    <p>按 D 同步查看左侧 v013 和右侧 v014，从相同播放时间比较动作。主斩仍在 030 帧。评审页随新版结束，旧版完整 87 帧可从顶部链接查看。</p>
+    <p>新版删去旧版 081–085。新版 000–080 沿用原编号，末帧 081 对应旧版 086。点击「源帧」可打开对应的旧版原画。</p>
+    <p>按 C 切换到前帧对照。空格暂停后，可用方向键逐帧核对原画。右侧的 080 和 081 按钮可直接跳到切口两端。</p>
+    <p>滚轮缩放。拖动画面后，播放时保持当前取景。再次选择局部按钮可恢复跟随，双击画面恢复全身。点击 S1 → S2 等按钮可半速循环检查接缝。</p>
+    <div class="helpLinks"><a href="../s01_s04_v013/Astra_S1-S4_v013.mp4" target="_blank" rel="noopener">旧版 4× 合片 ↗</a><a href="./Astra_S1-S4_v014_compare.mp4" target="_blank" rel="noopener">新旧对比视频 ↗</a></div>
+  </div>
+</dialog>
+<noscript>请在支持 JavaScript 的浏览器里打开本地评审页。</noscript>
+</body>
+</html>

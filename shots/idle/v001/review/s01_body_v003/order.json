@@ -1,0 +1,28 @@
+{
+  "": {
+    "decoded": 96,
+    "order_mismatch": [],
+    "seams": [],
+    "max_error": 2.721,
+    "sha256": "32a39af91f67d5779eaeb0c289c49a2692858a382377f308d5fc9b85ce51a16f"
+  },
+  "_half": {
+    "decoded": 192,
+    "order_mismatch": [],
+    "seams": [],
+    "max_error": 2.722,
+    "sha256": "da2a385720a3f669cef55f5d09b2567e0c5cc2207f2d2deec950c9815467a5ac"
+  },
+  "_loop5": {
+    "decoded": 480,
+    "order_mismatch": [],
+    "seams": [
+      4.29,
+      4.261,
+      4.175,
+      4.195
+    ],
+    "max_error": 2.659,
+    "sha256": "d1af1a0b47fb96ddabd7946174a383ff4561a67514b5213270ebb7408929982d"
+  }
+}

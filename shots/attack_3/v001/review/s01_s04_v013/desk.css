@@ -1,0 +1,89 @@
+@import url("../s01_s04_v007/desk.css");
+:root{--rate:#8be4ff}
+header{gap:13px}
+.summary{display:flex;align-items:center;gap:14px;margin:auto;color:#a2aaba}
+.summary span{font:13px var(--mono)}
+.summary a{font-size:12px;gap:4px;color:#e8c796}
+.summary a:hover{color:#fff}
+#trial{color:#161b29;background:var(--rate);font-weight:600;gap:7px;min-height:32px;padding:0 12px}
+#trial:hover{background:color-mix(in srgb,var(--rate) 75%,white)}
+#trial:active{background:color-mix(in srgb,var(--rate) 82%,black)}
+#trial kbd{font:600 12px/17px var(--mono);background:#ffffff35;border-color:#161b2940;padding:0 5px;margin:0}
+#trial svg{width:16px;height:16px}
+.pane canvas{position:relative}
+#refPane{order:-1}
+.caption{font-family:var(--mono),"Microsoft YaHei UI",sans-serif;font-weight:500}
+.caption::before{background:var(--tone)}
+#clip{color:var(--rate)}
+#followStudy{color:#99e4f9;background:#22333e}
+#followStudy:hover{color:white;background:#304958}
+#stage:is([data-zone="8"],[data-zone="9"]) .caption{left:auto;right:var(--pad)}
+#spliceJump{display:flex;align-items:center;gap:4px;color:var(--muted)}
+#spliceJump button{font:12px var(--mono);padding:0 7px;min-height:23px;border:1px solid #384557;color:#b7ddf7;background:#202d3d}
+#spliceJump button:hover,#spliceJump button[aria-current=true]{background:#82d8ed;color:#132534}
+#spliceJump svg{width:13px;height:13px}
+#followTools{grid-template-columns:1fr 1fr}
+#followTools button{font-size:12px;gap:5px;padding-inline:4px}
+#followTools span{font:11px var(--mono);color:#b1cbdf}
+#followTools [aria-pressed=true] span{color:inherit}
+#oldPng{color:#e8c796;font-size:12px;gap:3px}
+#oldFrame{font:13px var(--mono)}
+#oldPng:hover{color:#fff}
+@media(max-width:380px){.origin{flex-wrap:wrap}}
+#followBox .muted{font:12px var(--mono);color:#aeceec}
+#swingTime{display:flex;width:100%;margin-top:5px;min-height:27px;justify-content:space-between;padding:0 9px;color:#bdc5db;background:#252a39;font-size:12px}
+#swingTime:hover{background:#323b51;color:white}
+#swingTime b{color:#86c1f4;font:600 13px var(--mono)}
+#swingVideo{font:12px "Microsoft YaHei UI",sans-serif}
+#inspector .bgcontrols{display:flex;flex-direction:column;gap:15px}
+.guides{margin:0}
+.exports a{font-size:12px;gap:4px}
+.tech{justify-content:space-between}
+#film .thumb::before,dialog .thumb::before{background-image:url("./check/strip.webp")}
+.thumb:is([data-frame="82"],[data-frame="83"]):not([aria-current=true]) span{background:#11131ca8;color:#ececf5}
+.thumb.follow:not([aria-current=true]) span{background:#213d49;color:#bfedff}
+.thumb:is([data-frame="12"],[data-frame="13"]):not([aria-current=true]) span{background:#82d8ed;color:#132534;font-weight:700}
+#rail{grid-template-columns:12fr 19fr 2fr 54fr}
+#sections{grid-template-columns:calc(100% * 12 / 87) calc(100% * 20 / 87 - var(--s3) / 2) var(--s3) 1fr}
+#flags{position:absolute;inset:0}
+#speed{font:13px "Microsoft YaHei UI",sans-serif}
+#error,#busy,#toast{z-index:4}
+#busy{white-space:nowrap}
+#deck .clock{gap:7px}
+@media(max-height:805px) and (min-width:851px){
+ #inspector .bgcontrols{gap:10px}
+ .tech{padding-top:0}
+}
+@media(max-width:1260px){#sections button:first-child small{display:none}}
+@media(max-width:1190px){
+  .cut{display:none}
+  header{gap:10px}
+  nav{gap:5px}
+  .toolbar .choices{gap:1px}
+  .choices button{padding-inline:7px;gap:4px}
+}
+@media(max-width:1060px){
+  #sections button:nth-child(2) small{display:none}
+  .summary span{display:none}
+  #clip span,#clip i[data-i=out],#helpOpen span{display:none}
+  .toolbar .choices button{font-size:12px}
+}
+@media(max-width:850px){
+  #app header{height:auto;flex-wrap:wrap;row-gap:0}
+  .brand{height:46px}
+  header nav{margin-left:auto}
+  .summary{order:2;width:100%;min-height:43px;justify-content:center;gap:21px}
+  .summary span{display:inline}
+  #inspector .bgcontrols{gap:13px}
+  .exports{justify-content:flex-start;gap:24px}
+  .tech{justify-content:flex-start}
+}
+@media(max-width:620px){
+  .summary{gap:12px;padding-bottom:4px}
+  .summary span{font-size:11px}
+  #speed{font-size:12px}
+  .zen #viewer:has(#stage){height:auto}
+  #sections{grid-template-columns:1fr 1fr 1fr 1.15fr}
+}
+@media(max-width:409px){.summary span{display:none}.toolbar .choices button{padding-inline:4px}.toolbar .choices i{display:none}}
+@media(max-width:358px){#app header{gap:3px}#marksOpen{font-size:11px}.brand b{font-size:12px}.brand svg{width:22px}}
