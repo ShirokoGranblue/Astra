@@ -1,0 +1,255 @@
+{
+  "checked": [
+    {
+      "mode": "compare",
+      "key": "normal",
+      "checked": [
+        30,
+        41,
+        54,
+        67,
+        80,
+        93,
+        106,
+        157,
+        158,
+        217,
+        298,
+        299
+      ]
+    },
+    {
+      "mode": "compare",
+      "key": "fast",
+      "checked": [
+        30,
+        34,
+        40,
+        48,
+        54,
+        61,
+        68,
+        135,
+        136,
+        216,
+        298,
+        299
+      ]
+    },
+    {
+      "mode": "normal",
+      "key": "normal",
+      "checked": [
+        212,
+        223,
+        236,
+        249,
+        262,
+        275,
+        288,
+        339,
+        340,
+        636,
+        717,
+        718
+      ]
+    },
+    {
+      "mode": "fast",
+      "key": "fast",
+      "checked": [
+        127,
+        131,
+        137,
+        145,
+        151,
+        158,
+        165,
+        232,
+        233,
+        430,
+        512,
+        513
+      ]
+    }
+  ],
+  "seams": [
+    {
+      "mode": "normal",
+      "frame": 298,
+      "expected": [
+        713,
+        717
+      ]
+    },
+    {
+      "mode": "normal",
+      "frame": 299,
+      "expected": [
+        714,
+        718
+      ]
+    },
+    {
+      "mode": "normal",
+      "frame": 299,
+      "expected": [
+        714,
+        718
+      ]
+    },
+    {
+      "mode": "normal",
+      "frame": 299,
+      "expected": [
+        714,
+        718
+      ]
+    },
+    {
+      "mode": "normal",
+      "frame": 299,
+      "expected": [
+        714,
+        718
+      ]
+    },
+    {
+      "mode": "normal",
+      "frame": 299,
+      "expected": [
+        714,
+        718
+      ]
+    },
+    {
+      "mode": "normal",
+      "frame": 300,
+      "expected": [
+        715,
+        719
+      ]
+    },
+    {
+      "mode": "normal",
+      "frame": 299,
+      "expected": [
+        714,
+        718
+      ]
+    },
+    {
+      "mode": "normal",
+      "frame": 298,
+      "expected": [
+        713,
+        717
+      ]
+    },
+    {
+      "mode": "normal",
+      "frame": 297,
+      "expected": [
+        712,
+        716
+      ]
+    },
+    {
+      "mode": "normal",
+      "frame": 298,
+      "expected": [
+        713,
+        717
+      ]
+    },
+    {
+      "mode": "fast",
+      "frame": 298,
+      "expected": [
+        511,
+        512
+      ]
+    },
+    {
+      "mode": "fast",
+      "frame": 299,
+      "expected": [
+        512,
+        513
+      ]
+    },
+    {
+      "mode": "fast",
+      "frame": 299,
+      "expected": [
+        512,
+        513
+      ]
+    },
+    {
+      "mode": "fast",
+      "frame": 299,
+      "expected": [
+        512,
+        513
+      ]
+    },
+    {
+      "mode": "fast",
+      "frame": 299,
+      "expected": [
+        512,
+        513
+      ]
+    },
+    {
+      "mode": "fast",
+      "frame": 299,
+      "expected": [
+        512,
+        513
+      ]
+    },
+    {
+      "mode": "fast",
+      "frame": 300,
+      "expected": [
+        513,
+        514
+      ]
+    },
+    {
+      "mode": "fast",
+      "frame": 299,
+      "expected": [
+        512,
+        513
+      ]
+    },
+    {
+      "mode": "fast",
+      "frame": 298,
+      "expected": [
+        511,
+        512
+      ]
+    },
+    {
+      "mode": "fast",
+      "frame": 297,
+      "expected": [
+        510,
+        511
+      ]
+    },
+    {
+      "mode": "fast",
+      "frame": 298,
+      "expected": [
+        511,
+        512
+      ]
+    }
+  ],
+  "errors": []
+}

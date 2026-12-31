@@ -1,0 +1,5 @@
+{
+  "id":"AstraViewport", "name":"Astra viewport capture", "author":"Astra", "version":"0.0.1",
+  "description":"Buffered viewport capture for the hurt test profile.", "has_pck":false, "has_dll":true,
+  "affects_gameplay":false, "dependencies":[], "min_game_version":"0.115.0"
+}

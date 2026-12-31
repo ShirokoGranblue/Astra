@@ -1,0 +1,10 @@
+{
+  "bones": 9,
+  "duration_s": 2.861111111,
+  "engine": "4.5.1-stable (official)",
+  "frames": 206,
+  "loop": false,
+  "max_error_px": 0.000672945461701602,
+  "png_frames": 206,
+  "scene": "motion.tscn"
+}

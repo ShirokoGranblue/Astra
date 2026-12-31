@@ -1,0 +1,50 @@
+{
+  "mode": "Fast",
+  "source_frames": 677,
+  "source_csv_sha256": "c7d71eaee812fd74f55f63eef34b1197e6d72c0b45152f813fa8e35ccd37a447",
+  "first_us": 17212703,
+  "last_us": 28644716,
+  "longest_gap_ms": 110.245,
+  "gaps_over_100ms": [
+    6
+  ],
+  "source_hits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "mapped_hits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "contacts_not_on_60hz_grid": [],
+  "normal": {
+    "frames": 687,
+    "hz": 60,
+    "seconds": 11.45,
+    "sha256": "1110bbf8966bed7aa4f220544956af66a30e6aa4023b3b23ef31c818d436586c",
+    "max_sample_rgb_mae": 2.4614,
+    "worst_output": 562
+  },
+  "half": {
+    "frames": 687,
+    "hz": 30,
+    "seconds": 22.9,
+    "sha256": "7678e18b05603c8452f8f8c8dac13dd153b4c207b0c458c0f6e360ba102d6adf"
+  },
+  "identical_payload": true,
+  "max_offset_ms": 54.113
+}

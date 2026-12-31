@@ -1,0 +1,26 @@
+[
+  {
+    "path": "tools/DragonBonesJS/DragonBones/src/dragonBones/armature/Bone.ts",
+    "line": 109,
+    "method": "_updateGlobalTransformMatrix",
+    "check": "对照父子骨骼的局部与全局变换及翻转继承"
+  },
+  {
+    "path": "tools/DragonBonesJS/DragonBones/src/dragonBones/armature/Constraint.ts",
+    "line": 93,
+    "method": "_computeA",
+    "check": "单骨瞄准时核对旋转方向和目标权重"
+  },
+  {
+    "path": "tools/DragonBonesJS/DragonBones/src/dragonBones/armature/Constraint.ts",
+    "line": 107,
+    "method": "_computeB",
+    "check": "两骨 IK 核对可达范围、肘膝弯向和镜像"
+  },
+  {
+    "path": "tools/DragonBonesJS/DragonBones/src/dragonBones/geom/Transform.ts",
+    "line": 62,
+    "method": "normalizeRadian",
+    "check": "检查跨越 ±π 的最短角度差"
+  }
+]

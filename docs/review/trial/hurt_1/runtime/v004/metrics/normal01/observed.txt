@@ -1,0 +1,135 @@
+ASTRA 5634 assets validated=207
+[Astra] v0.1.2 ready local Ironclad
+ASTRA_DRIVER 6139 init
+ASTRA_DRIVER 8880 waiting menu
+ASTRA_DRIVER 10454 menu ready
+ASTRA_DRIVER 11451 new singleplayer run shouldSave=false
+ASTRA_DRIVER 19561 started room=MapRoom
+ASTRA_DRIVER 20258 enter monster
+ASTRA 20500 enter node=759789799183 bounds=(242, 278) position=(-121, -278) body=Visuals parent=Ironclad scale=(1, 1)
+ASTRA 20508 rig length=2 tracks=158 P=(0, 0)
+ASTRA 20510 mounted scale=0.525 position=(960, 540) percent=100
+ASTRA_DRIVER 21283 room entered
+ASTRA_DRIVER 21284 room speed=Normal
+ASTRA_DRIVER 21285 enemy=Entomancer player=80
+ASTRA_DRIVER 21887 camera armed
+ASTRA_DRIVER 22388 turn=1 hp=80 speed=Normal us=22388826
+ASTRA_DRIVER 23198 end turn=1 idle=66
+ASTRA_DRIVER 25412 ironclad hp=80->77 us=25412995
+ASTRA 25418 trigger Hit
+ASTRA 25418 onhit id=1 us=25418891 fast=False idle=23 from=-1 rate=36
+ASTRA 25419 pose hit=1 n=7 us=25419565
+ASTRA 25422 received
+TRIAL_VIEW 25436895 start id=1 n=7 prev=21
+ASTRA_DRIVER 25599 ironclad hp=77->74 us=25599039
+ASTRA 25599 trigger Hit
+ASTRA 25600 onhit id=2 us=25600050 fast=False idle=23 from=13 rate=36
+ASTRA 25600 received
+TRIAL_VIEW 25602744 pulse id=2 n=13 prev=12
+ASTRA 25780 pose hit=2 n=19 us=25780575
+ASTRA_DRIVER 25814 ironclad hp=74->71 us=25814627
+ASTRA 25815 trigger Hit
+ASTRA 25815 onhit id=3 us=25815726 fast=False idle=23 from=20 rate=36
+ASTRA 25815 received
+TRIAL_VIEW 25818359 pulse id=3 n=20 prev=20
+ASTRA 26030 pose hit=3 n=24 us=26030554
+ASTRA_DRIVER 26031 ironclad hp=71->68 us=26031520
+ASTRA 26032 trigger Hit
+ASTRA 26032 onhit id=4 us=26032419 fast=False idle=23 from=24 rate=36
+ASTRA 26032 pose hit=4 n=24 us=26032560
+ASTRA 26032 received
+TRIAL_VIEW 26035277 pulse id=4 n=24 prev=23
+ASTRA_DRIVER 26248 ironclad hp=68->65 us=26248180
+ASTRA 26249 trigger Hit
+ASTRA 26249 onhit id=5 us=26249155 fast=False idle=23 from=27 rate=36
+ASTRA 26249 received
+TRIAL_VIEW 26251863 pulse id=5 n=27 prev=26
+ASTRA_DRIVER 26464 ironclad hp=65->62 us=26464792
+ASTRA 26465 trigger Hit
+ASTRA 26465 onhit id=6 us=26465834 fast=False idle=23 from=29 rate=36
+ASTRA 26466 received
+TRIAL_VIEW 26468684 pulse id=6 n=29 prev=28
+ASTRA_DRIVER 26681 ironclad hp=62->59 us=26681613
+ASTRA 26682 trigger Hit
+ASTRA 26682 onhit id=7 us=26682591 fast=False idle=23 from=31 rate=36
+ASTRA 26682 received
+TRIAL_VIEW 26685266 pulse id=7 n=31 prev=30
+ASTRA 27063 pose hit=7 n=39 us=27063881
+ASTRA 27513 pose hit=7 n=55 us=27513869
+ASTRA 27547 return hit=7 us=27547341 from=55 idle=2
+TRIAL_VIEW 27549478 return id=7 n=1 prev=55
+ASTRA_DRIVER 28151 turn=2 hp=59 speed=Normal us=28151434
+ASTRA_DRIVER 30747 end turn=2 idle=78
+ASTRA_DRIVER 32481 ironclad hp=59->41 us=32481048
+ASTRA 32482 trigger Hit
+ASTRA 32482 onhit id=8 us=32482081 fast=False idle=24 from=-1 rate=36
+ASTRA 32482 pose hit=8 n=7 us=32482342
+ASTRA 32482 received
+TRIAL_VIEW 32485369 start id=8 n=7 prev=22
+ASTRA 32830 pose hit=8 n=19 us=32830307
+ASTRA 32963 pose hit=8 n=24 us=32963694
+ASTRA 33380 pose hit=8 n=39 us=33380274
+ASTRA 33830 pose hit=8 n=55 us=33830243
+ASTRA 33846 return hit=8 us=33846802 from=55 idle=2
+TRIAL_VIEW 33848902 return id=8 n=1 prev=55
+ASTRA_DRIVER 34917 turn=3 hp=41 speed=Normal us=34917567
+ASTRA_DRIVER 37714 natural done hp=41 hit=8 idle=True
+TRIAL_VIEW frames=940
+ASTRA_DRIVER 48546 camera saved=940 bytes=1119981395
+TRIAL_VIEW 48653245 start id=8 n=93 prev=0
+ASTRA_DRIVER 48760 test phase=1 before=1 us=48760545
+ASTRA_DRIVER 48761 ironclad hp=41->40 us=48761160
+ASTRA 48762 trigger Hit
+ASTRA 48762 onhit id=9 us=48762214 fast=False idle=1 from=-1 rate=36
+ASTRA 48762 pose hit=9 n=7 us=48762384
+ASTRA 48762 received
+TRIAL_VIEW 48766330 start id=9 n=7 prev=93
+ASTRA 49112 pose hit=9 n=19 us=49112140
+ASTRA 49245 pose hit=9 n=24 us=49245492
+ASTRA 49662 pose hit=9 n=39 us=49662138
+ASTRA 50112 pose hit=9 n=55 us=50112077
+ASTRA 50128 return hit=9 us=50128622 from=55 idle=2
+TRIAL_VIEW 50131128 return id=9 n=1 prev=55
+ASTRA_DRIVER 51395 test phase=32 before=32 us=51395325
+ASTRA_DRIVER 51395 ironclad hp=40->39 us=51395883
+ASTRA 51396 trigger Hit
+ASTRA 51396 onhit id=10 us=51396937 fast=False idle=32 from=-1 rate=36
+ASTRA 51397 pose hit=10 n=7 us=51397175
+ASTRA 51397 received
+TRIAL_VIEW 51400878 start id=10 n=7 prev=30
+ASTRA 51745 pose hit=10 n=19 us=51745362
+ASTRA 51878 pose hit=10 n=24 us=51878733
+ASTRA 52295 pose hit=10 n=39 us=52295472
+ASTRA 52745 pose hit=10 n=55 us=52745317
+ASTRA 52761 return hit=10 us=52761877 from=55 idle=2
+TRIAL_VIEW 52764657 return id=10 n=1 prev=55
+ASTRA_DRIVER 55011 test phase=56 before=56 us=55011766
+ASTRA_DRIVER 55012 ironclad hp=39->38 us=55012332
+ASTRA 55013 trigger Hit
+ASTRA 55013 onhit id=11 us=55013358 fast=False idle=56 from=-1 rate=36
+ASTRA 55013 pose hit=11 n=7 us=55013534
+ASTRA 55013 received
+TRIAL_VIEW 55017264 start id=11 n=7 prev=54
+ASTRA 55361 pose hit=11 n=19 us=55361942
+ASTRA 55495 pose hit=11 n=24 us=55495201
+ASTRA 55911 pose hit=11 n=39 us=55911882
+ASTRA 56361 pose hit=11 n=55 us=56361831
+ASTRA 56378 return hit=11 us=56378392 from=55 idle=2
+TRIAL_VIEW 56380655 return id=11 n=1 prev=55
+ASTRA_DRIVER 59594 test phase=79 before=79 us=59594913
+ASTRA_DRIVER 59595 ironclad hp=38->37 us=59595447
+ASTRA 59596 trigger Hit
+ASTRA 59596 onhit id=12 us=59596549 fast=False idle=79 from=-1 rate=36
+ASTRA 59596 pose hit=12 n=7 us=59596744
+ASTRA 59596 received
+TRIAL_VIEW 59600370 start id=12 n=7 prev=77
+ASTRA 59945 pose hit=12 n=19 us=59945027
+ASTRA 60078 pose hit=12 n=24 us=60078341
+ASTRA 60495 pose hit=12 n=39 us=60495002
+ASTRA 60944 pose hit=12 n=55 us=60944983
+ASTRA 60961 return hit=12 us=60961535 from=55 idle=2
+TRIAL_VIEW 60963715 return id=12 n=1 prev=55
+ASTRA_DRIVER 61962 phases done hp=37 hit=12
+TRIAL_VIEW frames=790
+ASTRA_DRIVER 61962 PASS
+ASTRA 61999 detached

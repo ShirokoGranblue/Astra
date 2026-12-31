@@ -1,0 +1,868 @@
+{
+  "status": "review",
+  "tools": {
+    "records": 206
+  },
+  "previews": {
+    "normal.mp4": {
+      "frames": 206,
+      "seconds": 2.861111,
+      "max_mae": 1.3157
+    },
+    "half.mp4": {
+      "frames": 206,
+      "seconds": 5.722222,
+      "max_mae": 1.3157
+    }
+  },
+  "godot": {
+    "bones": 9,
+    "duration_s": 2.861111111,
+    "engine": "4.5.1-stable (official)",
+    "frames": 206,
+    "loop": false,
+    "max_error_px": 0.000672945461701602,
+    "png_frames": 206,
+    "scene": "motion.tscn"
+  },
+  "measurements": {
+    "margin_px": {
+      "frames": 206,
+      "min": 25,
+      "max": 93
+    },
+    "components": {
+      "frames": 206,
+      "min": 1,
+      "max": 1
+    },
+    "head_buckle_px": {
+      "frames": 206,
+      "min": 105.78879299912442,
+      "max": 109.80008171196454
+    },
+    "guard_tip_px": {
+      "frames": 206,
+      "min": 273.999983306067,
+      "max": 274.00004050329994
+    },
+    "blade_gaps": {
+      "frames": 206,
+      "min": 0,
+      "max": 0
+    },
+    "right": {
+      "frames": 206,
+      "first": [
+        380.5,
+        673.5
+      ],
+      "max_drift_px": 0.0
+    },
+    "left": {
+      "frames": 206,
+      "first": [
+        515.0,
+        670.5
+      ],
+      "max_drift_px": 0.0
+    }
+  },
+  "flag_counts": {
+    "hold": 121,
+    "cut": 84,
+    "jump:buckle": 8,
+    "jump:tip": 32,
+    "jump:collar": 10,
+    "jump:guard": 21,
+    "jump:shoulder": 8,
+    "jump:pommel": 16,
+    "jump:elbow": 15,
+    "jump:head": 18,
+    "jump:fist": 19,
+    "jump:wrist": 18
+  },
+  "flagged": {
+    "1": [
+      "hold"
+    ],
+    "2": [
+      "hold"
+    ],
+    "3": [
+      "cut"
+    ],
+    "4": [
+      "hold"
+    ],
+    "5": [
+      "hold"
+    ],
+    "6": [
+      "cut"
+    ],
+    "7": [
+      "hold"
+    ],
+    "8": [
+      "hold"
+    ],
+    "9": [
+      "cut"
+    ],
+    "10": [
+      "hold"
+    ],
+    "11": [
+      "hold"
+    ],
+    "12": [
+      "cut"
+    ],
+    "13": [
+      "hold"
+    ],
+    "14": [
+      "hold"
+    ],
+    "15": [
+      "cut"
+    ],
+    "16": [
+      "hold"
+    ],
+    "17": [
+      "hold"
+    ],
+    "18": [
+      "cut"
+    ],
+    "19": [
+      "hold"
+    ],
+    "20": [
+      "hold"
+    ],
+    "21": [
+      "cut"
+    ],
+    "22": [
+      "hold"
+    ],
+    "23": [
+      "hold"
+    ],
+    "24": [
+      "cut"
+    ],
+    "25": [
+      "hold"
+    ],
+    "26": [
+      "hold"
+    ],
+    "27": [
+      "cut"
+    ],
+    "28": [
+      "hold"
+    ],
+    "29": [
+      "hold"
+    ],
+    "30": [
+      "cut"
+    ],
+    "31": [
+      "hold"
+    ],
+    "32": [
+      "hold"
+    ],
+    "33": [
+      "cut"
+    ],
+    "34": [
+      "hold"
+    ],
+    "35": [
+      "hold"
+    ],
+    "36": [
+      "cut",
+      "jump:buckle",
+      "jump:tip",
+      "jump:collar",
+      "jump:guard",
+      "jump:shoulder",
+      "jump:pommel",
+      "jump:elbow",
+      "jump:head",
+      "jump:fist",
+      "jump:wrist"
+    ],
+    "37": [
+      "hold"
+    ],
+    "38": [
+      "cut",
+      "jump:buckle",
+      "jump:tip",
+      "jump:collar",
+      "jump:guard",
+      "jump:shoulder",
+      "jump:pommel",
+      "jump:elbow",
+      "jump:head",
+      "jump:fist",
+      "jump:wrist"
+    ],
+    "39": [
+      "hold"
+    ],
+    "40": [
+      "cut",
+      "jump:buckle",
+      "jump:tip",
+      "jump:collar",
+      "jump:guard",
+      "jump:shoulder",
+      "jump:pommel",
+      "jump:elbow",
+      "jump:head",
+      "jump:fist",
+      "jump:wrist"
+    ],
+    "41": [
+      "hold"
+    ],
+    "42": [
+      "cut",
+      "jump:buckle",
+      "jump:tip",
+      "jump:collar",
+      "jump:guard",
+      "jump:shoulder",
+      "jump:pommel",
+      "jump:elbow",
+      "jump:head",
+      "jump:fist",
+      "jump:wrist"
+    ],
+    "43": [
+      "hold"
+    ],
+    "44": [
+      "cut",
+      "jump:buckle",
+      "jump:tip",
+      "jump:collar",
+      "jump:guard",
+      "jump:shoulder",
+      "jump:pommel",
+      "jump:elbow",
+      "jump:head",
+      "jump:fist",
+      "jump:wrist"
+    ],
+    "45": [
+      "hold"
+    ],
+    "46": [
+      "cut",
+      "jump:tip",
+      "jump:collar",
+      "jump:guard",
+      "jump:pommel",
+      "jump:elbow",
+      "jump:head",
+      "jump:fist",
+      "jump:wrist"
+    ],
+    "47": [
+      "hold"
+    ],
+    "48": [
+      "cut",
+      "jump:tip",
+      "jump:guard",
+      "jump:elbow",
+      "jump:head",
+      "jump:fist",
+      "jump:wrist"
+    ],
+    "49": [
+      "hold"
+    ],
+    "50": [
+      "cut",
+      "jump:tip",
+      "jump:collar",
+      "jump:guard"
+    ],
+    "51": [
+      "hold"
+    ],
+    "52": [
+      "cut",
+      "jump:tip",
+      "jump:head"
+    ],
+    "53": [
+      "hold"
+    ],
+    "54": [
+      "cut",
+      "jump:tip"
+    ],
+    "55": [
+      "hold"
+    ],
+    "56": [
+      "cut",
+      "jump:tip"
+    ],
+    "57": [
+      "hold"
+    ],
+    "58": [
+      "cut",
+      "jump:tip"
+    ],
+    "59": [
+      "hold"
+    ],
+    "60": [
+      "cut"
+    ],
+    "61": [
+      "hold"
+    ],
+    "62": [
+      "cut"
+    ],
+    "63": [
+      "hold"
+    ],
+    "64": [
+      "cut"
+    ],
+    "65": [
+      "hold"
+    ],
+    "66": [
+      "cut",
+      "jump:tip"
+    ],
+    "67": [
+      "hold"
+    ],
+    "68": [
+      "cut",
+      "jump:tip"
+    ],
+    "69": [
+      "hold"
+    ],
+    "70": [
+      "cut",
+      "jump:tip"
+    ],
+    "71": [
+      "hold"
+    ],
+    "72": [
+      "cut"
+    ],
+    "73": [
+      "hold"
+    ],
+    "74": [
+      "cut",
+      "jump:tip",
+      "jump:guard",
+      "jump:head"
+    ],
+    "75": [
+      "hold"
+    ],
+    "76": [
+      "cut",
+      "jump:tip"
+    ],
+    "77": [
+      "hold"
+    ],
+    "78": [
+      "cut",
+      "jump:tip",
+      "jump:guard",
+      "jump:head",
+      "jump:fist"
+    ],
+    "79": [
+      "hold"
+    ],
+    "80": [
+      "cut",
+      "jump:buckle",
+      "jump:collar",
+      "jump:guard",
+      "jump:shoulder",
+      "jump:head",
+      "jump:fist",
+      "jump:wrist"
+    ],
+    "81": [
+      "hold"
+    ],
+    "82": [
+      "cut",
+      "jump:tip",
+      "jump:guard",
+      "jump:pommel",
+      "jump:elbow",
+      "jump:fist",
+      "jump:wrist"
+    ],
+    "83": [
+      "hold"
+    ],
+    "84": [
+      "cut",
+      "jump:tip",
+      "jump:elbow",
+      "jump:head"
+    ],
+    "85": [
+      "hold"
+    ],
+    "86": [
+      "cut",
+      "jump:buckle",
+      "jump:collar",
+      "jump:guard",
+      "jump:shoulder",
+      "jump:pommel",
+      "jump:elbow",
+      "jump:fist",
+      "jump:wrist"
+    ],
+    "87": [
+      "hold"
+    ],
+    "88": [
+      "cut",
+      "jump:tip",
+      "jump:head"
+    ],
+    "89": [
+      "hold"
+    ],
+    "90": [
+      "cut",
+      "jump:buckle",
+      "jump:tip",
+      "jump:collar",
+      "jump:guard",
+      "jump:shoulder",
+      "jump:pommel",
+      "jump:elbow",
+      "jump:fist",
+      "jump:wrist"
+    ],
+    "91": [
+      "hold"
+    ],
+    "92": [
+      "cut",
+      "jump:tip",
+      "jump:guard",
+      "jump:pommel",
+      "jump:elbow",
+      "jump:head",
+      "jump:fist",
+      "jump:wrist"
+    ],
+    "93": [
+      "hold"
+    ],
+    "94": [
+      "cut",
+      "jump:tip",
+      "jump:head"
+    ],
+    "95": [
+      "hold"
+    ],
+    "96": [
+      "cut",
+      "jump:tip",
+      "jump:guard",
+      "jump:pommel",
+      "jump:elbow",
+      "jump:head",
+      "jump:fist",
+      "jump:wrist"
+    ],
+    "97": [
+      "hold"
+    ],
+    "98": [
+      "cut",
+      "jump:tip",
+      "jump:guard",
+      "jump:pommel",
+      "jump:head",
+      "jump:fist",
+      "jump:wrist"
+    ],
+    "99": [
+      "hold"
+    ],
+    "100": [
+      "cut",
+      "jump:tip",
+      "jump:elbow"
+    ],
+    "101": [
+      "hold"
+    ],
+    "102": [
+      "cut",
+      "jump:tip",
+      "jump:guard",
+      "jump:pommel",
+      "jump:elbow",
+      "jump:head",
+      "jump:fist",
+      "jump:wrist"
+    ],
+    "103": [
+      "hold"
+    ],
+    "104": [
+      "cut",
+      "jump:tip",
+      "jump:guard",
+      "jump:pommel",
+      "jump:fist",
+      "jump:wrist"
+    ],
+    "105": [
+      "hold"
+    ],
+    "106": [
+      "cut",
+      "jump:tip",
+      "jump:guard",
+      "jump:pommel",
+      "jump:fist",
+      "jump:wrist"
+    ],
+    "107": [
+      "hold"
+    ],
+    "108": [
+      "cut",
+      "jump:tip"
+    ],
+    "109": [
+      "hold"
+    ],
+    "110": [
+      "cut",
+      "jump:tip",
+      "jump:guard",
+      "jump:pommel",
+      "jump:fist",
+      "jump:wrist"
+    ],
+    "111": [
+      "hold"
+    ],
+    "112": [
+      "cut"
+    ],
+    "113": [
+      "hold"
+    ],
+    "114": [
+      "cut"
+    ],
+    "115": [
+      "hold"
+    ],
+    "116": [
+      "cut"
+    ],
+    "117": [
+      "hold"
+    ],
+    "118": [
+      "cut"
+    ],
+    "119": [
+      "hold"
+    ],
+    "120": [
+      "cut"
+    ],
+    "121": [
+      "hold"
+    ],
+    "122": [
+      "cut"
+    ],
+    "123": [
+      "hold"
+    ],
+    "124": [
+      "cut"
+    ],
+    "125": [
+      "hold"
+    ],
+    "126": [
+      "cut"
+    ],
+    "127": [
+      "hold"
+    ],
+    "128": [
+      "cut"
+    ],
+    "129": [
+      "hold"
+    ],
+    "130": [
+      "cut"
+    ],
+    "131": [
+      "hold"
+    ],
+    "132": [
+      "cut"
+    ],
+    "133": [
+      "hold"
+    ],
+    "134": [
+      "cut"
+    ],
+    "135": [
+      "hold"
+    ],
+    "136": [
+      "hold"
+    ],
+    "137": [
+      "cut"
+    ],
+    "138": [
+      "hold"
+    ],
+    "139": [
+      "hold"
+    ],
+    "140": [
+      "cut"
+    ],
+    "141": [
+      "hold"
+    ],
+    "142": [
+      "hold"
+    ],
+    "143": [
+      "cut"
+    ],
+    "144": [
+      "hold"
+    ],
+    "145": [
+      "hold"
+    ],
+    "146": [
+      "cut"
+    ],
+    "147": [
+      "hold"
+    ],
+    "148": [
+      "hold"
+    ],
+    "149": [
+      "cut"
+    ],
+    "150": [
+      "hold"
+    ],
+    "151": [
+      "hold"
+    ],
+    "152": [
+      "cut"
+    ],
+    "153": [
+      "hold"
+    ],
+    "154": [
+      "hold"
+    ],
+    "155": [
+      "cut"
+    ],
+    "156": [
+      "hold"
+    ],
+    "157": [
+      "hold"
+    ],
+    "158": [
+      "cut"
+    ],
+    "159": [
+      "hold"
+    ],
+    "160": [
+      "hold"
+    ],
+    "161": [
+      "cut"
+    ],
+    "162": [
+      "hold"
+    ],
+    "163": [
+      "hold"
+    ],
+    "164": [
+      "cut"
+    ],
+    "165": [
+      "hold"
+    ],
+    "166": [
+      "hold"
+    ],
+    "167": [
+      "cut"
+    ],
+    "168": [
+      "hold"
+    ],
+    "169": [
+      "hold"
+    ],
+    "170": [
+      "cut"
+    ],
+    "171": [
+      "hold"
+    ],
+    "172": [
+      "hold"
+    ],
+    "173": [
+      "cut"
+    ],
+    "174": [
+      "hold"
+    ],
+    "175": [
+      "hold"
+    ],
+    "176": [
+      "cut"
+    ],
+    "177": [
+      "hold"
+    ],
+    "178": [
+      "hold"
+    ],
+    "179": [
+      "cut"
+    ],
+    "180": [
+      "hold"
+    ],
+    "181": [
+      "hold"
+    ],
+    "182": [
+      "cut"
+    ],
+    "183": [
+      "hold"
+    ],
+    "184": [
+      "hold"
+    ],
+    "185": [
+      "cut"
+    ],
+    "186": [
+      "hold"
+    ],
+    "187": [
+      "hold"
+    ],
+    "188": [
+      "cut"
+    ],
+    "189": [
+      "hold"
+    ],
+    "190": [
+      "hold"
+    ],
+    "191": [
+      "cut"
+    ],
+    "192": [
+      "hold"
+    ],
+    "193": [
+      "hold"
+    ],
+    "194": [
+      "cut"
+    ],
+    "195": [
+      "hold"
+    ],
+    "196": [
+      "hold"
+    ],
+    "197": [
+      "cut"
+    ],
+    "198": [
+      "hold"
+    ],
+    "199": [
+      "hold"
+    ],
+    "200": [
+      "cut"
+    ],
+    "201": [
+      "hold"
+    ],
+    "202": [
+      "hold"
+    ],
+    "203": [
+      "cut"
+    ],
+    "204": [
+      "hold"
+    ],
+    "205": [
+      "hold"
+    ]
+  },
+  "notes": []
+}

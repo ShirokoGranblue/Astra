@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astra · 受击实机评审 · V003</title>
+<style>
+:root{color-scheme:dark;--ink:#f6f3ff;--dim:#b1b3c8;--lilac:#d4beff;--line:#343748;--mint:#8fe0c6}
+*{box-sizing:border-box}body{margin:0;background:#0b0e16;color:var(--ink);font:14px/1.55 "Segoe UI","Microsoft YaHei",sans-serif}
+main{width:min(1460px,96vw);margin:2vh auto 3vh;padding:0 12px}
+header,nav,.tools,footer,.rail,.strip{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header,footer{justify-content:space-between;margin:15px 0}
+h1{font-size:24px;letter-spacing:1px;margin:0}small{color:var(--lilac);letter-spacing:2px;font:12px monospace}
+#settle{border-color:var(--mint);color:var(--mint)}
+button{background:#1b1f30;color:var(--ink);border:1px solid var(--line);padding:7px 14px;font:inherit;cursor:pointer;border-radius:7px}
+button:hover{border-color:var(--lilac)}button[aria-pressed=true],#play{background:var(--lilac);color:#171122;border-color:transparent;font-weight:600}
+video{display:block;background:#040508;width:100%;max-height:59vh;object-fit:contain;border-radius:10px}
+.rail{margin:12px 0}input{flex:1;min-width:100px;accent-color:var(--lilac);cursor:pointer}
+output{font:14px Consolas,monospace;color:var(--ink);text-align:right;min-width:145px}
+.tools{margin:0 0 16px}.tools span{color:var(--dim);margin-left:auto}
+.strip{padding:9px 0;border-top:1px solid var(--line)}.strip strong{min-width:174px;font-size:15px}
+.strip button{padding:4px 11px;min-width:38px;font-variant-numeric:tabular-nums}
+.strip button.focus{color:#141027;background:var(--mint)}.strip strong em{font-style:normal;font-size:12px;color:var(--dim);margin-left:8px}
+.strip button[data-idle]{color:var(--mint)}.strip button.focus[data-idle]{color:#141027}
+footer{color:var(--dim);font-size:13px}a{color:var(--lilac);text-underline-offset:4px}#play{min-width:80px}
+@media(max-width:800px){main{padding:0 4px}button{padding:6px 9px}.tools span{margin-left:0}.strip strong{width:100%}.strip{gap:5px}.strip button{min-width:30px;padding:4px 8px}h1{font-size:21px}}
+</style>
+</head>
+<body>
+<main>
+<header><div><small>ASTRA　/　HURT_1　·　V003　/　36 Hz</small><h1>受击与回待机 · 两档均为原片 1.5×</h1></div>
+<nav id="sources" aria-label="评审画面"><button data-id="compare">同步对比</button><button data-id="normal">普通模式全片</button><button data-id="fast">快速模式全片</button></nav></header>
+<video id="film" muted playsinline preload="auto" loop aria-label="蜂群术士战斗录像"></video>
+<div class="rail"><input id="line" type="range" min="0" step="1" value="0" aria-label="录像帧"><output></output></div>
+<div class="tools">
+<button id="play">播放</button><button id="back">上一帧</button><button id="next">下一帧</button>
+<button id="chain">重播七连击</button><button id="settle">复看收势</button><button id="single">重播单击</button>
+<span>录像速度</span>
+<nav id="rates" aria-label="录像速度"><button>0.25×</button><button>0.5×</button><button aria-pressed="true">1×</button><button>1.5×</button><button>2×</button></nav>
+</div>
+<div id="marks"></div>
+<footer><span>点击序号查看命中。复看收势从七连击回待机前 0.5 秒播放，同步对比以普通模式为准。空格播放或暂停，左右键逐帧。</span>
+<nav><a href="compare/combat.mp4">并排短片</a><a href="trim/normal_half.mp4">普通档修剪前后半速对比</a><a href="clean/render/normal.mp4">无特效单击</a><a href="compare/contacts.png">接缝接触表</a><a href="metrics/hits.csv">逐击记录</a><a href="CHECK.md">测试报告</a></nav></footer>
+</main>
+<script>
+const $ = x=>document.querySelector(x), video=$('#film'), rail=$('#line');
+const data={"compare": ["compare/combat.mp4", 329, [30, 42, 54, 65, 78, 91, 104, 157, 217, 299], [30, 36, 43, 50, 57, 64, 71, 137, 217, 299]], "normal": ["normal/normal.mp4", 945, [212, 224, 236, 247, 260, 273, 286, 339, 632, 714], null], "fast": ["fast/normal.mp4", 688, null, [126, 132, 139, 146, 153, 160, 167, 233, 430, 512]]}, times={"normal": "1.36 s", "fast": "1.36 s"}, singleLead=30;
+let rate=1, current, primary, last=-1;
+function show(frame){
+ if(last===frame)return;
+ last=frame;
+ rail.value=frame;
+ $('output').textContent=String(frame).padStart(3,'0')+' / '+(current[1]-1)+'   '+(frame/60).toFixed(2)+' s';
+ for(const row of document.querySelectorAll('.strip')){
+   let mark=null;
+   for(const b of row.querySelectorAll('button')){
+     b.classList.remove('focus');
+     if(+b.dataset.n<=frame)mark=b;
+   }
+   if(mark && !(mark.dataset.idle && frame>=primary[8]-singleLead && frame<primary[8]))mark.classList.add('focus');
+ }
+}
+function seek(n,run=false){
+ video.pause();
+ const k=Math.max(0,Math.min(current[1]-1,n));
+ video.currentTime=(k+.15)/60;
+ show(k);
+ if(run)play();
+}
+function choose(id){
+ current=data[id];primary=current[2]||current[3];
+ for(const b of document.querySelectorAll('#sources button'))b.setAttribute('aria-pressed',b.dataset.id===id);
+ video.pause();video.src=current[0];video.defaultPlaybackRate=rate;video.playbackRate=rate;
+ rail.max=current[1]-1;
+ $('#marks').replaceChildren();
+ for(const [pos,title,mode] of [[2,'普通模式','normal'],[3,'快速模式','fast']]){
+   const marks=current[pos];
+   if(!marks)continue;
+   const row=document.createElement('div');
+   row.className='strip';row.dataset.mode=mode;
+   row.innerHTML='<strong>'+title+'<em>单击 '+times[mode]+'</em></strong>';
+   function jump(n,label,part,kind){
+     const b=document.createElement('button');
+     b.textContent=label;b.dataset.n=n;b.dataset.kind=kind;
+     if(kind==='idle')b.dataset.idle='true';
+     b.title=title+' · '+part+' · '+label+' · 录像帧 '+n;
+     b.setAttribute('aria-label',b.title);
+     b.onclick=()=>seek(n);
+     row.append(b);
+   }
+   for(let i=0;i<7;i++)jump(marks[i],i===6?'7 末击':String(i+1),'七连击','hit');
+   jump(marks[7]-1,'接缝前 '+(marks[7]-1),'七连击','seam');
+   jump(marks[7],'回待机 '+marks[7],'七连击','idle');
+   jump(marks[8],'单击','单次受击','hit');
+   jump(marks[9]-1,'接缝前 '+(marks[9]-1),'单次受击','seam');
+   jump(marks[9],'回待机 '+marks[9],'单次受击','idle');
+   $('#marks').append(row);
+ }
+ last=-1;show(0);
+}
+async function play(){
+ try{await video.play()}catch(e){if(e.name!=='AbortError')throw e}
+}
+function toggle(){if(video.paused)play();else video.pause()}
+video.onplay=()=>$('#play').textContent='暂停';
+video.onpause=()=>$('#play').textContent='播放';
+video.onclick=$('#play').onclick=toggle;
+video.onerror=()=>$('output').textContent='请用本地浏览器打开';
+rail.oninput=()=>seek(+rail.value);
+$('#back').onclick=()=>seek(last-1);$('#next').onclick=()=>seek(last+1);
+$('#chain').onclick=()=>seek(primary[0]-30,true);
+$('#settle').onclick=()=>seek(primary[7]-30,true);
+$('#single').onclick=()=>seek(primary[8]-singleLead,true);
+for(const b of document.querySelectorAll('#sources button'))b.onclick=()=>choose(b.dataset.id);
+for(const b of document.querySelectorAll('#rates button'))b.onclick=()=>{
+ rate=parseFloat(b.textContent);video.defaultPlaybackRate=rate;video.playbackRate=rate;
+ for(const other of document.querySelectorAll('#rates button'))other.setAttribute('aria-pressed',other===b);
+};
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.code==='Space'){e.preventDefault();toggle()}
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();seek(last+(e.key==='ArrowLeft'?-1:1))}
+});
+function tick(){
+ if(!video.seeking&&!video.paused)show(Math.min(current[1]-1,Math.floor(video.currentTime*60+.00001)));
+ requestAnimationFrame(tick);
+}
+choose('compare');tick();
+</script>
+</body></html>

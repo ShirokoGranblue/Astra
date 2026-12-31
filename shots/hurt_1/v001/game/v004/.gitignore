@@ -1,0 +1,6 @@
+# Disposable game copy, runtime profiles and uncompressed viewport streams
+.local/
+**/bin/
+**/obj/
+**/.godot/
+**/capture.rgba

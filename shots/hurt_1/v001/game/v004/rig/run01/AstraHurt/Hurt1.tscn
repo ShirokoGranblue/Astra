@@ -1,0 +1,653 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Texture2D" path="res://AstraHurt/skin/page1.res" id="1_ihsxc"]
+[ext_resource type="Texture2D" path="res://AstraHurt/skin/page2.res" id="2_bf2h5"]
+[ext_resource type="Texture2D" path="res://AstraHurt/skin/page0.res" id="3_f30dh"]
+[ext_resource type="Animation" path="res://AstraHurt/hurt_1.res" id="4_vblb5"]
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_quuth"]
+_data = {
+&"hurt_1": ExtResource("4_vblb5")
+}
+
+[node name="Hurt1" type="Node2D"]
+
+[node name="Skeleton2D" type="Skeleton2D" parent="."]
+scale = Vector2(0.5, 0.5)
+
+[node name="Pelvis" type="Bone2D" parent="Skeleton2D"]
+position = Vector2(24.21045, -696.8337)
+rest = Transform2D(1, 0, 0, 1, 24.21045, -696.8337)
+auto_calculate_length_and_angle = false
+length = 102.0784
+bone_angle = -92.245735
+
+[node name="Spine" type="Bone2D" parent="Skeleton2D/Pelvis"]
+position = Vector2(-4, -102)
+rest = Transform2D(1, 0, 0, 1, -4, -102)
+auto_calculate_length_and_angle = false
+length = 39.0
+bone_angle = -112.619865
+
+[node name="Neck" type="Bone2D" parent="Skeleton2D/Pelvis/Spine"]
+position = Vector2(-15, -36)
+rest = Transform2D(1, 0, 0, 1, -15, -36)
+auto_calculate_length_and_angle = false
+length = 69.33624
+bone_angle = -104.37203
+
+[node name="Head" type="Bone2D" parent="Skeleton2D/Pelvis/Spine/Neck"]
+position = Vector2(-17.21045, -67.16632)
+rest = Transform2D(1, 0, 0, 1, -17.21045, -67.16632)
+auto_calculate_length_and_angle = false
+length = 95.02105
+bone_angle = -91.20605
+
+[node name="Hair" type="Bone2D" parent="Skeleton2D/Pelvis/Spine/Neck/Head"]
+rest = Transform2D(1, 0, 0, 1, 0, 0)
+auto_calculate_length_and_angle = false
+length = 382.10144
+bone_angle = 111.23278
+
+[node name="HairTip" type="Bone2D" parent="Skeleton2D/Pelvis/Spine/Neck/Head/Hair"]
+position = Vector2(-138.3811, 356.16315)
+rest = Transform2D(1, 0, 0, 1, -138.3811, 356.16315)
+auto_calculate_length_and_angle = false
+length = 12.0
+bone_angle = 0.0
+
+[node name="Ink_HairInk" type="Sprite2D" parent="Skeleton2D/Pelvis/Spine/Neck/Head/Hair"]
+z_index = 1
+texture_filter = 2
+position = Vector2(-326, -88)
+scale = Vector2(2, 2)
+texture = ExtResource("1_ihsxc")
+centered = false
+region_enabled = true
+region_rect = Rect2(744, 260, 177, 243)
+
+[node name="Forelock" type="Bone2D" parent="Skeleton2D/Pelvis/Spine/Neck/Head"]
+position = Vector2(-2, -95)
+rest = Transform2D(1, 0, 0, 1, -2, -95)
+auto_calculate_length_and_angle = false
+length = 12.0
+bone_angle = 0.0
+
+[node name="Ink_Spring" type="Sprite2D" parent="Skeleton2D/Pelvis/Spine/Neck/Head/Forelock"]
+z_index = 12
+texture_filter = 2
+position = Vector2(-14, -47)
+scale = Vector2(2, 2)
+texture = ExtResource("2_bf2h5")
+centered = false
+region_enabled = true
+region_rect = Rect2(1566, 467, 28, 28)
+
+[node name="SideLock" type="Bone2D" parent="Skeleton2D/Pelvis/Spine/Neck/Head"]
+position = Vector2(-28, -10)
+rest = Transform2D(1, 0, 0, 1, -28, -10)
+auto_calculate_length_and_angle = false
+length = 12.0
+bone_angle = 0.0
+
+[node name="Ink_SilverLock" type="Sprite2D" parent="Skeleton2D/Pelvis/Spine/Neck/Head/SideLock"]
+z_index = 13
+texture_filter = 2
+position = Vector2(-56, -26)
+scale = Vector2(2, 2)
+texture = ExtResource("2_bf2h5")
+centered = false
+region_enabled = true
+region_rect = Rect2(598, 94, 44, 75)
+
+[node name="Ink_Profile" type="Sprite2D" parent="Skeleton2D/Pelvis/Spine/Neck/Head"]
+z_index = 12
+texture_filter = 2
+position = Vector2(-98, -158)
+scale = Vector2(2, 2)
+texture = ExtResource("1_ihsxc")
+centered = false
+region_enabled = true
+region_rect = Rect2(1239, 3446, 101, 116)
+
+[node name="Ink_Nape" type="Sprite2D" parent="Skeleton2D/Pelvis/Spine/Neck"]
+z_index = 9
+texture_filter = 2
+position = Vector2(-81.21046, -87.16633)
+scale = Vector2(2, 2)
+texture = ExtResource("2_bf2h5")
+centered = false
+region_enabled = true
+region_rect = Rect2(3189, 94, 80, 73)
+
+[node name="LeftShoulder" type="Bone2D" parent="Skeleton2D/Pelvis/Spine"]
+position = Vector2(71.24957, -8.526306)
+rest = Transform2D(1, 0, 0, 1, 71.24957, -8.526306)
+auto_calculate_length_and_angle = false
+length = 131.49855
+bone_angle = 67.18974
+
+[node name="LeftElbow" type="Bone2D" parent="Skeleton2D/Pelvis/Spine/LeftShoulder"]
+position = Vector2(50.97943, 121.21454)
+rotation = -0.0073182415
+rest = Transform2D(0.99997324, -0.0073181763, 0.0073181763, 0.99997324, 50.97943, 121.21454)
+auto_calculate_length_and_angle = false
+length = 121.383255
+bone_angle = 67.60895
+
+[node name="LeftHand" type="Bone2D" parent="Skeleton2D/Pelvis/Spine/LeftShoulder/LeftElbow"]
+position = Vector2(46.238037, 112.23163)
+rotation = 0.0073182415
+rest = Transform2D(0.99997324, 0.0073181763, -0.0073181763, 0.99997324, 46.238037, 112.23163)
+auto_calculate_length_and_angle = false
+length = 42.047565
+bone_angle = 65.47415
+
+[node name="Fingers" type="Bone2D" parent="Skeleton2D/Pelvis/Spine/LeftShoulder/LeftElbow/LeftHand"]
+position = Vector2(17.454102, 38.253784)
+rest = Transform2D(1, 0, 0, 1, 17.454102, 38.253784)
+auto_calculate_length_and_angle = false
+length = 12.0
+bone_angle = 0.0
+
+[node name="Ink_OpenHand" type="Sprite2D" parent="Skeleton2D/Pelvis/Spine/LeftShoulder/LeftElbow/LeftHand"]
+z_index = 8
+texture_filter = 2
+position = Vector2(-37.497498, -67.74486)
+scale = Vector2(2, 2)
+texture = ExtResource("2_bf2h5")
+centered = false
+region_enabled = true
+region_rect = Rect2(3305, 4, 35, 76)
+
+[node name="Ink_IvorySleeve" type="Sprite2D" parent="Skeleton2D/Pelvis/Spine/LeftShoulder/LeftElbow"]
+z_index = 6
+texture_filter = 2
+position = Vector2(-75.443245, -136.41028)
+rotation = 0.0073182415
+scale = Vector2(2, 2)
+texture = ExtResource("1_ihsxc")
+centered = false
+region_enabled = true
+region_rect = Rect2(1710, 3698, 60, 102)
+
+[node name="Mantle" type="Bone2D" parent="Skeleton2D/Pelvis/Spine/LeftShoulder"]
+rest = Transform2D(1, 0, 0, 1, 0, 0)
+auto_calculate_length_and_angle = false
+length = 509.73483
+bone_angle = 70.45384
+
+[node name="MantleTip" type="Bone2D" parent="Skeleton2D/Pelvis/Spine/LeftShoulder/Mantle"]
+position = Vector2(170.53998, 480.36)
+rest = Transform2D(1, 0, 0, 1, 170.53998, 480.36)
+auto_calculate_length_and_angle = false
+length = 12.0
+bone_angle = 0.0
+
+[node name="Ink_MantleSilk" type="Sprite2D" parent="Skeleton2D/Pelvis/Spine/LeftShoulder/Mantle"]
+z_index = 7
+texture_filter = 2
+position = Vector2(-39.46, 15.36)
+scale = Vector2(2, 2)
+texture = ExtResource("1_ihsxc")
+centered = false
+region_enabled = true
+region_rect = Rect2(1153, 760, 107, 234)
+
+[node name="Ink_RosePauldron" type="Sprite2D" parent="Skeleton2D/Pelvis/Spine/LeftShoulder"]
+z_index = 11
+texture_filter = 2
+position = Vector2(-55.46, -72.64)
+scale = Vector2(2, 2)
+texture = ExtResource("1_ihsxc")
+centered = false
+region_enabled = true
+region_rect = Rect2(2908, 3814, 61, 86)
+
+[node name="WingL" type="Bone2D" parent="Skeleton2D/Pelvis/Spine"]
+position = Vector2(-111.54883, 13.187988)
+rest = Transform2D(1, 0, 0, 1, -111.54883, 13.187988)
+auto_calculate_length_and_angle = false
+length = 130.5019
+bone_angle = -154.43803
+
+[node name="WingLMid" type="Bone2D" parent="Skeleton2D/Pelvis/Spine/WingL"]
+position = Vector2(-117.72827, -56.309875)
+rotation = 2.2423544
+rest = Transform2D(-0.62220645, 0.7828532, -0.7828532, -0.62220645, -117.72827, -56.309875)
+auto_calculate_length_and_angle = false
+length = 398.47864
+bone_angle = 0.0
+
+[node name="WingLTip" type="Bone2D" parent="Skeleton2D/Pelvis/Spine/WingL/WingLMid"]
+position = Vector2(398.47864, 0)
+rotation = -2.2423544
+rest = Transform2D(-0.62220645, -0.7828532, 0.7828532, -0.62220645, 398.47864, 0)
+auto_calculate_length_and_angle = false
+length = 12.0
+bone_angle = 0.0
+
+[node name="Ink_WingLInk" type="Sprite2D" parent="Skeleton2D/Pelvis/Spine/WingL"]
+texture_filter = 2
+position = Vector2(-368.6616, -60.3543)
+scale = Vector2(2, 2)
+texture = ExtResource("1_ihsxc")
+centered = false
+region_enabled = true
+region_rect = Rect2(834, 2670, 157, 160)
+
+[node name="WingR" type="Bone2D" parent="Skeleton2D/Pelvis/Spine"]
+position = Vector2(71.24957, -8.526306)
+rest = Transform2D(1, 0, 0, 1, 71.24957, -8.526306)
+auto_calculate_length_and_angle = false
+length = 71.83103
+bone_angle = -57.56024
+
+[node name="WingRMid" type="Bone2D" parent="Skeleton2D/Pelvis/Spine/WingR"]
+position = Vector2(38.531067, -60.622223)
+rotation = 1.1095691
+rest = Transform2D(0.44504747, 0.895507, -0.895507, 0.44504747, 38.531067, -60.622223)
+auto_calculate_length_and_angle = false
+length = 341.61658
+bone_angle = 1.02367885e-05
+
+[node name="WingRTip" type="Bone2D" parent="Skeleton2D/Pelvis/Spine/WingR/WingRMid"]
+position = Vector2(341.61658, 6.1035156e-05)
+rotation = -1.1095691
+rest = Transform2D(0.44504747, -0.895507, 0.895507, 0.44504747, 341.61658, 6.1035156e-05)
+auto_calculate_length_and_angle = false
+length = 12.0
+bone_angle = 0.0
+
+[node name="Ink_WingRInk" type="Sprite2D" parent="Skeleton2D/Pelvis/Spine/WingR"]
+texture_filter = 2
+position = Vector2(-5.46, -62.64)
+scale = Vector2(2, 2)
+texture = ExtResource("1_ihsxc")
+centered = false
+region_enabled = true
+region_rect = Rect2(3044, 2670, 100, 156)
+
+[node name="RightShoulder" type="Bone2D" parent="Skeleton2D/Pelvis/Spine"]
+position = Vector2(-111.54883, 13.187988)
+rotation = -4.4235396e-05
+rest = Transform2D(1, -4.4235396e-05, 4.4235396e-05, 1, -111.54883, 13.187988)
+auto_calculate_length_and_angle = false
+length = 101.01349
+bone_angle = 111.72676
+
+[node name="RightElbow" type="Bone2D" parent="Skeleton2D/Pelvis/Spine/RightShoulder"]
+position = Vector2(-37.39325, 93.83746)
+rotation = 0.00027598167
+rest = Transform2D(0.99999994, 0.00027598167, -0.00027598167, 0.99999994, -37.39325, 93.83746)
+auto_calculate_length_and_angle = false
+length = 136.72804
+bone_angle = 119.947815
+
+[node name="RightWrist" type="Bone2D" parent="Skeleton2D/Pelvis/Spine/RightShoulder/RightElbow"]
+position = Vector2(-68.256165, 118.47217)
+rotation = -0.00023174623
+rest = Transform2D(1, -0.00023174623, 0.00023174623, 1, -68.256165, 118.47217)
+auto_calculate_length_and_angle = false
+length = 42.941853
+bone_angle = 107.50526
+
+[node name="Fist" type="Bone2D" parent="Skeleton2D/Pelvis/Spine/RightShoulder/RightElbow/RightWrist"]
+position = Vector2(-12.916626, 40.953186)
+rest = Transform2D(1, 0, 0, 1, -12.916626, 40.953186)
+auto_calculate_length_and_angle = false
+length = 51.000015
+bone_angle = 135.26376
+
+[node name="Guard" type="Bone2D" parent="Skeleton2D/Pelvis/Spine/RightShoulder/RightElbow/RightWrist/Fist"]
+position = Vector2(-36.22809, 35.896057)
+rest = Transform2D(1, 0, 0, 1, -36.22809, 35.896057)
+auto_calculate_length_and_angle = false
+length = 548.0
+bone_angle = 135.26376
+
+[node name="Tip" type="Bone2D" parent="Skeleton2D/Pelvis/Spine/RightShoulder/RightElbow/RightWrist/Fist/Guard"]
+position = Vector2(-389.2743, 385.70654)
+rotation = 2.3607981
+rest = Transform2D(-0.7103545, 0.7038441, -0.7038441, -0.7103545, -389.2743, 385.70654)
+auto_calculate_length_and_angle = false
+length = 12.0
+bone_angle = 0.0
+
+[node name="Ink_SwordGrip" type="Sprite2D" parent="Skeleton2D/Pelvis/Spine/RightShoulder/RightElbow/RightWrist/Fist/Guard"]
+z_index = 15
+texture_filter = 2
+position = Vector2(-393.8442, -145.499)
+scale = Vector2(2, 2)
+texture = ExtResource("3_f30dh")
+centered = false
+region_enabled = true
+region_rect = Rect2(4, 3478, 261, 268)
+
+[node name="Pommel" type="Bone2D" parent="Skeleton2D/Pelvis/Spine/RightShoulder/RightElbow/RightWrist/Fist"]
+position = Vector2(73.87689, -73.19977)
+rotation = -0.7807944
+rest = Transform2D(0.7103546, -0.70384395, 0.70384395, 0.7103546, 73.87689, -73.19977)
+auto_calculate_length_and_angle = false
+length = 17.0
+bone_angle = 89.999794
+
+[node name="Chain" type="Bone2D" parent="Skeleton2D/Pelvis/Spine/RightShoulder/RightElbow/RightWrist/Fist/Pommel"]
+position = Vector2(6.1035156e-05, 17)
+rotation = 0.7266892
+rest = Transform2D(0.7473782, 0.66439885, -0.66439885, 0.7473782, 6.1035156e-05, 17)
+auto_calculate_length_and_angle = false
+length = 31.860107
+bone_angle = 90.0
+
+[node name="Star" type="Bone2D" parent="Skeleton2D/Pelvis/Spine/RightShoulder/RightElbow/RightWrist/Fist/Pommel/Chain"]
+position = Vector2(0, 31.860107)
+rest = Transform2D(1, 0, 0, 1, 0, 31.860107)
+auto_calculate_length_and_angle = false
+length = 23.363892
+bone_angle = 90.0
+
+[node name="Crystal" type="Bone2D" parent="Skeleton2D/Pelvis/Spine/RightShoulder/RightElbow/RightWrist/Fist/Pommel/Chain/Star"]
+position = Vector2(0, 23.363892)
+rest = Transform2D(1, 0, 0, 1, 0, 23.363892)
+auto_calculate_length_and_angle = false
+length = 12.0
+bone_angle = 0.0
+
+[node name="Ink_Drop" type="Sprite2D" parent="Skeleton2D/Pelvis/Spine/RightShoulder/RightElbow/RightWrist/Fist/Pommel/Chain"]
+z_index = 15
+texture_filter = 2
+position = Vector2(-11.546686, -7.1140504)
+rotation = 0.054105207
+scale = Vector2(2, 2)
+texture = ExtResource("2_bf2h5")
+centered = false
+region_enabled = true
+region_rect = Rect2(3388, 409, 14, 40)
+
+[node name="Ink_PearlSleeve" type="Sprite2D" parent="Skeleton2D/Pelvis/Spine/RightShoulder/RightElbow"]
+z_index = 14
+texture_filter = 2
+position = Vector2(-45.29294, -88.18291)
+rotation = -0.00023174628
+scale = Vector2(2, 2)
+texture = ExtResource("1_ihsxc")
+centered = false
+region_enabled = true
+region_rect = Rect2(1591, 3919, 53, 85)
+
+[node name="WhiteCap" type="Bone2D" parent="Skeleton2D/Pelvis/Spine/RightShoulder"]
+rotation = 4.4235396e-05
+rest = Transform2D(1, 4.4235396e-05, -4.4235396e-05, 1, 0, 0)
+auto_calculate_length_and_angle = false
+length = 12.0
+bone_angle = 0.0
+
+[node name="Ink_StarPauldron" type="Sprite2D" parent="Skeleton2D/Pelvis/Spine/RightShoulder/WhiteCap"]
+z_index = 14
+texture_filter = 2
+position = Vector2(-56.6616, -56.3543)
+scale = Vector2(2, 2)
+texture = ExtResource("2_bf2h5")
+centered = false
+region_enabled = true
+region_rect = Rect2(1109, 335, 59, 54)
+
+[node name="Ink_Carapace" type="Sprite2D" parent="Skeleton2D/Pelvis/Spine"]
+z_index = 10
+texture_filter = 2
+position = Vector2(-86.21046, -71.16633)
+scale = Vector2(2, 2)
+texture = ExtResource("2_bf2h5")
+centered = false
+region_enabled = true
+region_rect = Rect2(3853, 178, 75, 68)
+
+[node name="Tail" type="Bone2D" parent="Skeleton2D/Pelvis"]
+position = Vector2(11, 139)
+rest = Transform2D(1, 0, 0, 1, 11, 139)
+auto_calculate_length_and_angle = false
+length = 435.69897
+bone_angle = 41.108253
+
+[node name="TailMid" type="Bone2D" parent="Skeleton2D/Pelvis/Tail"]
+position = Vector2(328.28552, 286.46503)
+rotation = 2.3551385
+rest = Transform2D(-0.70635974, 0.7078531, -0.7078531, -0.70635974, 328.28552, 286.46503)
+auto_calculate_length_and_angle = false
+length = 258.63977
+bone_angle = 0.0
+
+[node name="TailTip" type="Bone2D" parent="Skeleton2D/Pelvis/Tail/TailMid"]
+position = Vector2(258.63977, 0)
+rotation = -2.3551385
+rest = Transform2D(-0.70635974, -0.7078531, 0.7078531, -0.70635974, 258.63977, 0)
+auto_calculate_length_and_angle = false
+length = 12.0
+bone_angle = 0.0
+
+[node name="Ink_TailInk" type="Sprite2D" parent="Skeleton2D/Pelvis/Tail"]
+texture_filter = 2
+position = Vector2(-31.210459, -30.16633)
+scale = Vector2(2, 2)
+texture = ExtResource("3_f30dh")
+centered = false
+region_enabled = true
+region_rect = Rect2(2014, 3754, 199, 253)
+
+[node name="Train" type="Bone2D" parent="Skeleton2D/Pelvis"]
+rest = Transform2D(1, 0, 0, 1, 0, 0)
+auto_calculate_length_and_angle = false
+length = 715.50934
+bone_angle = 117.29631
+
+[node name="TrainTip" type="Bone2D" parent="Skeleton2D/Pelvis/Train"]
+position = Vector2(-328.1272, 635.835)
+rest = Transform2D(1, 0, 0, 1, -328.1272, 635.835)
+auto_calculate_length_and_angle = false
+length = 12.0
+bone_angle = 0.0
+
+[node name="Ink_TrainInk" type="Sprite2D" parent="Skeleton2D/Pelvis/Train"]
+z_index = 1
+texture_filter = 2
+position = Vector2(-402.21045, 18.83367)
+scale = Vector2(2, 2)
+texture = ExtResource("3_f30dh")
+centered = false
+region_enabled = true
+region_rect = Rect2(1768, 1344, 286, 310)
+
+[node name="RightHip" type="Bone2D" parent="Skeleton2D/Pelvis"]
+position = Vector2(-37, 119)
+rotation = 0.25746873
+rest = Transform2D(0.9670376, 0.25463355, -0.25463355, 0.9670376, -37, 119)
+auto_calculate_length_and_angle = false
+length = 291.44025
+bone_angle = 89.99997
+
+[node name="RightKnee" type="Bone2D" parent="Skeleton2D/Pelvis/RightHip"]
+position = Vector2(0.00012207031, 291.44025)
+rotation = -0.25746873
+rest = Transform2D(0.9670376, -0.25463355, 0.25463355, 0.9670376, 0.00012207031, 291.44025)
+auto_calculate_length_and_angle = false
+length = 183.84776
+bone_angle = 104.48976
+
+[node name="RightAnkle" type="Bone2D" parent="Skeleton2D/Pelvis/RightHip/RightKnee"]
+position = Vector2(-46, 178)
+rest = Transform2D(1, 0, 0, 1, -46, 178)
+auto_calculate_length_and_angle = false
+length = 118.15244
+bone_angle = 92.910835
+
+[node name="RightSole" type="Bone2D" parent="Skeleton2D/Pelvis/RightHip/RightKnee/RightAnkle"]
+position = Vector2(-6, 118)
+rest = Transform2D(1, 0, 0, 1, -6, 118)
+auto_calculate_length_and_angle = false
+length = 12.0
+bone_angle = 0.0
+
+[node name="Ink_RightBoot" type="Sprite2D" parent="Skeleton2D/Pelvis/RightHip/RightKnee/RightAnkle"]
+z_index = 3
+texture_filter = 2
+position = Vector2(-37, -14)
+scale = Vector2(2, 2)
+texture = ExtResource("2_bf2h5")
+centered = false
+region_enabled = true
+region_rect = Rect2(3146, 94, 35, 73)
+
+[node name="Ink_RightGreave" type="Sprite2D" parent="Skeleton2D/Pelvis/RightHip/RightKnee"]
+z_index = 2
+texture_filter = 2
+position = Vector2(-63, -44)
+scale = Vector2(2, 2)
+texture = ExtResource("1_ihsxc")
+centered = false
+region_enabled = true
+region_rect = Rect2(3574, 3575, 53, 108)
+
+[node name="Ink_RightThigh" type="Sprite2D" parent="Skeleton2D/Pelvis/RightHip"]
+z_index = 1
+texture_filter = 2
+position = Vector2(-100.05673, 9.62886)
+rotation = -0.25746873
+scale = Vector2(2, 2)
+texture = ExtResource("1_ihsxc")
+centered = false
+region_enabled = true
+region_rect = Rect2(831, 3002, 80, 142)
+
+[node name="LeftHip" type="Bone2D" parent="Skeleton2D/Pelvis"]
+position = Vector2(42, 119)
+rotation = -0.048716374
+rest = Transform2D(0.99881357, -0.048697107, 0.048697107, 0.99881357, 42, 119)
+auto_calculate_length_and_angle = false
+length = 283.16962
+bone_angle = 90.0
+
+[node name="LeftKnee" type="Bone2D" parent="Skeleton2D/Pelvis/LeftHip"]
+position = Vector2(0, 283.16962)
+rotation = 0.048716374
+rest = Transform2D(0.99881357, 0.048697107, -0.048697107, 0.99881357, 0, 283.16962)
+auto_calculate_length_and_angle = false
+length = 176.07101
+bone_angle = 88.37271
+
+[node name="LeftAnkle" type="Bone2D" parent="Skeleton2D/Pelvis/LeftHip/LeftKnee"]
+position = Vector2(5, 176)
+rest = Transform2D(1, 0, 0, 1, 5, 176)
+auto_calculate_length_and_angle = false
+length = 122.48265
+bone_angle = 76.304115
+
+[node name="LeftSole" type="Bone2D" parent="Skeleton2D/Pelvis/LeftHip/LeftKnee/LeftAnkle"]
+position = Vector2(29, 119)
+rest = Transform2D(1, 0, 0, 1, 29, 119)
+auto_calculate_length_and_angle = false
+length = 12.0
+bone_angle = 0.0
+
+[node name="Ink_LeftBoot" type="Sprite2D" parent="Skeleton2D/Pelvis/LeftHip/LeftKnee/LeftAnkle"]
+z_index = 5
+texture_filter = 2
+position = Vector2(-35, -13)
+scale = Vector2(2, 2)
+texture = ExtResource("2_bf2h5")
+centered = false
+region_enabled = true
+region_rect = Rect2(2839, 259, 62, 67)
+
+[node name="Ink_LeftGreave" type="Sprite2D" parent="Skeleton2D/Pelvis/LeftHip/LeftKnee"]
+z_index = 4
+texture_filter = 2
+position = Vector2(-34, -47)
+scale = Vector2(2, 2)
+texture = ExtResource("1_ihsxc")
+centered = false
+region_enabled = true
+region_rect = Rect2(3109, 3575, 33, 109)
+
+[node name="Ink_LeftThigh" type="Sprite2D" parent="Skeleton2D/Pelvis/LeftHip"]
+z_index = 3
+texture_filter = 2
+position = Vector2(-33.187828, -21.808355)
+rotation = 0.048716374
+scale = Vector2(2, 2)
+texture = ExtResource("1_ihsxc")
+centered = false
+region_enabled = true
+region_rect = Rect2(3121, 3002, 42, 139)
+
+[node name="Skirt" type="Bone2D" parent="Skeleton2D/Pelvis"]
+rest = Transform2D(1, 0, 0, 1, 0, 0)
+auto_calculate_length_and_angle = false
+length = 670.919
+bone_angle = 129.7517
+
+[node name="SkirtTip" type="Bone2D" parent="Skeleton2D/Pelvis/Skirt"]
+position = Vector2(-429.02707, 515.81793)
+rest = Transform2D(1, 0, 0, 1, -429.02707, 515.81793)
+auto_calculate_length_and_angle = false
+length = 12.0
+bone_angle = 0.0
+
+[node name="Ink_SkirtInk" type="Sprite2D" parent="Skeleton2D/Pelvis/Skirt"]
+z_index = 5
+texture_filter = 2
+position = Vector2(-432.21045, 24.83367)
+scale = Vector2(2, 2)
+texture = ExtResource("3_f30dh")
+centered = false
+region_enabled = true
+region_rect = Rect2(1985, 2293, 337, 288)
+
+[node name="Sash" type="Bone2D" parent="Skeleton2D/Pelvis"]
+rest = Transform2D(1, 0, 0, 1, 0, 0)
+auto_calculate_length_and_angle = false
+length = 336.83398
+bone_angle = 88.83175
+
+[node name="SashTip" type="Bone2D" parent="Skeleton2D/Pelvis/Sash"]
+position = Vector2(6.8674927, 336.76398)
+rest = Transform2D(1, 0, 0, 1, 6.8674927, 336.76398)
+auto_calculate_length_and_angle = false
+length = 12.0
+bone_angle = 0.0
+
+[node name="Ink_SashInk" type="Sprite2D" parent="Skeleton2D/Pelvis/Sash"]
+z_index = 13
+texture_filter = 2
+position = Vector2(-90.21046, 10.833671)
+scale = Vector2(2, 2)
+texture = ExtResource("1_ihsxc")
+centered = false
+region_enabled = true
+region_rect = Rect2(1642, 2111, 73, 178)
+
+[node name="Ink_LowerDrape" type="Sprite2D" parent="Skeleton2D/Pelvis"]
+z_index = 6
+texture_filter = 2
+position = Vector2(61.789543, 50.83367)
+scale = Vector2(2, 2)
+texture = ExtResource("1_ihsxc")
+centered = false
+region_enabled = true
+region_rect = Rect2(1981, 2840, 84, 148)
+
+[node name="Ink_Stays" type="Sprite2D" parent="Skeleton2D/Pelvis"]
+z_index = 9
+texture_filter = 2
+position = Vector2(-74.21046, -47.16633)
+scale = Vector2(2, 2)
+texture = ExtResource("2_bf2h5")
+centered = false
+region_enabled = true
+region_rect = Rect2(74, 409, 70, 49)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+callback_mode_discrete = 2
+libraries = {
+&"": SubResource("AnimationLibrary_quuth")
+}

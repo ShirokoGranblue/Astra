@@ -1,0 +1,100 @@
+{
+  "segments": [
+    {
+      "section": 1,
+      "comparison_begin": 0,
+      "frames": 187,
+      "normal": {
+        "start": 182,
+        "stop_exclusive": 369,
+        "hit_local": [
+          30,
+          41,
+          54,
+          67,
+          80,
+          93,
+          106
+        ],
+        "idle_local": 158,
+        "last_hurt_cel": 55,
+        "return_output": 340,
+        "return_comparison": 158,
+        "lead": 30,
+        "idle_frames": 29,
+        "end_card_frames": 0
+      },
+      "fast": {
+        "start": 97,
+        "stop_exclusive": 284,
+        "hit_local": [
+          30,
+          34,
+          40,
+          48,
+          54,
+          61,
+          68
+        ],
+        "idle_local": 136,
+        "last_hurt_cel": 55,
+        "return_output": 233,
+        "return_comparison": 136,
+        "lead": 30,
+        "idle_frames": 51,
+        "end_card_frames": 0
+      },
+      "lead": 30
+    },
+    {
+      "section": 2,
+      "comparison_begin": 187,
+      "frames": 142,
+      "normal": {
+        "start": 606,
+        "stop_exclusive": 748,
+        "hit_local": [
+          30
+        ],
+        "idle_local": 112,
+        "last_hurt_cel": 55,
+        "return_output": 718,
+        "return_comparison": 299,
+        "lead": 30,
+        "idle_frames": 30,
+        "end_card_frames": 0
+      },
+      "fast": {
+        "start": 401,
+        "stop_exclusive": 543,
+        "hit_local": [
+          29
+        ],
+        "idle_local": 112,
+        "last_hurt_cel": 55,
+        "return_output": 513,
+        "return_comparison": 299,
+        "lead": 29,
+        "idle_frames": 30,
+        "end_card_frames": 0
+      },
+      "lead": 30
+    }
+  ],
+  "width": 1600,
+  "height": 792,
+  "frames": 329,
+  "fps": 60,
+  "seconds": 5.483333333333333,
+  "hurt_hz": 36,
+  "reference_rate": 1.5,
+  "sha256": "a45fc301d793654868596fe1849cf470e02e6cd4c0f7442431943672acfb19b3",
+  "source_sha256": {
+    "normal": "a1e60d86c59b8bcd1275bafb22db7cb0e3884d64022cf46fc5e856f00f63fc42",
+    "fast": "1110bbf8966bed7aa4f220544956af66a30e6aa4023b3b23ef31c818d436586c"
+  },
+  "max_rgb_sample_mae": {
+    "normal": 1.907,
+    "fast": 2.124
+  }
+}

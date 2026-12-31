@@ -1,0 +1,84 @@
+[
+  {
+    "take": "normal01",
+    "mode": "Normal",
+    "cap": 60,
+    "samples": {
+      "natural": 927,
+      "phases": 795
+    },
+    "attack_interval_ms": [
+      189.408,
+      216.726
+    ],
+    "hp_to_pose_ms": [
+      3.709,
+      25.402
+    ],
+    "returns": [
+      55,
+      55,
+      55,
+      55,
+      55,
+      55
+    ],
+    "seven_ms": 2097.769,
+    "single_ms": 1363.687,
+    "clock_hz": 36,
+    "single_hz": 35.952,
+    "recovery_hz": 35.956,
+    "last_damage_to_idle_ms": 884.573,
+    "turn2_observed_ms": 29512.275,
+    "return_minus_turn2_ms": -564.643,
+    "idle_hz": [
+      23.81,
+      24.029
+    ],
+    "phase_other_clips": [],
+    "idle_long_gaps": [
+      22
+    ]
+  },
+  {
+    "take": "fast03",
+    "mode": "Fast",
+    "cap": 60,
+    "samples": {
+      "natural": 652,
+      "phases": 841
+    },
+    "attack_interval_ms": [
+      96.391,
+      119.828
+    ],
+    "hp_to_pose_ms": [
+      3.59,
+      24.85
+    ],
+    "returns": [
+      55,
+      55,
+      55,
+      55,
+      55,
+      55
+    ],
+    "seven_ms": 1756.857,
+    "single_ms": 1361.005,
+    "clock_hz": 36,
+    "single_hz": 36.031,
+    "recovery_hz": 35.956,
+    "last_damage_to_idle_ms": 1105.103,
+    "turn2_observed_ms": 21608.792,
+    "return_minus_turn2_ms": 339.35,
+    "idle_hz": [
+      23.808,
+      24.119
+    ],
+    "phase_other_clips": [],
+    "idle_long_gaps": [
+      6
+    ]
+  }
+]

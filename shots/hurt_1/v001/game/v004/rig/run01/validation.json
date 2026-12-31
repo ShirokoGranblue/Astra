@@ -1,0 +1,37 @@
+{
+  "engine": "4.5.1-stable (official)",
+  "scene_sha256": "a8ea925c29b459c544905e6fb53ee224793419c13cb2320fe34e9369f308cac1",
+  "tracks_sha256": "445a5844e30b97f3f6296e02aea6e01dc190913d183171de0843839f2e066143",
+  "source_sha256": "df1e8e48c2e734cff9676ff48579d888ccdb49433e88ff38818309b07469f405",
+  "frames": 72,
+  "fps": 36.0,
+  "duration": 2.0,
+  "loop": false,
+  "pivot": [
+    448,
+    672
+  ],
+  "size": [
+    1024,
+    768
+  ],
+  "world_units": "2048x1536",
+  "bones": 48,
+  "sprites": 28,
+  "tracks": 158,
+  "discrete": 77,
+  "keys": 6260,
+  "poses_checked": 153,
+  "layer_checks": 4284,
+  "max_joint_error_px": 0.0004401307669468224,
+  "max_angle_error_rad": 0.00000027315552797446685,
+  "max_layer_corner_px": 0.00034526697709225118,
+  "parent_transform_error_px": 0.00027295752079226077,
+  "relative_z": [
+    0,
+    15
+  ],
+  "seek_and_step": true,
+  "playback": true,
+  "parent_linkage": true
+}

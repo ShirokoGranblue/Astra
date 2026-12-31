@@ -1,0 +1,9 @@
+﻿take,event,pixels,mae,over32_pct
+normal01,chain_55_to_i002,6016,1.71254,0.1496
+normal01,single_55_to_i002,6016,1.71254,0.1496
+normal01,chain55_single55,6016,0.0,0.0
+normal01,chain002_single002,6016,0.0,0.0
+fast01,chain_55_to_i002,6016,2.48388,0.8311
+fast01,single_55_to_i002,6016,1.71254,0.1496
+fast01,chain55_single55,6016,0.62572,0.0
+fast01,chain002_single002,6016,1.52161,0.6815

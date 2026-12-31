@@ -1,0 +1,88 @@
+{
+  "segments": [
+    {
+      "section": 1,
+      "comparison_begin": 0,
+      "frames": 187,
+      "lead": 30,
+      "normal": {
+        "start": 182,
+        "stop_exclusive": 369,
+        "hit_local": [
+          30,
+          42,
+          54,
+          65,
+          78,
+          91,
+          104
+        ],
+        "idle_local": 157,
+        "last_hurt_cel": 55,
+        "idle_frames": 30,
+        "end_card_frames": 0
+      },
+      "fast": {
+        "start": 96,
+        "stop_exclusive": 283,
+        "hit_local": [
+          30,
+          36,
+          43,
+          50,
+          57,
+          64,
+          71
+        ],
+        "idle_local": 137,
+        "last_hurt_cel": 55,
+        "idle_frames": 50,
+        "end_card_frames": 0
+      }
+    },
+    {
+      "section": 2,
+      "comparison_begin": 187,
+      "frames": 142,
+      "lead": 30,
+      "normal": {
+        "start": 602,
+        "stop_exclusive": 744,
+        "hit_local": [
+          30
+        ],
+        "idle_local": 112,
+        "last_hurt_cel": 55,
+        "idle_frames": 30,
+        "end_card_frames": 0
+      },
+      "fast": {
+        "start": 400,
+        "stop_exclusive": 542,
+        "hit_local": [
+          30
+        ],
+        "idle_local": 112,
+        "last_hurt_cel": 55,
+        "idle_frames": 30,
+        "end_card_frames": 0
+      }
+    }
+  ],
+  "width": 1600,
+  "height": 792,
+  "frames": 329,
+  "fps": 60,
+  "seconds": 5.483333333333333,
+  "hurt_hz": 36,
+  "reference_rate": 1.5,
+  "sha256": "a385547cd48e72fb8b612fe4bf0a1398e9b6739286c402e8a0d430c77ba80dc9",
+  "source_sha256": {
+    "normal": "b4ebffb7e0017e3f9b5908a1eb8c96080dc5d451c2e75bed482017d80a3395e6",
+    "fast": "cfb8b9f209a3e054a7c8813477e696dc9914d149a389d6a788a4ee2cc5896bff"
+  },
+  "max_rgb_sample_mae": {
+    "normal": 1.977,
+    "fast": 2.005
+  }
+}
