@@ -1,0 +1,9 @@
+/host/
+/.local/
+/backup/
+/pack/out/
+/pack/.local/
+/dist/Astra/
+**/obj/
+**/bin/
+**/.godot/

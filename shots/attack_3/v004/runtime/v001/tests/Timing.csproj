@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../src/AstraDirector.cs" Link="AstraDirector.cs"/>
+    <Compile Include="../src/UppercutClock.cs" Link="UppercutClock.cs"/>
+    <Compile Include="../src/CastClock.cs" Link="CastClock.cs"/>
+    <None Update="*.json;manual.csv" CopyToOutputDirectory="PreserveNewest"/>
+  </ItemGroup>
+</Project>

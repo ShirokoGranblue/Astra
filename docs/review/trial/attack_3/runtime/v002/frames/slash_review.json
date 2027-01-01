@@ -1,0 +1,362 @@
+{
+  "status": "review",
+  "tools": {
+    "records": 0,
+    "tracker": "CoTracker3"
+  },
+  "previews": {
+    "normal.mp4": {
+      "frames": 94,
+      "seconds": 0.979167,
+      "max_mae": 1.3764
+    },
+    "half.mp4": {
+      "frames": 94,
+      "seconds": 1.958333,
+      "max_mae": 1.3764
+    }
+  },
+  "godot": {
+    "bones": 0,
+    "duration_s": 0.979166667,
+    "engine": "4.5.1-stable (official)",
+    "frames": 94,
+    "loop": false,
+    "max_error_px": null,
+    "png_frames": 94,
+    "scene": null
+  },
+  "measurements": {
+    "margin_px": {
+      "frames": 94,
+      "min": 26,
+      "max": 93
+    },
+    "components": {
+      "frames": 94,
+      "min": 1,
+      "max": 1
+    },
+    "right": {
+      "frames": 94,
+      "first": [
+        380.5,
+        673.5
+      ],
+      "max_drift_px": 0.0
+    },
+    "left": {
+      "frames": 94,
+      "first": [
+        515.5,
+        670.5
+      ],
+      "max_drift_px": 0.5
+    }
+  },
+  "flag_counts": {
+    "lost:hair": 1,
+    "cut": 1,
+    "jump:shoulder": 1,
+    "jump:guard": 1,
+    "jump:collar": 1,
+    "jump:head": 1,
+    "jump:buckle": 2,
+    "jump:fist": 1,
+    "jump:hair": 1,
+    "lost:head": 3,
+    "lost:collar": 2,
+    "lost:buckle": 63,
+    "lost:tip": 49,
+    "lost:fist": 21
+  },
+  "flagged": {
+    "7": [
+      "lost:hair"
+    ],
+    "18": [
+      "cut",
+      "jump:shoulder",
+      "jump:guard",
+      "jump:collar",
+      "jump:head",
+      "jump:buckle",
+      "jump:fist",
+      "jump:hair"
+    ],
+    "23": [
+      "lost:head"
+    ],
+    "24": [
+      "lost:head",
+      "lost:collar"
+    ],
+    "25": [
+      "lost:head",
+      "lost:collar"
+    ],
+    "29": [
+      "lost:buckle"
+    ],
+    "30": [
+      "lost:buckle"
+    ],
+    "31": [
+      "lost:buckle"
+    ],
+    "33": [
+      "jump:buckle"
+    ],
+    "34": [
+      "lost:buckle"
+    ],
+    "35": [
+      "lost:buckle"
+    ],
+    "36": [
+      "lost:buckle"
+    ],
+    "37": [
+      "lost:buckle"
+    ],
+    "38": [
+      "lost:buckle"
+    ],
+    "39": [
+      "lost:buckle"
+    ],
+    "40": [
+      "lost:buckle"
+    ],
+    "41": [
+      "lost:buckle"
+    ],
+    "42": [
+      "lost:buckle"
+    ],
+    "43": [
+      "lost:buckle"
+    ],
+    "44": [
+      "lost:buckle"
+    ],
+    "45": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "46": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "47": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "48": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "49": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "50": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "51": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "52": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "53": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "54": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "55": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "56": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "57": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "58": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "59": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "60": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "61": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "62": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "63": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "64": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "65": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "66": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "67": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "68": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "69": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "70": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "71": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "72": [
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "73": [
+      "lost:fist",
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "74": [
+      "lost:fist",
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "75": [
+      "lost:fist",
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "76": [
+      "lost:fist",
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "77": [
+      "lost:fist",
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "78": [
+      "lost:fist",
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "79": [
+      "lost:fist",
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "80": [
+      "lost:fist",
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "81": [
+      "lost:fist",
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "82": [
+      "lost:fist",
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "83": [
+      "lost:fist",
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "84": [
+      "lost:fist",
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "85": [
+      "lost:fist",
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "86": [
+      "lost:fist",
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "87": [
+      "lost:fist",
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "88": [
+      "lost:fist",
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "89": [
+      "lost:fist",
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "90": [
+      "lost:fist",
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "91": [
+      "lost:fist",
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "92": [
+      "lost:fist",
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "93": [
+      "lost:fist",
+      "lost:tip",
+      "lost:buckle"
+    ]
+  },
+  "notes": []
+}

@@ -1,0 +1,55 @@
+{
+  "game": "v0.115.0",
+  "archive_sha256": "6a892da9c9c680c7c80bcca1a7e1a1243c5ddcd5df32fe0017cb05adde556655",
+  "mode": "Normal",
+  "trace": true,
+  "boomerang": false,
+  "mixed": true,
+  "shader_cache_from": "normal02",
+  "take": "mixed02",
+  "samples": 523,
+  "max_gap_us": 514531,
+  "phases": [
+    "idle",
+    "attack_2",
+    "idle",
+    "cast_1",
+    "idle",
+    "hurt_1",
+    "idle",
+    "attack_3",
+    "die_1"
+  ],
+  "rigs": [
+    "SlashRig"
+  ],
+  "visible_main_draws": [
+    352
+  ],
+  "slash_trigger_to_contact_ms": [
+    157
+  ],
+  "post_contact_samples": 9,
+  "upper_trigger_to_contact_ms": [
+    214
+  ],
+  "attacks": [
+    "StrikeIronclad",
+    "StrikeIronclad"
+  ],
+  "request_to_first_contact_draw_ms": [
+    267.68,
+    171.96
+  ],
+  "visible_upper_draws": [
+    50
+  ],
+  "minimum_light_pixels_in_battle_crop": 9428,
+  "draw_minus_hp_ms": [
+    88.68,
+    4.96
+  ],
+  "max_arm_error_mpx": 0,
+  "max_pauldron_error_mpx": 0,
+  "frames": 607
+}

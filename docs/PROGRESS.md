@@ -1,5 +1,9 @@
 # Astra 制作进度
 
+## 2027-01-01 · v0.1.8 统一待机和攻击
+
+[v0.1.7](review/trial/attack_3/runtime/v001/CHECK.md) 接入骨骼斜劈并锁定肩部。[v0.1.8](review/trial/attack_3/runtime/v002/CHECK.md) 让上挑和待机使用同一套骨架，调整上挑末段的衣发回摆。普通和快速复测共 926 次绘制，双重打击两段、飞剑回旋镖三段均可见。[安装包](../shots/attack_3/v004/runtime/v002/dist/Astra-v0.1.8.zip) · [复验与回退](../shots/attack_3/v004/runtime/v002/README.md)
+
 ## 2027-01-01 · v0.1.6 接入施法
 
 [安装包](../shots/cast_1/v001/runtime/s02_v011/dist/Astra-v0.1.6.zip)由 v0.1.5 升级，新增 cast_1 v011。强化动作及战斗专注触发抬手，连续施法维持闭眼握拳。两种挥剑保留原有轮换与连击。见[实机和回归记录](review/trial/cast_1/runtime/v011/CHECK.md)。

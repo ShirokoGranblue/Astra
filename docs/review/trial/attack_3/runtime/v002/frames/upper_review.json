@@ -1,0 +1,393 @@
+{
+  "status": "review",
+  "tools": {
+    "records": 0,
+    "tracker": "CoTracker3"
+  },
+  "previews": {
+    "normal.mp4": {
+      "frames": 73,
+      "seconds": 1.216667,
+      "max_mae": 1.3589
+    },
+    "half.mp4": {
+      "frames": 73,
+      "seconds": 2.433333,
+      "max_mae": 1.3589
+    }
+  },
+  "godot": {
+    "bones": 0,
+    "duration_s": 1.216666667,
+    "engine": "4.5.1-stable (official)",
+    "frames": 73,
+    "loop": false,
+    "max_error_px": null,
+    "png_frames": 73,
+    "scene": null
+  },
+  "measurements": {
+    "margin_px": {
+      "frames": 73,
+      "min": 26,
+      "max": 93
+    },
+    "components": {
+      "frames": 73,
+      "min": 1,
+      "max": 1
+    },
+    "right": {
+      "frames": 73,
+      "first": [
+        380.5,
+        673.5
+      ],
+      "max_drift_px": 6.0
+    },
+    "left": {
+      "frames": 73,
+      "first": [
+        515.5,
+        670.5
+      ],
+      "max_drift_px": 0.5
+    }
+  },
+  "flag_counts": {
+    "lost:tip": 70,
+    "jump:buckle": 2,
+    "jump:collar": 3,
+    "jump:head": 1,
+    "jump:shoulder": 1,
+    "jump:fist": 1,
+    "lost:fist": 60,
+    "lost:collar": 10,
+    "foot:right": 29,
+    "lost:hair": 1,
+    "lost:buckle": 2
+  },
+  "flagged": {
+    "3": [
+      "lost:tip"
+    ],
+    "4": [
+      "lost:tip"
+    ],
+    "5": [
+      "lost:tip"
+    ],
+    "6": [
+      "lost:tip"
+    ],
+    "7": [
+      "lost:tip"
+    ],
+    "8": [
+      "lost:tip"
+    ],
+    "9": [
+      "lost:tip"
+    ],
+    "10": [
+      "lost:tip",
+      "jump:buckle",
+      "jump:collar",
+      "jump:head",
+      "jump:shoulder"
+    ],
+    "11": [
+      "lost:tip",
+      "jump:buckle",
+      "jump:fist",
+      "jump:collar"
+    ],
+    "12": [
+      "lost:tip"
+    ],
+    "13": [
+      "lost:fist",
+      "lost:tip",
+      "lost:collar"
+    ],
+    "14": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip",
+      "lost:collar"
+    ],
+    "15": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip",
+      "lost:collar"
+    ],
+    "16": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip",
+      "lost:collar"
+    ],
+    "17": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip"
+    ],
+    "18": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip"
+    ],
+    "19": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip"
+    ],
+    "20": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip"
+    ],
+    "21": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip"
+    ],
+    "22": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip"
+    ],
+    "23": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip"
+    ],
+    "24": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip"
+    ],
+    "25": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip"
+    ],
+    "26": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip",
+      "lost:hair"
+    ],
+    "27": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip"
+    ],
+    "28": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip"
+    ],
+    "29": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip"
+    ],
+    "30": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip",
+      "lost:collar"
+    ],
+    "31": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip",
+      "lost:collar"
+    ],
+    "32": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip",
+      "lost:collar"
+    ],
+    "33": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip",
+      "lost:collar"
+    ],
+    "34": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip",
+      "lost:collar"
+    ],
+    "35": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip",
+      "lost:collar"
+    ],
+    "36": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip"
+    ],
+    "37": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip"
+    ],
+    "38": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "39": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip",
+      "lost:buckle"
+    ],
+    "40": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip"
+    ],
+    "41": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip"
+    ],
+    "42": [
+      "foot:right",
+      "lost:fist",
+      "lost:tip",
+      "jump:collar"
+    ],
+    "43": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "44": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "45": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "46": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "47": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "48": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "49": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "50": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "51": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "52": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "53": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "54": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "55": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "56": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "57": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "58": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "59": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "60": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "61": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "62": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "63": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "64": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "65": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "66": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "67": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "68": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "69": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "70": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "71": [
+      "lost:fist",
+      "lost:tip"
+    ],
+    "72": [
+      "lost:fist",
+      "lost:tip"
+    ]
+  },
+  "notes": []
+}

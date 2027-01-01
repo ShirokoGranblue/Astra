@@ -1,0 +1,65 @@
+ASTRA 5690 assets attack_2 bones=96 tracks=489 speed=1.15
+ASTRA 5690 assets attack_3 rig=v004 bones=96 tracks=489
+ASTRA 7899 assets validated=327
+[Astra] v0.1.8 ready local Ironclad
+ASTRA_DRIVER 8305 init
+ASTRA_DRIVER 11028 waiting menu
+ASTRA_DRIVER 13169 menu ready
+ASTRA_DRIVER 16926 new singleplayer run shouldSave=false
+ASTRA_DRIVER 24612 started room=MapRoom
+ASTRA_DRIVER 25325 enter monster
+ASTRA 25583 rig length=2 tracks=158 P=(0, 0)
+ASTRA 25601 cast ready length=1.2270833 tracks=107
+ASTRA 25609 mounted scale=0.525 position=(960, 540) percent=100
+ASTRA_DRIVER 26501 room entered
+ASTRA_DRIVER 26502 room speed=Normal
+ASTRA_DRIVER 26503 waiting actionable turn
+ASTRA_DRIVER 28681 dealt StrikeIronclad,StrikeIronclad,StrikeIronclad,DefendIronclad,DefendIronclad,Anger,TwinStrike
+ASTRA_FILM 1280x720 Rgb8
+ASTRA_DRIVER 30866 request StrikeIronclad type=Attack hand=7 energy=3
+ASTRA 30902 trigger Attack
+ASTRA 30902 start attack_2 id=1 from=0.00 rate=1.15
+ASTRA 30904 swing pending=0 fast=False clip=attack_2
+ASTRA_DRIVER 31052 enemy hp=44->38
+ASTRA 31062 damage card=CARD.STRIKE_IRONCLAD
+ASTRA 31125 contact attack_2/014
+ASTRA_DRIVER 31252 played StrikeIronclad
+ASTRA 31911 return idle
+ASTRA_DRIVER 32528 after StrikeIronclad energy=2 hand=6
+ASTRA_DRIVER 32528 request StrikeIronclad type=Attack hand=6 energy=2
+ASTRA 32532 trigger Attack
+ASTRA 32533 start attack_3 rig=v004
+ASTRA 32533 swing pending=0 fast=False clip=attack_3
+ASTRA_FILM rig=SlashRig bones=96 animation=attack_3 tracks=489
+ASTRA 32694 contact attack_3/030
+ASTRA_DRIVER 32696 enemy hp=38->32
+ASTRA 32697 damage card=CARD.STRIKE_IRONCLAD
+ASTRA_DRIVER 32924 played StrikeIronclad
+ASTRA_DRIVER 34195 after StrikeIronclad energy=1 hand=5
+ASTRA_DRIVER 34195 request Anger type=Attack hand=5 energy=1
+ASTRA 34200 trigger Attack
+ASTRA 34200 start attack_2 id=2 from=0.00 rate=1.15
+ASTRA 34200 swing pending=0 fast=False clip=attack_2
+ASTRA_DRIVER 34352 enemy hp=32->26
+ASTRA 34353 damage card=CARD.ANGER
+ASTRA 34411 contact attack_2/014
+ASTRA_DRIVER 34579 played Anger
+ASTRA 35244 return idle
+ASTRA_DRIVER 35861 after Anger energy=1 hand=4
+ASTRA_DRIVER 35861 request TwinStrike type=Attack hand=4 energy=1
+ASTRA 35866 trigger Attack
+ASTRA 35866 start attack_3 rig=v004
+ASTRA 35866 swing pending=0 fast=False clip=attack_3
+ASTRA 36027 contact attack_3/030
+ASTRA_DRIVER 36029 enemy hp=26->21
+ASTRA 36030 damage card=CARD.TWIN_STRIKE
+ASTRA 36246 trigger Attack
+ASTRA 36247 swing pending=1 fast=False clip=attack_3
+ASTRA 36410 contact attack_3/030
+ASTRA_DRIVER 36412 enemy hp=21->16
+ASTRA 36413 damage card=CARD.TWIN_STRIKE
+ASTRA_DRIVER 36643 played TwinStrike
+ASTRA_DRIVER 37980 after TwinStrike energy=0 hand=3
+ASTRA_DRIVER 37980 done hp=80 enemy=16
+ASTRA_FILM frames=466
+ASTRA 38381 detached

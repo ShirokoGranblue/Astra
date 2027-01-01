@@ -1,0 +1,9 @@
+验证工作负载时遇到问题。有关详细信息，请运行 "dotnet workload update"。
+  正在确定要还原的项目…
+  已还原 .\shots\attack_3\v004\runtime\v001\.local\parity\Timing.csproj (用时 95 毫秒)。
+  Timing -> .\shots\attack_3\v004\runtime\v001\.local\parity\bin\Release\net9.0\Timing.dll
+已成功生成。
+    0 个警告
+    0 个错误
+已用时间 00:00:04.60
+PASS 0.1.6 -> 0.1.7 runs=12288 contacts=36864 samples=1018560 max_clock_delta_ticks=7.105427357601002E-15

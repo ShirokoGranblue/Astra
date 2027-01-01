@@ -1,0 +1,1058 @@
+{
+  "pack_sha256": "6FAE615CCBF2607F88CB9EFA3EFE6F0869E5BC3A089B8AD83F4EB688262A987C",
+  "sample_counts": [
+    {
+      "key": "attack_3",
+      "n": 373,
+      "underarm_visible_ticks": []
+    },
+    {
+      "key": "attack_3_032",
+      "n": 25,
+      "underarm_visible_ticks": []
+    },
+    {
+      "key": "attack_3_056",
+      "n": 25,
+      "underarm_visible_ticks": []
+    },
+    {
+      "key": "attack_3_079",
+      "n": 25,
+      "underarm_visible_ticks": []
+    }
+  ],
+  "attack_3": {
+    "Underarm_Skin": {
+      "area_min": 0.1057102,
+      "worst_tick": 17.5,
+      "area_max": 1.0000001,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "ShoulderR_Skin": {
+      "area_min": 0.9999887,
+      "worst_tick": 37.0,
+      "area_max": 1.0000109,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "Bust_Skin": {
+      "area_min": 0.818504,
+      "worst_tick": 37.0,
+      "area_max": 1.3915384,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "SwordSleeve_Skin": {
+      "area_min": 0.0565559,
+      "worst_tick": 18.0,
+      "area_max": 1.8779958,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "LegR_Skin": {
+      "area_min": 0.4866472,
+      "worst_tick": 35.0,
+      "area_max": 1.0771564,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "LegL_Skin": {
+      "area_min": 0.2130362,
+      "worst_tick": 37.0,
+      "area_max": 1.4342605,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "Curls_Skin": {
+      "area_min": 0.4276764,
+      "worst_tick": 37.0,
+      "area_max": 1.5895308,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "Train_Skin": {
+      "area_min": 0.697,
+      "worst_tick": 37.0,
+      "area_max": 1.1422711,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "Coat_Skin": {
+      "area_min": 0.2553698,
+      "worst_tick": 37.0,
+      "area_max": 1.3781621,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "BackPleat_Skin": {
+      "area_min": 0.0328083,
+      "worst_tick": 37.0,
+      "area_max": 1.0327281,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "Mantle_Skin": {
+      "area_min": 0.7586351,
+      "worst_tick": 38.0,
+      "area_max": 1.011204,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    }
+  },
+  "baseline_sha256": "06288E78649B674CADDF39ECF6389455F9CDCA318FC759D42108A2B5E36F9542",
+  "attack_3_bones": {
+    "Grip": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "Steel": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "Hilt": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "Head": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "Buckle": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "BootL": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "BootR": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "UpperR": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "ForeR": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    }
+  },
+  "attack_3_032": {
+    "Underarm_Skin": {
+      "area_min": 0.1060826,
+      "worst_tick": 6.0,
+      "area_max": 1.0,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "ShoulderR_Skin": {
+      "area_min": 0.9999934,
+      "worst_tick": 0.0,
+      "area_max": 1.0000072,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "Bust_Skin": {
+      "area_min": 0.9968133,
+      "worst_tick": 6.0,
+      "area_max": 1.0000097,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "SwordSleeve_Skin": {
+      "area_min": 0.5636177,
+      "worst_tick": 6.0,
+      "area_max": 1.2690183,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "LegR_Skin": {
+      "area_min": 0.9998913,
+      "worst_tick": 6.0,
+      "area_max": 1.0230192,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "LegL_Skin": {
+      "area_min": 0.9997214,
+      "worst_tick": 6.0,
+      "area_max": 1.0227414,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "Curls_Skin": {
+      "area_min": 0.8435955,
+      "worst_tick": 0.0,
+      "area_max": 1.1332311,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "Train_Skin": {
+      "area_min": 0.9974378,
+      "worst_tick": 0.0,
+      "area_max": 1.0984596,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "Coat_Skin": {
+      "area_min": 0.9860931,
+      "worst_tick": 0.0,
+      "area_max": 1.0565098,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "BackPleat_Skin": {
+      "area_min": 0.9869368,
+      "worst_tick": 0.0,
+      "area_max": 1.0184803,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "Mantle_Skin": {
+      "area_min": 0.9987802,
+      "worst_tick": 6.0,
+      "area_max": 1.0228638,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    }
+  },
+  "attack_3_032_bones": {
+    "Grip": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "Steel": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "Hilt": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "Head": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "Buckle": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "BootL": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "BootR": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "UpperR": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "ForeR": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    }
+  },
+  "attack_3_056": {
+    "Underarm_Skin": {
+      "area_min": 0.1060826,
+      "worst_tick": 0.0,
+      "area_max": 1.0,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "ShoulderR_Skin": {
+      "area_min": 0.9999934,
+      "worst_tick": 2.0,
+      "area_max": 1.0000067,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "Bust_Skin": {
+      "area_min": 0.9968133,
+      "worst_tick": 6.0,
+      "area_max": 1.0000097,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "SwordSleeve_Skin": {
+      "area_min": 0.5636177,
+      "worst_tick": 6.0,
+      "area_max": 1.2704774,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "LegR_Skin": {
+      "area_min": 0.9955692,
+      "worst_tick": 0.0,
+      "area_max": 1.0002585,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "LegL_Skin": {
+      "area_min": 0.995613,
+      "worst_tick": 0.0,
+      "area_max": 1.0000046,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "Curls_Skin": {
+      "area_min": 0.8708846,
+      "worst_tick": 0.0,
+      "area_max": 1.1516025,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "Train_Skin": {
+      "area_min": 0.8280279,
+      "worst_tick": 0.0,
+      "area_max": 1.0058627,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "Coat_Skin": {
+      "area_min": 0.9172343,
+      "worst_tick": 0.0,
+      "area_max": 1.1100856,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "BackPleat_Skin": {
+      "area_min": 0.9956384,
+      "worst_tick": 0.0,
+      "area_max": 1.0078856,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "Mantle_Skin": {
+      "area_min": 0.9987802,
+      "worst_tick": 6.0,
+      "area_max": 1.0099752,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    }
+  },
+  "attack_3_056_bones": {
+    "Grip": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "Steel": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "Hilt": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "Head": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "Buckle": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "BootL": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "BootR": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "UpperR": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "ForeR": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    }
+  },
+  "attack_3_079": {
+    "Underarm_Skin": {
+      "area_min": 0.1060826,
+      "worst_tick": 6.0,
+      "area_max": 1.0,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "ShoulderR_Skin": {
+      "area_min": 0.9999934,
+      "worst_tick": 1.75,
+      "area_max": 1.0000067,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "Bust_Skin": {
+      "area_min": 0.9968133,
+      "worst_tick": 6.0,
+      "area_max": 1.0000104,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "SwordSleeve_Skin": {
+      "area_min": 0.5636177,
+      "worst_tick": 6.0,
+      "area_max": 1.2690183,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "LegR_Skin": {
+      "area_min": 0.9998913,
+      "worst_tick": 6.0,
+      "area_max": 1.0216113,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "LegL_Skin": {
+      "area_min": 0.9997214,
+      "worst_tick": 6.0,
+      "area_max": 1.0213501,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "Curls_Skin": {
+      "area_min": 0.8956211,
+      "worst_tick": 0.0,
+      "area_max": 1.092679,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "Train_Skin": {
+      "area_min": 0.9602484,
+      "worst_tick": 0.0,
+      "area_max": 1.0075754,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "Coat_Skin": {
+      "area_min": 0.9622554,
+      "worst_tick": 0.0,
+      "area_max": 1.0225355,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "BackPleat_Skin": {
+      "area_min": 0.9976733,
+      "worst_tick": 6.0,
+      "area_max": 1.0136403,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    },
+    "Mantle_Skin": {
+      "area_min": 0.9987802,
+      "worst_tick": 6.0,
+      "area_max": 1.0292001,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0,
+      "vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_delta_1024": {
+        "max": 0.0,
+        "tick": 0.0,
+        "index": 0
+      },
+      "opaque_vertex_mean_1024": 0.0
+    }
+  },
+  "attack_3_079_bones": {
+    "Grip": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "Steel": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "Hilt": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "Head": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "Buckle": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "BootL": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "BootR": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "UpperR": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    },
+    "ForeR": {
+      "peak_1024": 0.0,
+      "time": 0.0,
+      "max_at_keys": 0.0
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "game": "v0.115.0",
+  "archive_sha256": "e8dc65f98304a40af3a6f19b846925e001b564bd84575172e9309e5707f6d8d1",
+  "mode": "Fast",
+  "trace": true,
+  "boomerang": true,
+  "shader_cache_from": "normal01",
+  "take": "fast01",
+  "samples": 454,
+  "max_gap_us": 117903,
+  "phases": [
+    "idle",
+    "attack_2",
+    "idle",
+    "attack_3",
+    "idle",
+    "attack_2",
+    "idle",
+    "attack_3",
+    "idle"
+  ],
+  "visible_main_draws": [
+    137,
+    332,
+    344,
+    356
+  ],
+  "slash_trigger_to_contact_ms": [
+    86,
+    78,
+    81,
+    81
+  ],
+  "post_contact_samples": 55,
+  "max_arm_error_mpx": 0,
+  "max_pauldron_error_mpx": 0,
+  "frames": 469
+}

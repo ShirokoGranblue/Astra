@@ -1,0 +1,71 @@
+ASTRA 4666 assets attack_2 bones=96 tracks=489 speed=1.15
+ASTRA 5222 assets attack_3 rig=v004 bones=96 tracks=489
+ASTRA 7579 assets validated=327
+[Astra] v0.1.7 ready local Ironclad
+ASTRA_DRIVER 7972 init
+ASTRA_DRIVER 10780 waiting menu
+ASTRA_DRIVER 12504 menu ready
+ASTRA_DRIVER 16887 new singleplayer run shouldSave=false
+ASTRA_DRIVER 24162 started room=MapRoom
+ASTRA_DRIVER 24876 enter monster
+ASTRA 25142 rig length=2 tracks=158 P=(0, 0)
+ASTRA 25178 cast ready length=1.2270833 tracks=107
+ASTRA 25184 mounted scale=0.525 position=(960, 540) percent=100
+ASTRA_DRIVER 26060 room entered
+ASTRA_DRIVER 26061 room speed=Fast
+ASTRA_DRIVER 26061 waiting actionable turn
+ASTRA_DRIVER 27543 dealt StrikeIronclad,StrikeIronclad,StrikeIronclad,DefendIronclad,DefendIronclad,Anger,SwordBoomerang
+ASTRA_FILM 1280x720 Rgb8
+ASTRA_DRIVER 29720 request StrikeIronclad type=Attack hand=7 energy=3
+ASTRA 29777 trigger Attack
+ASTRA 29779 start attack_2 id=1 from=9.00 rate=1.15
+ASTRA 29780 swing pending=0 fast=True clip=attack_2
+ASTRA 29822 contact attack_2/014
+ASTRA_DRIVER 29843 enemy hp=44->38
+ASTRA 29875 damage card=CARD.STRIKE_IRONCLAD
+ASTRA_DRIVER 29970 played StrikeIronclad
+ASTRA 30653 return idle
+ASTRA_DRIVER 31381 after StrikeIronclad energy=2 hand=6
+ASTRA_DRIVER 31381 request StrikeIronclad type=Attack hand=6 energy=2
+ASTRA 31384 trigger Attack
+ASTRA 31385 start attack_3_079 rig=v004
+ASTRA 31386 swing pending=0 fast=True clip=attack_3
+ASTRA_FILM rig=SlashRig bones=96 animation=attack_3_079 tracks=489
+ASTRA 31472 contact attack_3/030
+ASTRA_DRIVER 31474 enemy hp=38->32
+ASTRA 31475 damage card=CARD.STRIKE_IRONCLAD
+ASTRA_DRIVER 31606 played StrikeIronclad
+ASTRA_DRIVER 33039 after StrikeIronclad energy=1 hand=5
+ASTRA_DRIVER 33039 request Anger type=Attack hand=5 energy=1
+ASTRA 33044 trigger Attack
+ASTRA 33045 start attack_2 id=2 from=9.00 rate=1.15
+ASTRA 33045 swing pending=0 fast=True clip=attack_2
+ASTRA 33122 contact attack_2/014
+ASTRA_DRIVER 33123 enemy hp=32->26
+ASTRA 33124 damage card=CARD.ANGER
+ASTRA_DRIVER 33257 played Anger
+ASTRA 33955 return idle
+ASTRA_DRIVER 34706 after Anger energy=1 hand=4
+ASTRA_DRIVER 34706 request SwordBoomerang type=Attack hand=4 energy=1
+ASTRA 34710 trigger Attack
+ASTRA 34710 start attack_3_079 rig=v004
+ASTRA 34710 swing pending=0 fast=True clip=attack_3
+ASTRA 34788 contact attack_3/030
+ASTRA_DRIVER 34790 enemy hp=26->23
+ASTRA 34793 damage card=CARD.SWORD_BOOMERANG
+ASTRA 34906 trigger Attack
+ASTRA 34907 swing pending=1 fast=True clip=attack_3
+ASTRA 34955 start attack_3 rig=v004
+ASTRA 34988 contact attack_3/030
+ASTRA_DRIVER 34990 enemy hp=23->20
+ASTRA 34991 damage card=CARD.SWORD_BOOMERANG
+ASTRA 35107 trigger Attack
+ASTRA 35107 swing pending=1 fast=True clip=attack_3
+ASTRA 35188 contact attack_3/030
+ASTRA_DRIVER 35190 enemy hp=20->17
+ASTRA 35191 damage card=CARD.SWORD_BOOMERANG
+ASTRA_DRIVER 35319 played SwordBoomerang
+ASTRA_DRIVER 36823 after SwordBoomerang energy=0 hand=3
+ASTRA_DRIVER 36823 done hp=80 enemy=17
+ASTRA_FILM frames=454
+ASTRA 37240 detached

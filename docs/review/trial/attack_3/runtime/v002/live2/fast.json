@@ -1,0 +1,71 @@
+{
+  "game": "v0.115.0",
+  "archive_sha256": "6a892da9c9c680c7c80bcca1a7e1a1243c5ddcd5df32fe0017cb05adde556655",
+  "mode": "Fast",
+  "trace": true,
+  "boomerang": true,
+  "mixed": false,
+  "shader_cache_from": "normal02",
+  "take": "fast02",
+  "samples": 436,
+  "max_gap_us": 346672,
+  "phases": [
+    "idle",
+    "attack_2",
+    "idle",
+    "attack_3",
+    "idle",
+    "attack_2",
+    "idle",
+    "attack_3",
+    "idle"
+  ],
+  "rigs": [
+    "SlashRig"
+  ],
+  "visible_main_draws": [
+    140,
+    319,
+    330,
+    341
+  ],
+  "slash_trigger_to_contact_ms": [
+    83,
+    87,
+    79,
+    79
+  ],
+  "post_contact_samples": 52,
+  "upper_trigger_to_contact_ms": [
+    50,
+    75
+  ],
+  "attacks": [
+    "StrikeIronclad",
+    "StrikeIronclad",
+    "Anger",
+    "SwordBoomerang"
+  ],
+  "request_to_first_contact_draw_ms": [
+    180.68,
+    96.4,
+    86.84,
+    98.34
+  ],
+  "visible_upper_draws": [
+    46,
+    236
+  ],
+  "minimum_light_pixels_in_battle_crop": 9450,
+  "draw_minus_hp_ms": [
+    66.68,
+    6.4,
+    4.84,
+    4.34,
+    4.56,
+    4.76
+  ],
+  "max_arm_error_mpx": 0,
+  "max_pauldron_error_mpx": 0,
+  "frames": 481
+}

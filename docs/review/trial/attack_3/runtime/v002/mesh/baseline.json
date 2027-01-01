@@ -1,0 +1,193 @@
+{
+  "pack_sha256": "3470A3FAD726ED320F2820906EAF4CC689C66D914E96DE78679C0A36D44FD83F",
+  "sample_counts": [
+    {
+      "key": "attack_2",
+      "n": 289
+    },
+    {
+      "key": "idle",
+      "n": 385
+    }
+  ],
+  "attack_2": {
+    "Underarm_Skin": {
+      "area_min": -0.1340054,
+      "worst_tick": 38.0,
+      "area_max": 1.0230033,
+      "reversed_samples": 38,
+      "reversed_triangles_over_time": 1094,
+      "reversed_opaque_centers_over_time": 468
+    },
+    "ShoulderR_Skin": {
+      "area_min": 0.3552494,
+      "worst_tick": 24.75,
+      "area_max": 1.3883878,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0
+    },
+    "Bust_Skin": {
+      "area_min": 0.0466329,
+      "worst_tick": 23.0,
+      "area_max": 1.6401534,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0
+    },
+    "SwordSleeve_Skin": {
+      "area_min": 0.5425775,
+      "worst_tick": 23.0,
+      "area_max": 1.1665386,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0
+    },
+    "LegR_Skin": {
+      "area_min": 0.5953196,
+      "worst_tick": 21.0,
+      "area_max": 1.2666312,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0
+    },
+    "LegL_Skin": {
+      "area_min": 0.827579,
+      "worst_tick": 11.0,
+      "area_max": 1.1211569,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0
+    },
+    "Curls_Skin": {
+      "area_min": 0.7012484,
+      "worst_tick": 13.0,
+      "area_max": 1.3467621,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0
+    },
+    "Train_Skin": {
+      "area_min": 0.1750307,
+      "worst_tick": 20.0,
+      "area_max": 1.1212676,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0
+    },
+    "Coat_Skin": {
+      "area_min": -1.547596,
+      "worst_tick": 42.0,
+      "area_max": 1.2258668,
+      "reversed_samples": 165,
+      "reversed_triangles_over_time": 6438,
+      "reversed_opaque_centers_over_time": 0
+    },
+    "BackPleat_Skin": {
+      "area_min": -0.1908124,
+      "worst_tick": 20.0,
+      "area_max": 2.2758781,
+      "reversed_samples": 78,
+      "reversed_triangles_over_time": 5678,
+      "reversed_opaque_centers_over_time": 673
+    },
+    "Mantle_Skin": {
+      "area_min": 0.4998992,
+      "worst_tick": 34.0,
+      "area_max": 1.0230314,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0
+    }
+  },
+  "idle": {
+    "Underarm_Skin": {
+      "area_min": 0.0516177,
+      "worst_tick": 73.0,
+      "area_max": 1.0000002,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0
+    },
+    "ShoulderR_Skin": {
+      "area_min": 0.9999939,
+      "worst_tick": 88.75,
+      "area_max": 1.0000082,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0
+    },
+    "Bust_Skin": {
+      "area_min": 0.9999933,
+      "worst_tick": 51.25,
+      "area_max": 1.0000072,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0
+    },
+    "SwordSleeve_Skin": {
+      "area_min": 0.6274363,
+      "worst_tick": 53.0,
+      "area_max": 1.1618924,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0
+    },
+    "LegR_Skin": {
+      "area_min": 0.9840092,
+      "worst_tick": 55.0,
+      "area_max": 1.0833226,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0
+    },
+    "LegL_Skin": {
+      "area_min": 0.9843049,
+      "worst_tick": 55.0,
+      "area_max": 1.0818552,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0
+    },
+    "Curls_Skin": {
+      "area_min": 0.8292517,
+      "worst_tick": 33.0,
+      "area_max": 1.1825049,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0
+    },
+    "Train_Skin": {
+      "area_min": 0.7675193,
+      "worst_tick": 62.0,
+      "area_max": 1.1135756,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0
+    },
+    "Coat_Skin": {
+      "area_min": 0.8137759,
+      "worst_tick": 24.0,
+      "area_max": 1.5662678,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0
+    },
+    "BackPleat_Skin": {
+      "area_min": 0.8808225,
+      "worst_tick": 33.0,
+      "area_max": 1.1395879,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0
+    },
+    "Mantle_Skin": {
+      "area_min": 0.990246,
+      "worst_tick": 46.0,
+      "area_max": 1.0511673,
+      "reversed_samples": 0,
+      "reversed_triangles_over_time": 0,
+      "reversed_opaque_centers_over_time": 0
+    }
+  }
+}

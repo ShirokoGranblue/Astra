@@ -1,0 +1,15 @@
+{
+  "version": "0.1.7",
+  "live_matches_trial_and_release": true,
+  "backup_matches_v016": true,
+  "deployed": {
+    "Astra.dll": "89abb35947a525632d8a5dabd571f4b54d5b1fdad1e0456b095302f1344c1cea",
+    "Astra.json": "dc562c854e71a413769c19f5e9c090fae6a7e8f5ef607db2c0b4332b6f310e99",
+    "Astra.pck": "3470a3fad726ed320f2820906eaf4cc689c66d914e96de78679c0a36d44fd83f"
+  },
+  "backup": {
+    "Astra.pck": "ef94318bbaf3b7a3affcf4a7f748548fed6d18f7ce0c7a9f191f23e9df76caba",
+    "Astra.dll": "9174a5cef1ad0bdd716514ef2331c2f21d9ecc1c90f71db3631acc4406012856",
+    "Astra.json": "106340c5579b6ec14908029400b7bf3c2a7047b4d01deebe886158c99300e245"
+  }
+}

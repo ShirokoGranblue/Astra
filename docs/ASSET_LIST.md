@@ -1,5 +1,9 @@
 # Astra 素材清单
 
+## 2027-01-01 · 共用骨架与实装包 v0.1.8
+
+[斜劈 v0.1.7 基线](../shots/attack_3/v004/runtime/v001/dist/Astra-v0.1.7.zip)包含 v004 的 96 骨骨架与 61 份分层纹理。[v0.1.8](../shots/attack_3/v004/runtime/v002/dist/SHA256SUMS.txt) 仅替换其中的 attack_3/Astra.tscn，保留其余 478 项资源。待机 96 拍、上挑 72 拍、斜劈四组起手各含 93 拍。见[合包实现](../shots/attack_3/v004/runtime/v002/pack/merge.gd)与[蒙皮记录](review/trial/attack_3/runtime/v002/mesh2/CHECK.md)。
+
 ## 2027-01-01 · cast_1 v011 实装
 
 [施法资源](../shots/cast_1/v001/runtime/s02_v011/pack/README.md)包含 Starlight.tscn 与 27 张纹理，使用 Godot 原生 46 骨、107 轨。原 v0.1.5 的 389 个资源保持原路径及字节。合包 417 项，见[安装包校验表](../shots/cast_1/v001/runtime/s02_v011/dist/SHA256SUMS.txt)和[三连发预览](review/trial/cast_1/runtime/v011/cast_1_normal.mp4)。

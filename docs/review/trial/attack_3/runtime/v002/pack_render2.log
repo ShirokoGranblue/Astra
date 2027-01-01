@@ -1,0 +1,9 @@
+Godot Engine v4.5.1.stable.mono.official.f62fdbde1 - https://godotengine.org
+Vulkan 1.3.280 - Forward Mobile - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4060 Laptop GPU
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2548)
+ASTRA_PIXELS compared=93 matched=93
+ASTRA_SHADER compared=28 populated=28
+ASTRA_ENTRY phases=96 identical upper, fast upper, slash: [96, 96, 96]
+ASTRA_EXIT identical=5/5
+ASTRA_SEAMS complete

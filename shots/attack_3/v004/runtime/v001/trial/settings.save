@@ -1,0 +1,36 @@
+{
+  "fps_limit": 60,
+  "fullscreen": false,
+  "language": "zhs",
+  "limit_fps_in_background": false,
+  "mod_settings": {
+    "mod_list": [
+      {
+        "id": "Astra",
+        "is_enabled": true,
+        "source": "mods_directory"
+      },
+      {
+        "id": "AstraTrialDriver",
+        "is_enabled": true,
+        "source": "mods_directory"
+      }
+    ],
+    "mods_enabled": true
+  },
+  "msaa": 2,
+  "resize_windows": true,
+  "schema_version": 8,
+  "seen_ea_disclaimer": true,
+  "skip_intro_logo": true,
+  "volume_master": 0,
+  "vsync": "adaptive",
+  "window_position": {
+    "X": -3600,
+    "Y": -2400
+  },
+  "window_size": {
+    "X": 1280,
+    "Y": 720
+  }
+}

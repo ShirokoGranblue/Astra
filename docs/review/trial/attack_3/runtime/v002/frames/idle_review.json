@@ -1,0 +1,78 @@
+{
+  "status": "review",
+  "tools": {
+    "records": 0,
+    "tracker": "CoTracker3"
+  },
+  "previews": {
+    "normal.mp4": {
+      "frames": 96,
+      "seconds": 4.0,
+      "max_mae": 1.2798
+    },
+    "half.mp4": {
+      "frames": 96,
+      "seconds": 8.0,
+      "max_mae": 1.2798
+    }
+  },
+  "godot": {
+    "bones": 0,
+    "duration_s": 4.0,
+    "engine": "4.5.1-stable (official)",
+    "frames": 96,
+    "loop": true,
+    "max_error_px": null,
+    "png_frames": 96,
+    "scene": null
+  },
+  "measurements": {
+    "margin_px": {
+      "frames": 96,
+      "min": 93,
+      "max": 93
+    },
+    "components": {
+      "frames": 96,
+      "min": 1,
+      "max": 1
+    },
+    "right": {
+      "frames": 96,
+      "first": [
+        380.5,
+        673.5
+      ],
+      "max_drift_px": 0.0
+    },
+    "left": {
+      "frames": 96,
+      "first": [
+        515.5,
+        670.5
+      ],
+      "max_drift_px": 0.5
+    }
+  },
+  "flag_counts": {
+    "lost:tip": 5
+  },
+  "flagged": {
+    "55": [
+      "lost:tip"
+    ],
+    "57": [
+      "lost:tip"
+    ],
+    "58": [
+      "lost:tip"
+    ],
+    "59": [
+      "lost:tip"
+    ],
+    "60": [
+      "lost:tip"
+    ]
+  },
+  "notes": []
+}

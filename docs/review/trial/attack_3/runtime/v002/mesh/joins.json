@@ -1,0 +1,35 @@
+{
+  "pack_sha256": "06288E78649B674CADDF39ECF6389455F9CDCA318FC759D42108A2B5E36F9542",
+  "prior_sha256": "3470A3FAD726ED320F2820906EAF4CC689C66D914E96DE78679C0A36D44FD83F",
+  "triangles": 17920,
+  "bones": 96,
+  "samples": 1122,
+  "exact_idle001_bone_matches": [
+    "upper_first",
+    "upper_last",
+    "slash_last",
+    "idle_last"
+  ],
+  "uppercut_max_1024px": {
+    "at_keys": 0.00020471813758848173,
+    "all": 0.02103920878951941
+  },
+  "slash_starts": {
+    "attack_3": {
+      "idle_frame": 1,
+      "max_mesh_1024px": 1.4653378237685584
+    },
+    "attack_3_032": {
+      "idle_frame": 32,
+      "max_mesh_1024px": 1.4011260541663317
+    },
+    "attack_3_056": {
+      "idle_frame": 56,
+      "max_mesh_1024px": 1.4777196509750739
+    },
+    "attack_3_079": {
+      "idle_frame": 79,
+      "max_mesh_1024px": 1.4070152618753422
+    }
+  }
+}

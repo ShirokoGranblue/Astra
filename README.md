@@ -2,9 +2,11 @@
 
 《杀戮尖塔 2》本机铁甲战士的战斗外观替换 Mod，结合逐帧原画和 Godot 二维骨骼动画。
 
-**v0.1.6 新增施法。** 铁甲战士触发强化动作或打出「战斗专注」时，Astra 会抬手、闭眼握拳。连续施法时保持握拳，最后一次触发约 0.86 秒后落臂。保留上挑与斜劈轮换、连击、受击、败倒、复活和战斗缩放。
+**[下载 Astra v0.1.8](shots/attack_3/v004/runtime/v002/dist/Astra-v0.1.8.zip)** · [SHA-256](shots/attack_3/v004/runtime/v002/dist/SHA256SUMS.txt) · [源码与回退](shots/attack_3/v004/runtime/v002/README.md) · [实机验证](docs/review/trial/attack_3/runtime/v002/CHECK.md)
 
-[下载 Astra v0.1.6](shots/cast_1/v001/runtime/s02_v011/dist/Astra-v0.1.6.zip) · [SHA-256](shots/cast_1/v001/runtime/s02_v011/dist/SHA256SUMS.txt) · [实机验证与回退](docs/review/trial/cast_1/runtime/v011/CHECK.md) · [本版源码](shots/cast_1/v001/runtime/s02_v011/src) · [动作预览](docs/review/trial/cast_1/runtime/v011/cast_1_normal.mp4)
+待机、逆势上挑与单手斜劈现在共用一套骨架和分层原画，出招与收势时脸部、发丝和肩甲的线条保持一致。上挑收势的发梢、腰带和裙摆回摆更平顺。攻击倍速、原版连击次数和角色缩放保持不变。保留强化施法、连续受击、败倒和复活。已在 Windows 上的游戏 v0.115.0 单人副本实测。
+
+[普通模式实战](docs/review/trial/attack_3/runtime/v002/live2/normal.mp4) · [快速模式实战](docs/review/trial/attack_3/runtime/v002/live2/fast03/fast.mp4) · [普通模式接缝慢放](docs/review/trial/attack_3/runtime/v002/live2/normal_seams.mp4) · [快速模式接缝慢放](docs/review/trial/attack_3/runtime/v002/live2/fast03/fast_seams.mp4)
 
 退出游戏，在游戏的 `mods` 下解压出一层 `Astra`，其中只有 `Astra.dll`、`Astra.pck` 和 `Astra.json`。升级前把旧目录备份到 `mods` 以外。战斗中按 **Ctrl + =** 放大、**Ctrl + −** 缩小、**Ctrl + 0** 复位。每次变化 5%，可调 70%～150%，自动保存。没有额外的 Mod 运行依赖。
 
@@ -21,5 +23,5 @@
 
 ## 查看素材与参与制作
 
-仓库包含大量逐帧图片。只查阅进度时，可以直接在 GitHub 浏览文档。
+仓库提供分版安装包、源码、实战录像与验收记录。逐帧原画、编辑器缓存和本机备份保存在制作机。
 本地查看审片时，请保留 `docs/` 和 `shots/` 的相对路径。审片页中的批量下载 ZIP 保留在本地，仓库中可按素材清单查看对应文件。
