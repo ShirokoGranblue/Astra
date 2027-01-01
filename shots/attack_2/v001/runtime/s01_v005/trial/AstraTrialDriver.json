@@ -1,0 +1,5 @@
+{
+  "id":"AstraTrialDriver", "name":"Astra local trial driver", "author":"Astra", "version":"0.0.1",
+  "description":"For one isolated development run only.", "has_pck":false, "has_dll":true,
+  "affects_gameplay":true, "dependencies":[], "min_game_version":"0.115.0"
+}
