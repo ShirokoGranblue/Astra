@@ -2,9 +2,9 @@
 
 《杀戮尖塔 2》本机铁甲战士的战斗外观替换 Mod，结合逐帧原画和 Godot 二维骨骼动画。
 
-**v0.1.5 新增逆势上挑。** 从待机出招时，上挑与单手斜劈轮换。连续挥剑沿用当前招式，次数跟随原版攻击信号。上挑在正常与快速模式均为 1.15×，快速模式缩短起手。保留受击、死亡、复活和战斗缩放。奖励面板后方继续显示 Astra。
+**v0.1.6 新增施法。** 铁甲战士触发强化动作或打出「战斗专注」时，Astra 会抬手、闭眼握拳。连续施法时保持握拳，最后一次触发约 0.86 秒后落臂。保留上挑与斜劈轮换、连击、受击、败倒、复活和战斗缩放。
 
-[下载 Astra v0.1.5](shots/attack_2/v001/runtime/s01_v005/dist/Astra-v0.1.5.zip) · [SHA-256](shots/attack_2/v001/runtime/s01_v005/dist/SHA256SUMS.txt) · [实机验证与回退](docs/review/trial/attack_2/runtime/v005/CHECK.md) · [本版源码](shots/attack_2/v001/runtime/s01_v005/src)
+[下载 Astra v0.1.6](shots/cast_1/v001/runtime/s02_v011/dist/Astra-v0.1.6.zip) · [SHA-256](shots/cast_1/v001/runtime/s02_v011/dist/SHA256SUMS.txt) · [实机验证与回退](docs/review/trial/cast_1/runtime/v011/CHECK.md) · [本版源码](shots/cast_1/v001/runtime/s02_v011/src) · [动作预览](docs/review/trial/cast_1/runtime/v011/cast_1_normal.mp4)
 
 退出游戏，在游戏的 `mods` 下解压出一层 `Astra`，其中只有 `Astra.dll`、`Astra.pck` 和 `Astra.json`。升级前把旧目录备份到 `mods` 以外。战斗中按 **Ctrl + =** 放大、**Ctrl + −** 缩小、**Ctrl + 0** 复位。每次变化 5%，可调 70%～150%，自动保存。没有额外的 Mod 运行依赖。
 

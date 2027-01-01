@@ -1,5 +1,9 @@
 # Astra 素材清单
 
+## 2027-01-01 · cast_1 v011 实装
+
+[施法资源](../shots/cast_1/v001/runtime/s02_v011/pack/README.md)包含 Starlight.tscn 与 27 张纹理，使用 Godot 原生 46 骨、107 轨。原 v0.1.5 的 389 个资源保持原路径及字节。合包 417 项，见[安装包校验表](../shots/cast_1/v001/runtime/s02_v011/dist/SHA256SUMS.txt)和[三连发预览](review/trial/cast_1/runtime/v011/cast_1_normal.mp4)。
+
 ## 2026-12-30 · 并行制作只读基线
 
 | 内容 | 取用依据 |

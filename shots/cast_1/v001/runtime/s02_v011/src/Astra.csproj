@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Version>0.1.6</Version>
+    <DebugType>none</DebugType>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GameData Condition="'$(GameData)' == ''">$(MSBuildProgramFiles32)\Steam\steamapps\common\Slay the Spire 2\data_sts2_windows_x86_64</GameData>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="sts2" HintPath="$(GameData)\sts2.dll" Private="false" />
+    <Reference Include="GodotSharp" HintPath="$(GameData)\GodotSharp.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(GameData)\0Harmony.dll" Private="false" />
+    <None Update="Astra.json" CopyToOutputDirectory="PreserveNewest"/>
+  </ItemGroup>
+</Project>

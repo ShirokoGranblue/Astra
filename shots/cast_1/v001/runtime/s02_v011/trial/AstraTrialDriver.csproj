@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <NuGetAudit>false</NuGetAudit>
+    <GamePath>$(MSBuildThisFileDirectory)..\host\game\data_sts2_windows_x86_64</GamePath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="sts2" HintPath="$(GamePath)\sts2.dll" Private="false"/>
+    <Reference Include="GodotSharp" HintPath="$(GamePath)\GodotSharp.dll" Private="false"/>
+    <None Update="AstraTrialDriver.json" CopyToOutputDirectory="PreserveNewest"/>
+  </ItemGroup>
+</Project>

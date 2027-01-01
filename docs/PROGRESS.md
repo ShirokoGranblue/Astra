@@ -1,5 +1,9 @@
 # Astra 制作进度
 
+## 2027-01-01 · v0.1.6 接入施法
+
+[安装包](../shots/cast_1/v001/runtime/s02_v011/dist/Astra-v0.1.6.zip)由 v0.1.5 升级，新增 cast_1 v011。强化动作及战斗专注触发抬手，连续施法维持闭眼握拳。两种挥剑保留原有轮换与连击。见[实机和回归记录](review/trial/cast_1/runtime/v011/CHECK.md)。
+
 ## 2026-12-30 · 阶段 C 已接入，准备阶段 D
 
 - 用户已认可常规待机与单手斜劈的实机效果。[待机 v003](../shots/idle/v001/review/s01_body_v003/CHECK.md)和[组版 v014](../shots/attack_3/v001/review/s01_s04_v014/CHECK.md)经[起手 v002](../shots/idle_attack_3/v002/review/CHECK.md)、[回剑 v003](../shots/idle_attack_3/v003/review/CHECK.md)统一造型。[Godot 试片](review/trial/godot/v001/CHECK.md)使用 207 张透明原画。

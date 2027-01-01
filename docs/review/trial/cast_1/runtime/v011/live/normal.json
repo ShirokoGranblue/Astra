@@ -1,0 +1,30 @@
+{
+  "game": "v0.115.0",
+  "archive_sha256": "629b8f0cf4293036f3ab7e8e21490ca3ca112836a1ddab909883ef7e158a7f43",
+  "mode": "Normal",
+  "trace": true,
+  "mixed": false,
+  "samples": 371,
+  "max_gap_us": 359152,
+  "signals": [
+    1,
+    2
+  ],
+  "phases": [
+    "idle",
+    "raise",
+    "close",
+    "hold",
+    "lower",
+    "idle",
+    "raise",
+    "close",
+    "hold",
+    "lower",
+    "idle",
+    "attack_2",
+    "idle"
+  ],
+  "held_samples": 33,
+  "frames": 421
+}

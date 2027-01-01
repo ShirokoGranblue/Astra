@@ -1,0 +1,34 @@
+{
+  "game": "v0.115.0",
+  "archive_sha256": "629b8f0cf4293036f3ab7e8e21490ca3ca112836a1ddab909883ef7e158a7f43",
+  "mode": "Fast",
+  "trace": true,
+  "mixed": true,
+  "shader_cache_from": "fast01",
+  "samples": 509,
+  "max_gap_us": 242881,
+  "signals": [
+    1,
+    2,
+    3
+  ],
+  "phases": [
+    "idle",
+    "attack_2",
+    "raise",
+    "close",
+    "in_001",
+    "attack_3",
+    "idle",
+    "raise",
+    "close",
+    "hold",
+    "lower",
+    "idle",
+    "raise",
+    "close",
+    "hold",
+    "die_1"
+  ],
+  "held_samples": 26
+}

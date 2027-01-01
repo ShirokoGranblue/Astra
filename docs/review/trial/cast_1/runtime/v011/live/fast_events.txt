@@ -1,0 +1,27 @@
+[Astra] v0.1.6 ready local Ironclad
+ASTRA_DRIVER 11924 init
+ASTRA_DRIVER 15027 waiting menu
+ASTRA_DRIVER 17230 menu ready
+ASTRA_DRIVER 21142 new singleplayer run shouldSave=false
+ASTRA_DRIVER 29022 started room=MapRoom
+ASTRA_DRIVER 29734 enter monster
+ASTRA_DRIVER 30892 room entered
+ASTRA_DRIVER 30893 room speed=Fast
+ASTRA_DRIVER 30893 waiting actionable turn
+ASTRA_DRIVER 32295 dealt StrikeIronclad,StrikeIronclad,StrikeIronclad,DefendIronclad,DefendIronclad
+ASTRA_FILM 1280x720 Rgb8
+ASTRA_DRIVER 34549 request Inflame type=Power hand=8 energy=3
+ASTRA_DRIVER 35313 after Inflame energy=2 hand=7 strength=2
+ASTRA_DRIVER 35313 request Inflame type=Power hand=7 energy=2
+ASTRA_DRIVER 35323 played Inflame
+ASTRA_DRIVER 35805 played Inflame
+ASTRA_DRIVER 35919 after Inflame energy=1 hand=6 strength=4
+ASTRA_DRIVER 35920 request BattleTrance type=Skill hand=6 energy=1
+ASTRA_DRIVER 36374 played BattleTrance
+ASTRA_DRIVER 38029 after BattleTrance energy=1 hand=8 strength=4
+ASTRA_DRIVER 38029 request StrikeIronclad type=Attack hand=8 energy=1
+ASTRA_DRIVER 38120 enemy hp=44->34
+ASTRA_DRIVER 38233 played StrikeIronclad
+ASTRA_DRIVER 39637 after StrikeIronclad energy=0 hand=7 strength=4
+ASTRA_DRIVER 39637 done hp=80 enemy=34
+ASTRA_FILM frames=308

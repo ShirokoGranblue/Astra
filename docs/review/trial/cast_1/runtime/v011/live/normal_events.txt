@@ -1,0 +1,55 @@
+ASTRA 5644 assets attack_2 bones=96 tracks=489 speed=1.15
+ASTRA 7830 assets validated=327
+[Astra] v0.1.6 ready local Ironclad
+ASTRA_DRIVER 8235 init
+ASTRA_DRIVER 11109 waiting menu
+ASTRA_DRIVER 13229 menu ready
+ASTRA_DRIVER 17162 new singleplayer run shouldSave=false
+ASTRA_DRIVER 24519 started room=MapRoom
+ASTRA_DRIVER 25233 enter monster
+ASTRA 25444 rig length=2 tracks=158 P=(0, 0)
+ASTRA 25460 cast ready length=1.2270833 tracks=107
+ASTRA 25464 mounted scale=0.525 position=(960, 540) percent=100
+ASTRA_DRIVER 26319 room entered
+ASTRA_DRIVER 26320 room speed=Normal
+ASTRA_DRIVER 26320 waiting actionable turn
+ASTRA_DRIVER 28495 dealt StrikeIronclad,StrikeIronclad,StrikeIronclad,DefendIronclad,DefendIronclad
+ASTRA_FILM 1280x720 Rgb8
+ASTRA_DRIVER 30697 request Inflame type=Power hand=7 energy=3
+ASTRA 30703 trigger PowerUp
+ASTRA 30703 cast request PowerUp from=idle at=0.000000
+ASTRA 30704 cast begin PowerUp id=1 prior=idle/27
+ASTRA 30704 cast state=raise id=1 source=0.000000 body=0.000000 cel=0 fingers=0
+ASTRA 31021 cast state=close id=1 source=0.310535 body=0.310535 cel=30 fingers=72
+ASTRA 31262 cast state=hold id=1 source=0.566656 body=0.566656 cel=54 fingers=49
+ASTRA 31896 cast state=lower id=1 source=0.975140 body=0.975140 cel=93 fingers=50
+ASTRA_DRIVER 32033 played Inflame
+ASTRA 32168 cast end id=1
+ASTRA_DRIVER 32776 after Inflame energy=2 hand=6 strength=2
+ASTRA_DRIVER 32777 request BattleTrance type=Skill hand=6 energy=2
+ASTRA 32780 cast request BattleTrance from=idle at=0.000000
+ASTRA 32780 cast begin BattleTrance id=2 prior=idle/15
+ASTRA 32780 cast state=raise id=2 source=0.000000 body=0.000000 cel=0 fingers=0
+ASTRA 33078 cast state=close id=2 source=0.310246 body=0.310246 cel=29 fingers=36
+ASTRA 33328 cast state=hold id=2 source=0.551902 body=0.551902 cel=53 fingers=48
+ASTRA 33648 cast state=lower id=2 source=0.864513 body=0.864513 cel=83 fingers=50
+ASTRA_DRIVER 33803 played BattleTrance
+ASTRA 34007 cast end id=2
+ASTRA_DRIVER 34508 after BattleTrance energy=2 hand=8 strength=2
+ASTRA_DRIVER 34508 request DefendIronclad type=Skill hand=8 energy=2
+ASTRA_DRIVER 34517 ironclad block=0->5
+ASTRA_DRIVER 34840 played DefendIronclad
+ASTRA_DRIVER 35375 after DefendIronclad energy=1 hand=7 strength=2
+ASTRA_DRIVER 35376 request StrikeIronclad type=Attack hand=7 energy=1
+ASTRA 35389 trigger Attack
+ASTRA 35391 start attack_2 id=1 from=0.00 rate=1.15
+ASTRA 35392 swing pending=0 fast=False clip=attack_2
+ASTRA_DRIVER 35533 enemy hp=44->36
+ASTRA 35540 damage card=CARD.STRIKE_IRONCLAD
+ASTRA 35603 contact attack_2/014
+ASTRA_DRIVER 35738 played StrikeIronclad
+ASTRA 36421 return idle
+ASTRA_DRIVER 36988 after StrikeIronclad energy=0 hand=6 strength=2
+ASTRA_DRIVER 36988 done hp=80 enemy=36
+ASTRA_FILM frames=371
+ASTRA 37396 detached
