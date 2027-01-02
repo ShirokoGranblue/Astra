@@ -1,5 +1,9 @@
 # Astra 素材清单
 
+## 2027-01-02 · v0.1.9 角色时序更新
+
+[安装包](../shots/attack_3/v004/runtime/v004/dist/Astra-v0.1.9.zip)更新 Astra.dll 和 Astra.json。Astra.pck 与 v0.1.8 逐字节相同。[校验值](../shots/attack_3/v004/runtime/v004/dist/SHA256SUMS.txt) · [斜劈对照录像](review/trial/attack_3/runtime/v004/Astra_slash.mp4)
+
 ## 2027-01-01 · 共用骨架与实装包 v0.1.8
 
 [斜劈 v0.1.7 基线](../shots/attack_3/v004/runtime/v001/dist/Astra-v0.1.7.zip)包含 v004 的 96 骨骨架与 61 份分层纹理。[v0.1.8](../shots/attack_3/v004/runtime/v002/dist/SHA256SUMS.txt) 仅替换其中的 attack_3/Astra.tscn，保留其余 478 项资源。待机 96 拍、上挑 72 拍、斜劈四组起手各含 93 拍。见[合包实现](../shots/attack_3/v004/runtime/v002/pack/merge.gd)与[蒙皮记录](review/trial/attack_3/runtime/v002/mesh2/CHECK.md)。

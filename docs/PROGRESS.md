@@ -1,5 +1,9 @@
 # Astra 制作进度
 
+## 2027-01-02 · v0.1.9 固定角色动画速度
+
+角色动作沿用普通模式时序。四场隔离实机测试包括普通、快速、瞬时与快速混合战斗，共 19 次命中，原速与慢放中均可见。8,448 组控制器测试与上一版普通模式逐项一致。[实机记录](review/trial/attack_3/runtime/v004/CHECK.md) · [控制器复验](review/trial/attack_3/runtime/v004/parity/CHECK.md)
+
 ## 2027-01-01 · v0.1.8 统一待机和攻击
 
 [v0.1.7](review/trial/attack_3/runtime/v001/CHECK.md) 接入骨骼斜劈并锁定肩部。[v0.1.8](review/trial/attack_3/runtime/v002/CHECK.md) 让上挑和待机使用同一套骨架，调整上挑末段的衣发回摆。普通和快速复测共 926 次绘制，双重打击两段、飞剑回旋镖三段均可见。[安装包](../shots/attack_3/v004/runtime/v002/dist/Astra-v0.1.8.zip) · [复验与回退](../shots/attack_3/v004/runtime/v002/README.md)

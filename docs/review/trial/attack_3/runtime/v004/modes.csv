@@ -1,0 +1,7 @@
+mode,clip,contact_draw,idle_draw,request_to_contact_ms,request_to_idle_ms
+normal,attack_2,52,102,251.446,1065.474
+normal,attack_3,147,183,157.757,754.508
+fast,attack_2,49,100,235.474,1065.711
+fast,attack_3,146,182,169.897,769.505
+instant,attack_2,47,99,220.691,1070.084
+instant,attack_3,143,180,161.559,770.637

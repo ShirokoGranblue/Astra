@@ -2,11 +2,13 @@
 
 《杀戮尖塔 2》本机铁甲战士的战斗外观替换 Mod，结合逐帧原画和 Godot 二维骨骼动画。
 
-**[下载 Astra v0.1.8](shots/attack_3/v004/runtime/v002/dist/Astra-v0.1.8.zip)** · [SHA-256](shots/attack_3/v004/runtime/v002/dist/SHA256SUMS.txt) · [源码与回退](shots/attack_3/v004/runtime/v002/README.md) · [实机验证](docs/review/trial/attack_3/runtime/v002/CHECK.md)
+**[下载 Astra v0.1.9](shots/attack_3/v004/runtime/v004/dist/Astra-v0.1.9.zip)** · [SHA-256](shots/attack_3/v004/runtime/v004/dist/SHA256SUMS.txt) · [源码与回退](shots/attack_3/v004/runtime/v004/README.md) · [实机验证](docs/review/trial/attack_3/runtime/v004/CHECK.md)
 
-待机、逆势上挑与单手斜劈现在共用一套骨架和分层原画，出招与收势时脸部、发丝和肩甲的线条保持一致。上挑收势的发梢、腰带和裙摆回摆更平顺。攻击倍速、原版连击次数和角色缩放保持不变。保留强化施法、连续受击、败倒和复活。已在 Windows 上的游戏 v0.115.0 单人副本实测。
+开启游戏快速模式后，Astra 仍按普通模式的速度播放动作。逆势上挑保留完整起手，单手斜劈的出剑与收势保持原速。双重打击和飞剑回旋镖仍按原版攻击次数挥剑。游戏照常结算伤害，因此快速模式下可能先看到扣血，再看到剑落下。
 
-[普通模式实战](docs/review/trial/attack_3/runtime/v002/live2/normal.mp4) · [快速模式实战](docs/review/trial/attack_3/runtime/v002/live2/fast03/fast.mp4) · [普通模式接缝慢放](docs/review/trial/attack_3/runtime/v002/live2/normal_seams.mp4) · [快速模式接缝慢放](docs/review/trial/attack_3/runtime/v002/live2/fast03/fast_seams.mp4)
+沿用 v0.1.8 的共用骨架和原画，保留待机、施法、受击、败倒和复活。已在 Windows 上的游戏 v0.115.0 单人副本实测。
+
+[新旧版本及模式对照](docs/review/trial/attack_3/runtime/v004/Astra_slash.mp4) · [普通模式](docs/review/trial/attack_3/runtime/v004/normal.mp4) · [快速模式](docs/review/trial/attack_3/runtime/v004/fast.mp4) · [施法、受击与败倒](docs/review/trial/attack_3/runtime/v004/mixed.mp4)
 
 退出游戏，在游戏的 `mods` 下解压出一层 `Astra`，其中只有 `Astra.dll`、`Astra.pck` 和 `Astra.json`。升级前把旧目录备份到 `mods` 以外。战斗中按 **Ctrl + =** 放大、**Ctrl + −** 缩小、**Ctrl + 0** 复位。每次变化 5%，可调 70%～150%，自动保存。没有额外的 Mod 运行依赖。
 

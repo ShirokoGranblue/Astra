@@ -1,0 +1,140 @@
+ASTRA 4392 assets attack_2 bones=96 tracks=489 speed=1.15
+ASTRA 4392 assets attack_3 rig=v004 bones=96 tracks=489
+ASTRA 6663 assets validated=327
+[Astra] v0.1.9 ready local Ironclad
+ASTRA_DRIVER 7063 init
+ASTRA_DRIVER 10133 waiting menu
+ASTRA_DRIVER 11789 menu ready
+ASTRA_DRIVER 15765 new singleplayer run shouldSave=false
+ASTRA_DRIVER 22801 started room=MapRoom
+ASTRA_DRIVER 23499 enter monster
+ASTRA 23716 rig length=2 tracks=158 P=(0, 0)
+ASTRA 23765 cast ready length=1.2270833 tracks=107
+ASTRA 23772 mounted scale=0.629 position=(960, 540) percent=120
+ASTRA_DRIVER 24660 room entered
+ASTRA_DRIVER 24660 room speed=Fast
+ASTRA_DRIVER 24661 waiting actionable turn
+ASTRA_DRIVER 26113 dealt StrikeIronclad,StrikeIronclad,StrikeIronclad,DefendIronclad,DefendIronclad,Inflame
+ASTRA_FILM 1280x720 Rgb8
+ASTRA_DRIVER 28249 request StrikeIronclad type=Attack hand=6 energy=3
+ASTRA 28284 trigger Attack
+ASTRA 28285 start attack_2 id=1 from=0.00 rate=1.15
+ASTRA 28285 swing pending=0 timing=normal clip=attack_2
+ASTRA_DRIVER 28348 enemy hp=44->38
+ASTRA 28356 damage card=CARD.STRIKE_IRONCLAD
+ASTRA_DRIVER 28465 played StrikeIronclad
+ASTRA 28468 contact attack_2/014
+ASTRA 29310 return idle
+ASTRA_DRIVER 29910 after StrikeIronclad energy=2 hand=5
+ASTRA_DRIVER 29910 request Inflame type=Power hand=5 energy=2
+ASTRA 29914 trigger PowerUp
+ASTRA 29915 cast request PowerUp from=idle at=0.000000
+ASTRA 29916 cast begin PowerUp id=1 prior=idle/15
+ASTRA 29916 cast state=raise id=1 source=0.000000 body=0.000000 cel=0 fingers=0
+ASTRA 30230 cast state=close id=1 source=0.311164 body=0.311164 cel=30 fingers=72
+ASTRA_DRIVER 30863 played Inflame
+ASTRA 30902 cast state=hold id=1 source=0.553424 body=0.553424 cel=53 fingers=48
+ASTRA 31218 cast state=lower id=1 source=0.870078 body=0.870078 cel=83 fingers=50
+ASTRA 31585 cast end id=1
+ASTRA_DRIVER 32102 recoil probe
+ASTRA_DRIVER 32103 ironclad hp=80->79
+ASTRA 32104 trigger Hit
+ASTRA 32105 onhit id=1 us=32105109 idle=13 from=-1 rate=36
+ASTRA 32105 pose hit=1 n=7 us=32105935
+ASTRA 32106 received
+ASTRA 32452 pose hit=1 n=19 us=32452042
+ASTRA 32585 pose hit=1 n=24 us=32585397
+ASTRA 33002 pose hit=1 n=39 us=33002854
+ASTRA 33451 pose hit=1 n=55 us=33451967
+ASTRA 33470 return hit=1 us=33470182 from=55 idle=2
+ASTRA_DRIVER 34419 after Inflame energy=1 hand=4
+ASTRA_DRIVER 34419 request StrikeIronclad type=Attack hand=4 energy=1
+ASTRA 34422 trigger Attack
+ASTRA 34422 start attack_3_079 rig=v004
+ASTRA 34423 swing pending=0 timing=normal clip=attack_3
+ASTRA_FILM rig=SlashRig bones=96 animation=attack_3_079 tracks=489
+ASTRA_DRIVER 34505 enemy hp=38->30
+ASTRA 34506 damage card=CARD.STRIKE_IRONCLAD
+ASTRA 34585 contact attack_3/030
+ASTRA_DRIVER 34634 played StrikeIronclad
+ASTRA_DRIVER 34744 lethal probe
+ASTRA_DRIVER 34744 ironclad hp=79->0
+ASTRA 34749 received
+ASTRA_DRIVER 34752 ironclad died
+ASTRA 34753 death start source=attack_3/44 pending=0 speed=1.30
+ASTRA 34754 die frame=0 clip=die_1 original=False
+ASTRA 34881 die frame=1 clip=die_1 original=False
+ASTRA 34908 die frame=2 clip=die_1 original=False
+ASTRA 34948 die frame=3 clip=die_1 original=False
+ASTRA 34986 die frame=4 clip=die_1 original=False
+ASTRA 35021 die frame=5 clip=die_1 original=False
+ASTRA 35057 die frame=6 clip=die_1 original=False
+ASTRA 35075 die frame=7 clip=die_1 original=False
+ASTRA 35114 die frame=8 clip=die_1 original=False
+ASTRA 35151 die frame=9 clip=die_1 original=False
+ASTRA 35194 die frame=10 clip=die_1 original=False
+ASTRA 35214 die frame=11 clip=die_1 original=False
+ASTRA 35244 die frame=12 clip=die_1 original=False
+ASTRA 35277 die frame=13 clip=die_1 original=False
+ASTRA 35313 die frame=14 clip=die_1 original=False
+ASTRA 35331 die frame=15 clip=die_1 original=False
+ASTRA 35362 die frame=16 clip=die_1 original=False
+ASTRA 35392 die frame=17 clip=die_1 original=False
+ASTRA 35419 die frame=18 clip=die_1 original=False
+ASTRA 35448 die frame=19 clip=die_1 original=False
+ASTRA 35482 die frame=20 clip=die_1 original=False
+ASTRA 35515 die frame=21 clip=die_1 original=False
+ASTRA 35549 die frame=22 clip=die_1 original=False
+ASTRA 35598 die frame=23 clip=die_1 original=False
+ASTRA 35632 die frame=24 clip=die_1 original=False
+ASTRA 35665 die frame=25 clip=die_1 original=False
+ASTRA 35682 die frame=26 clip=die_1 original=False
+ASTRA 35715 die frame=27 clip=die_1 original=False
+ASTRA 35748 die frame=28 clip=die_1 original=False
+ASTRA 35782 die frame=29 clip=die_1 original=False
+ASTRA 35815 die frame=30 clip=die_1 original=False
+ASTRA 35849 die frame=31 clip=die_1 original=False
+ASTRA 35882 die frame=32 clip=die_1 original=False
+ASTRA 35915 die frame=33 clip=die_1 original=False
+ASTRA 35948 die frame=34 clip=die_1 original=False
+ASTRA 35982 die frame=35 clip=die_1 original=False
+ASTRA 36015 die frame=36 clip=die_1 original=False
+ASTRA 36048 die frame=37 clip=die_1 original=False
+ASTRA 36082 die frame=38 clip=die_1 original=False
+ASTRA 36098 die frame=39 clip=die_1 original=False
+ASTRA 36132 die frame=40 clip=die_1 original=False
+ASTRA 36165 die frame=41 clip=die_1 original=False
+ASTRA 36198 die frame=42 clip=die_1 original=False
+ASTRA 36232 die frame=43 clip=die_1 original=False
+ASTRA 36265 die frame=44 clip=die_1 original=False
+ASTRA 36298 die frame=45 clip=die_1 original=False
+ASTRA 36332 die frame=46 clip=die_1 original=False
+ASTRA 36365 die frame=47 clip=die_1 original=False
+ASTRA 36398 die frame=48 clip=die_1 original=False
+ASTRA 36432 die frame=49 clip=die_1 original=False
+ASTRA 36465 die frame=50 clip=die_1 original=False
+ASTRA 36498 die frame=51 clip=die_1 original=False
+ASTRA 36516 die frame=52 clip=die_1 original=False
+ASTRA 36551 die frame=53 clip=die_1 original=False
+ASTRA 36585 die frame=54 clip=die_1 original=False
+ASTRA 36615 die frame=55 clip=die_1 original=False
+ASTRA 36652 die frame=56 clip=die_1 original=False
+ASTRA 36682 die frame=57 clip=die_1 original=False
+ASTRA 36717 die frame=58 clip=die_1 original=False
+ASTRA 36751 die frame=59 clip=die_1 original=False
+ASTRA 36789 die frame=60 clip=die_1 original=False
+ASTRA 36825 die frame=61 clip=die_1 original=False
+ASTRA 36861 die frame=62 clip=die_1 original=False
+ASTRA 36878 die frame=63 clip=die_1 original=False
+ASTRA 36909 die frame=64 clip=die_1 original=False
+ASTRA 36941 die frame=65 clip=die_1 original=False
+ASTRA 36973 die frame=66 clip=die_1 original=False
+ASTRA 37005 die frame=67 clip=die_1 original=False
+ASTRA 37042 die frame=68 clip=die_1 original=False
+ASTRA 37072 die frame=69 clip=die_1 original=False
+ASTRA 37107 die frame=70 clip=die_1 original=False
+ASTRA 37140 die frame=71 clip=die_1 original=False
+ASTRA_DRIVER 37549 after StrikeIronclad energy=0 hand=3
+ASTRA_DRIVER 37549 done hp=0 enemy=30
+ASTRA_FILM frames=544
+ASTRA 37961 detached

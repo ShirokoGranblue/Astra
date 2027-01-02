@@ -1,0 +1,7 @@
+f0b9796093ad9f50ece64742d85cdddd0899b002c0a12e2142f1da47e550ac02  Astra.dll
+12baa1479d0ea1d13fc47191b622a852856e787b797a641620a3e3696a06d126  Astra.json
+6fae615ccbf2607f88cb9efa3efe6f0869e5bc3a089b8ad83f4eb688262a987c  Astra.pck
+PASS 0.1.9 installed files = trial files = ZIP payload
+PASS resource pack identical, last write time preserved
+PASS backup payload = 0.1.8 release payload
+PASS no FastMode reference in runtime sources

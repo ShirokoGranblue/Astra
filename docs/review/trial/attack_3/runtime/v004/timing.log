@@ -1,0 +1,27 @@
+  正在确定要还原的项目…
+  所有项目均是最新的，无法还原。
+  Timing -> .\shots\attack_3\v004\runtime\v004\tests\bin\Release\net9.0\Timing.dll
+
+已成功生成。
+    0 个警告
+    0 个错误
+
+已用时间 00:00:05.49
+PASS 96 diagonal rig traces: 4 entries, 155 ms, 96 Hz, 88 ms follow-up
+PASS 30Hz contacts=10 worst=0.1667s
+PASS 60Hz contacts=10 worst=0.1667s
+PASS 120Hz contacts=10 worst=0.1667s
+PASS 144Hz contacts=10 worst=0.1667s
+PASS phases=96 loops=5 offsets=760 trigger filters / 160 multi-hit cases / stalls / isolated actors / rapid requests
+PASS idle-to-death: 96 entries x 72 slots / 9 anchors / invalid maps / repeat death / revive / re-death
+PASS death: 9 phases x 4 refresh rates / 1520 attack interruptions / queued attacks / stale triggers / long stalls / isolation
+PASS prevented death / contact callback / invalid delta / early revival
+PASS viewport: cold first draw / 141ms stall / six entries / revive
+PASS die_1 1.30x before and after contact / 31.2 fps / 72 exposures / terminal lock
+PASS hurt_1: all 96 idle phases / attack and terminal priority
+PASS hurt_1: 0054 -> 0055 -> idle 002 on stall / 36 Hz at 30, 36, 60, 120, 144 fps
+PASS common 69 Hz clock, normal and fast request intervals, 192 idle entries, 80 bursts, contacts=992 returns=362
+PASS 768 combined sequences: two offsets, 96 starts, 4 rates, interruption, revival
+PASS cast_1 6 refresh rates: 5178 renewals, 2190 during descent, 54 edges, 264 bursts, 120 stalls
+PASS 26 manual inputs at each rate, max late restart 166.67 ms / 145 ticks held in the review shot
+PASS cast_1 combat handoffs / 576 idle entries / both attacks / 175 and 375 ms gaps / hurt guards / death and revival
